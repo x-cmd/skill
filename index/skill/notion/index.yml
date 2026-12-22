@@ -12,6 +12,24 @@
   description:
     en: Convert specifications to implementation using Notion
     cn: 使用 Notion 将规范转换为实现
+    cs: Převádí specifikace na implementaci pomocí Notion
+    de: Spezifikationen mit Notion in Implementierungen umsetzen
+    es: Convierte especificaciones en implementaciones con Notion
+    fr: Convertissez des spécifications en implémentation avec Notion
+    id: Ubah spesifikasi menjadi implementasi menggunakan Notion
+    it: Converte le specifiche in implementazione usando Notion
+    ja: Notion を使って仕様を実装に落とし込みます
+    ko: Notion을 사용해 명세를 구현으로 전환합니다
+    pl: Przekształca specyfikacje w implementację z pomocą Notion
+    pt: Converta especificações em implementação usando o Notion
+    pt-br: Converta especificações em implementação usando o Notion
+    pt-pt: Converter especificações em implementação com Notion
+    ro: Transformă specificațiile în implementare folosind Notion
+    ru: Преобразует спецификации в реализацию с помощью Notion
+    th: แปลงสเปกเป็นการพัฒนาจริงด้วย Notion
+    tr: Notion kullanarak teknik şartnameleri uygulamaya dönüştürün
+    uk: Перетворення специфікацій на реалізацію за допомогою Notion
+    vi: Chuyển đặc tả thành bản triển khai bằng Notion
   author: Notion
   avatar: https://avatars.githubusercontent.com/u/4792552
   path: /

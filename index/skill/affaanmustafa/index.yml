@@ -14,6 +14,24 @@
   description:
     en: Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.
     cn: Node.js、Express 和 Next.js API 路由的后端架构模式、API 设计、数据库优化和服务器端最佳实践。
+    cs: Vzory backendové architektury, návrh API, optimalizace databáze a osvědčené serverové postupy pro Node.js, Express a API routes v Next.js.
+    de: Backend-Architekturmuster, API-Design, Datenbankoptimierung und serverseitige Best Practices für Node.js, Express und Next.js-API-Routen.
+    es: Patrones de arquitectura backend, diseño de API, optimización de bases de datos y buenas prácticas del lado del servidor para Node.js, Express y rutas API de Next.js.
+    fr: Patterns d'architecture backend, conception d'API, optimisation de bases de données et bonnes pratiques côté serveur pour Node.js, Express et les routes API de Next.js.
+    id: Pola arsitektur backend, desain API, optimasi database, dan praktik terbaik sisi server untuk Node.js, Express, dan API route Next.js.
+    it: Pattern di architettura backend, progettazione di API, ottimizzazione dei database e best practice lato server per Node.js, Express e le API route di Next.js.
+    ja: Node.js、Express、Next.js の API ルート向けのバックエンドアーキテクチャパターン、API 設計、データベース最適化、サーバーサイドのベストプラクティス。
+    ko: Node.js, Express, Next.js API 라우트를 위한 백엔드 아키텍처 패턴, API 설계, 데이터베이스 최적화, 서버 측 모범 사례를 다룹니다.
+    pl: Wzorce architektury backendu, projektowanie API, optymalizacja baz danych i dobre praktyki po stronie serwera dla Node.js, Express i API routes w Next.js.
+    pt: Padrões de arquitetura backend, design de API, otimização de banco de dados e boas práticas de servidor para Node.js, Express e rotas de API do Next.js.
+    pt-br: Padrões de arquitetura backend, design de API, otimização de banco de dados e boas práticas de servidor para Node.js, Express e rotas de API do Next.js.
+    pt-pt: Padrões de arquitetura de backend, design de API, otimização de bases de dados e boas práticas do lado do servidor para Node.js, Express e rotas de API do Next.js.
+    ro: Tipare de arhitectură backend, proiectare de API-uri, optimizarea bazelor de date și bune practici server-side pentru Node.js, Express și rute API Next.js.
+    ru: Архитектурные паттерны бэкенда, проектирование API, оптимизация баз данных и лучшие серверные практики для Node.js, Express и API-маршрутов Next.js.
+    th: รูปแบบสถาปัตยกรรม backend, การออกแบบ API, การปรับแต่งฐานข้อมูล และแนวปฏิบัติที่ดีฝั่งเซิร์ฟเวอร์สำหรับ Node.js, Express และ API routes ของ Next.js
+    tr: Node.js, Express ve Next.js API route'ları için backend mimari kalıpları, API tasarımı, veritabanı optimizasyonu ve sunucu tarafı en iyi uygulamaları.
+    uk: Патерни бекенд-архітектури, проєктування API, оптимізація баз даних і найкращі серверні практики для Node.js, Express та API-маршрутів Next.js.
+    vi: Mẫu kiến trúc backend, thiết kế API, tối ưu cơ sở dữ liệu và các thực hành tốt nhất phía máy chủ cho Node.js, Express và API route của Next.js.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/backend-patterns
@@ -38,6 +56,24 @@
   description:
     en: Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.
     cn: React、Next.js 的前端开发模式、状态管理、性能优化和 UI 最佳实践。
+    cs: Vzory frontendového vývoje pro React a Next.js, správa stavu, optimalizace výkonu a osvědčené postupy pro UI.
+    de: Frontend-Entwicklungsmuster für React und Next.js, State-Management, Performance-Optimierung und Best Practices für die UI.
+    es: Patrones de desarrollo frontend para React, Next.js, gestión de estado, optimización del rendimiento y buenas prácticas de UI.
+    fr: Patterns de développement frontend pour React, Next.js, gestion d'état, optimisation des performances et bonnes pratiques d'UI.
+    id: Pola pengembangan frontend untuk React, Next.js, manajemen state, optimasi performa, dan praktik terbaik UI.
+    it: Pattern di sviluppo frontend per React, Next.js, gestione dello stato, ottimizzazione delle prestazioni e best practice per la UI.
+    ja: React、Next.js、状態管理、パフォーマンス最適化、UI のベストプラクティスに関するフロントエンド開発パターン。
+    ko: React, Next.js, 상태 관리, 성능 최적화, UI 모범 사례를 아우르는 프런트엔드 개발 패턴입니다.
+    pl: Wzorce frontendowe dla React i Next.js, zarządzanie stanem, optymalizacja wydajności i dobre praktyki UI.
+    pt: Padrões de desenvolvimento frontend para React e Next.js, gerenciamento de estado, otimização de desempenho e boas práticas de UI.
+    pt-br: Padrões de desenvolvimento frontend para React e Next.js, gerenciamento de estado, otimização de desempenho e boas práticas de UI.
+    pt-pt: Padrões de desenvolvimento frontend para React, Next.js, gestão de estado, otimização de desempenho e boas práticas de UI.
+    ro: Tipare de dezvoltare frontend pentru React, Next.js, gestionarea stării, optimizarea performanței și bune practici UI.
+    ru: "Паттерны фронтенд-разработки для React и Next.js: управление состоянием, оптимизация производительности и лучшие практики UI."
+    th: รูปแบบการพัฒนา frontend สำหรับ React, Next.js, การจัดการ state, การปรับแต่งประสิทธิภาพ และแนวปฏิบัติที่ดีด้าน UI
+    tr: React ve Next.js için frontend geliştirme kalıpları, durum yönetimi, performans optimizasyonu ve UI en iyi uygulamaları.
+    uk: Патерни фронтенд-розробки для React, Next.js, керування станом, оптимізація продуктивності та найкращі практики UI.
+    vi: Mẫu phát triển frontend cho React, Next.js, quản lý state, tối ưu hiệu năng và các thực hành tốt nhất về UI.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/frontend-patterns
@@ -61,6 +97,24 @@
   description:
     en: Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications.
     cn: 地道的 Go 模式、最佳实践和构建健壮、高效、可维护 Go 应用程序的约定。
+    cs: Idiomatické vzory, osvědčené postupy a konvence jazyka Go pro tvorbu robustních, efektivních a udržovatelných aplikací.
+    de: Idiomatische Go-Muster, Best Practices und Konventionen für robuste, effiziente und wartbare Go-Anwendungen.
+    es: Patrones idiomáticos de Go, buenas prácticas y convenciones para crear aplicaciones Go robustas, eficientes y mantenibles.
+    fr: Patterns Go idiomatiques, bonnes pratiques et conventions pour créer des applications Go robustes, efficaces et maintenables.
+    id: Pola Go yang idiomatis, praktik terbaik, dan konvensi untuk membangun aplikasi Go yang tangguh, efisien, dan mudah dipelihara.
+    it: Pattern Go idiomatici, best practice e convenzioni per creare applicazioni Go robuste, efficienti e manutenibili.
+    ja: 堅牢で効率的、かつ保守しやすい Go アプリケーションを構築するための、Go らしいイディオム、ベストプラクティス、規約。
+    ko: 견고하고 효율적이며 유지보수하기 쉬운 Go 애플리케이션을 만들기 위한 관용적 Go 패턴, 모범 사례, 컨벤션입니다.
+    pl: Idiomatyczne wzorce Go, dobre praktyki i konwencje budowania solidnych, wydajnych i łatwych w utrzymaniu aplikacji w Go.
+    pt: Padrões idiomáticos de Go, boas práticas e convenções para criar aplicações Go robustas, eficientes e fáceis de manter.
+    pt-br: Padrões idiomáticos de Go, boas práticas e convenções para criar aplicações Go robustas, eficientes e fáceis de manter.
+    pt-pt: Padrões idiomáticos de Go, boas práticas e convenções para criar aplicações Go robustas, eficientes e fáceis de manter.
+    ro: Tipare Go idiomatice, bune practici și convenții pentru construirea de aplicații Go robuste, eficiente și ușor de întreținut.
+    ru: Идиоматичные паттерны Go, лучшие практики и соглашения для создания надёжных, эффективных и поддерживаемых приложений на Go.
+    th: รูปแบบ Go ตามสำนวนของภาษา แนวปฏิบัติที่ดี และข้อตกลงสำหรับสร้างแอปพลิเคชัน Go ที่แข็งแกร่ง มีประสิทธิภาพ และดูแลรักษาง่าย
+    tr: Sağlam, verimli ve bakımı kolay Go uygulamaları geliştirmek için deyimsel Go kalıpları, en iyi uygulamalar ve kurallar.
+    uk: Ідіоматичні патерни Go, найкращі практики та домовленості для створення надійних, ефективних і підтримуваних застосунків на Go.
+    vi: Các mẫu Go chuẩn phong cách, thực hành tốt nhất và quy ước để xây dựng ứng dụng Go mạnh mẽ, hiệu quả và dễ bảo trì.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/golang-patterns
@@ -85,6 +139,24 @@
   description:
     en: Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spring Boot backend work.
     cn: Spring Boot 架构模式、REST API 设计、分层服务、数据访问、缓存、异步处理和日志。用于 Java Spring Boot 后端工作。
+    cs: Vzory architektury Spring Boot, návrh REST API, vrstvené služby, přístup k datům, cachování, asynchronní zpracování a logování. Použijte při práci na backendu v Java Spring Boot.
+    de: Spring-Boot-Architekturmuster, REST-API-Design, geschichtete Services, Datenzugriff, Caching, asynchrone Verarbeitung und Logging. Verwenden bei Backend-Arbeiten mit Java Spring Boot.
+    es: Patrones de arquitectura de Spring Boot, diseño de REST API, servicios por capas, acceso a datos, caché, procesamiento asíncrono y logging. Para trabajo backend con Java Spring Boot.
+    fr: Patterns d'architecture Spring Boot, conception de REST API, services en couches, accès aux données, mise en cache, traitement asynchrone et journalisation. À utiliser pour le développement backend Java Spring Boot.
+    id: Pola arsitektur Spring Boot, desain REST API, layanan berlapis, akses data, caching, pemrosesan asinkron, dan logging. Gunakan untuk pekerjaan backend Java Spring Boot.
+    it: Pattern di architettura Spring Boot, progettazione di REST API, servizi a livelli, accesso ai dati, caching, elaborazione asincrona e logging. Da usare per il lavoro backend con Java Spring Boot.
+    ja: Spring Boot のアーキテクチャパターン、REST API 設計、レイヤー化サービス、データアクセス、キャッシュ、非同期処理、ロギング。Java Spring Boot のバックエンド開発に使用します。
+    ko: Spring Boot 아키텍처 패턴, REST API 설계, 계층형 서비스, 데이터 액세스, 캐싱, 비동기 처리, 로깅을 다룹니다. Java Spring Boot 백엔드 작업에 사용합니다.
+    pl: Wzorce architektury Spring Boot, projektowanie REST API, usługi warstwowe, dostęp do danych, cache, przetwarzanie asynchroniczne i logowanie. Do prac backendowych w Java Spring Boot.
+    pt: Padrões de arquitetura Spring Boot, design de REST API, serviços em camadas, acesso a dados, cache, processamento assíncrono e logging. Use em trabalhos de backend com Java Spring Boot.
+    pt-br: Padrões de arquitetura Spring Boot, design de REST API, serviços em camadas, acesso a dados, cache, processamento assíncrono e logging. Use em trabalhos de backend com Java Spring Boot.
+    pt-pt: Padrões de arquitetura Spring Boot, design de REST API, serviços em camadas, acesso a dados, cache, processamento assíncrono e logging. Usa para trabalho de backend em Java com Spring Boot.
+    ro: Tipare de arhitectură Spring Boot, proiectare REST API, servicii stratificate, acces la date, caching, procesare asincronă și logging. Se folosește pentru lucrul de backend în Java Spring Boot.
+    ru: "Архитектурные паттерны Spring Boot: проектирование REST API, многослойные сервисы, доступ к данным, кэширование, асинхронная обработка и логирование. Используйте для разработки бэкенда на Java Spring Boot."
+    th: รูปแบบสถาปัตยกรรม Spring Boot, การออกแบบ REST API, service แบบแบ่งชั้น, การเข้าถึงข้อมูล, caching, การประมวลผลแบบ async และ logging ใช้สำหรับงาน backend ด้วย Java Spring Boot
+    tr: Spring Boot mimari kalıpları, REST API tasarımı, katmanlı servisler, veri erişimi, önbellekleme, asenkron işleme ve loglama. Java Spring Boot backend işlerinde kullanın.
+    uk: Архітектурні патерни Spring Boot, проєктування REST API, багаторівневі сервіси, доступ до даних, кешування, асинхронна обробка та логування. Використовуйте для бекенд-розробки на Java Spring Boot.
+    vi: Mẫu kiến trúc Spring Boot, thiết kế REST API, dịch vụ phân tầng, truy cập dữ liệu, caching, xử lý bất đồng bộ và logging. Sử dụng cho công việc backend Java Spring Boot.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/springboot-patterns
@@ -108,6 +180,24 @@
   description:
     en: Use this skill when writing new features, fixing bugs, or refactoring code. Enforces test-driven development with 80%+ coverage including unit, integration, and E2E tests.
     cn: 在编写新功能、修复 bug 或重构代码时使用此技能。强制执行测试驱动开发，要求覆盖率 80% 以上，包括单元测试、集成测试和端到端测试。
+    cs: Použijte tento skill, když píšete nové funkce, opravujete chyby nebo refaktorujete kód. Vynucuje vývoj řízený testy s pokrytím přes 80 % včetně unit, integračních a E2E testů.
+    de: Diesen Skill verwenden, wenn neue Features geschrieben, Bugs behoben oder Code refaktoriert wird. Erzwingt testgetriebene Entwicklung mit über 80 % Abdeckung, einschließlich Unit-, Integrations- und E2E-Tests.
+    es: Úsala al escribir nuevas funcionalidades, corregir errores o refactorizar código. Impone el desarrollo guiado por pruebas con una cobertura de más del 80 %, incluidas pruebas unitarias, de integración y E2E.
+    fr: Utilisez cette compétence pour écrire de nouvelles fonctionnalités, corriger des bugs ou refactoriser du code. Impose le développement piloté par les tests avec plus de 80% de couverture, incluant tests unitaires, d'intégration et E2E.
+    id: Gunakan skill ini saat menulis fitur baru, memperbaiki bug, atau melakukan refactoring kode. Menerapkan pengembangan berbasis pengujian dengan cakupan 80%+ termasuk pengujian unit, integrasi, dan E2E.
+    it: Da usare quando si scrivono nuove funzionalità, si correggono bug o si fa refactoring del codice. Impone il test-driven development con copertura superiore all'80%, inclusi test unitari, di integrazione ed E2E.
+    ja: 新機能の実装、バグ修正、コードのリファクタリングを行う際に使用します。ユニット、統合、E2E テストを含むカバレッジ 80% 以上のテスト駆動開発を徹底します。
+    ko: 새 기능 작성, 버그 수정, 코드 리팩터링 시에 이 스킬을 사용합니다. 단위, 통합, E2E 테스트를 포함한 80% 이상의 커버리지로 테스트 주도 개발을 강제합니다.
+    pl: Używaj podczas pisania nowych funkcji, naprawiania błędów i refaktoryzacji kodu. Wymusza test-driven development z pokryciem 80%+, obejmującym testy jednostkowe, integracyjne i E2E.
+    pt: Use esta skill ao escrever novas funcionalidades, corrigir bugs ou refatorar código. Exige desenvolvimento orientado a testes com cobertura de 80%+, incluindo testes unitários, de integração e E2E.
+    pt-br: Use esta skill ao escrever novas funcionalidades, corrigir bugs ou refatorar código. Exige desenvolvimento orientado a testes com cobertura de 80%+, incluindo testes unitários, de integração e E2E.
+    pt-pt: Usa esta skill quando escreveres novas funcionalidades, corrigires bugs ou refatorares código. Impõe o desenvolvimento orientado por testes com mais de 80% de cobertura, incluindo testes unitários, de integração e E2E.
+    ro: Se folosește acest skill la scrierea de funcționalități noi, repararea bugurilor sau refactorizarea codului. Impune dezvoltarea ghidată de teste cu acoperire de peste 80%, inclusiv teste unitare, de integrare și E2E.
+    ru: Используйте этот навык при написании новой функциональности, исправлении багов и рефакторинге. Требует разработки через тестирование с покрытием 80%+, включая модульные, интеграционные и E2E-тесты.
+    th: ใช้ skill นี้ในการเขียนฟีเจอร์ใหม่ แก้บั๊ก หรือ refactor โค้ด บังคับใช้การพัฒนาแบบ test-driven ที่มี coverage 80%+ ครอบคลุม unit test, integration test และ E2E test
+    tr: Yeni özellik yazdığınızda, hata düzelttiğinizde veya kodu yeniden düzenlediğinizde bu beceriyi kullanın. Unit, integration ve E2E testleri dahil %80+ kapsamla test güdümlü geliştirmeyi zorunlu kılar.
+    uk: Використовуйте цю навичку, коли пишете нові функції, виправляєте баги або рефакторите код. Забезпечує розробку через тестування з покриттям 80%+, включно з unit-, інтеграційними та E2E-тестами.
+    vi: Sử dụng skill này khi viết tính năng mới, sửa lỗi hoặc refactor mã. Bắt buộc phát triển hướng kiểm thử với độ bao phủ trên 80%, gồm kiểm thử đơn vị, tích hợp và E2E.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/tdd-workflow
@@ -131,6 +221,24 @@
   description:
     en: Automatically extract reusable patterns from Claude Code sessions and save them as learned skills for future use.
     cn: 自动从 Claude Code 会话中提取可重用的模式，并将其保存为已学习的技能以供将来使用。
+    cs: Automaticky extrahuje znovupoužitelné vzory ze sezení Claude Code a ukládá je jako naučené skilly pro budoucí použití.
+    de: Extrahiert automatisch wiederverwendbare Muster aus Claude Code-Sitzungen und speichert sie als erlernte Skills zur späteren Nutzung.
+    es: Extrae automáticamente patrones reutilizables de las sesiones de Claude Code y guárdalos como skills aprendidas para usarlas en el futuro.
+    fr: Extrait automatiquement des patterns réutilisables des sessions Claude Code et les enregistre comme compétences apprises pour un usage ultérieur.
+    id: Ekstrak pola yang dapat digunakan ulang dari sesi Claude Code secara otomatis dan simpan sebagai skill yang dipelajari untuk digunakan di kemudian hari.
+    it: Estrae automaticamente pattern riutilizzabili dalle sessioni di Claude Code e li salva come skill apprese per usi futuri.
+    ja: Claude Code のセッションから再利用可能なパターンを自動抽出し、今後使える学習済みスキルとして保存します。
+    ko: Claude Code 세션에서 재사용 가능한 패턴을 자동으로 추출해 학습된 스킬로 저장하여 이후에 활용합니다.
+    pl: Automatycznie wyodrębnia wzorce wielokrotnego użytku z sesji Claude Code i zapisuje je jako wyuczone skille na przyszłość.
+    pt: Extraia automaticamente padrões reutilizáveis de sessões do Claude Code e salve-os como skills aprendidas para uso futuro.
+    pt-br: Extraia automaticamente padrões reutilizáveis de sessões do Claude Code e salve-os como skills aprendidas para uso futuro.
+    pt-pt: Extrair automaticamente padrões reutilizáveis de sessões do Claude Code e guardá-los como skills aprendidas para uso futuro.
+    ro: Extrage automat tipare reutilizabile din sesiunile Claude Code și le salvează ca skill-uri învățate, pentru utilizare ulterioară.
+    ru: Автоматически извлекает переиспользуемые паттерны из сессий Claude Code и сохраняет их как освоенные навыки на будущее.
+    th: ดึงรูปแบบที่นำกลับมาใช้ได้จากเซสชัน Claude Code โดยอัตโนมัติ แล้วบันทึกเป็น skill ที่เรียนรู้ไว้ใช้ในอนาคต
+    tr: Claude Code oturumlarından yeniden kullanılabilir kalıpları otomatik olarak çıkarır ve ileride kullanılmak üzere öğrenilmiş beceriler olarak kaydeder.
+    uk: Автоматично видобувайте повторно використовувані патерни із сесій Claude Code та зберігайте їх як вивчені навички на майбутнє.
+    vi: Tự động trích xuất các mẫu tái sử dụng được từ các phiên Claude Code và lưu thành skill đã học để dùng sau này.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/continuous-learning
@@ -155,6 +263,24 @@
   description:
     en: PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices.
     cn: PostgreSQL 数据库模式，包括查询优化、模式设计、索引和安全。基于 Supabase 最佳实践。
+    cs: Databázové vzory PostgreSQL pro optimalizaci dotazů, návrh schématu, indexování a zabezpečení. Vychází z osvědčených postupů Supabase.
+    de: PostgreSQL-Datenbankmuster für Abfrageoptimierung, Schema-Design, Indizierung und Sicherheit. Basiert auf den Best Practices von Supabase.
+    es: Patrones de bases de datos PostgreSQL para optimización de consultas, diseño de esquemas, indexación y seguridad. Basados en las buenas prácticas de Supabase.
+    fr: Patterns de base de données PostgreSQL pour l'optimisation des requêtes, la conception de schémas, l'indexation et la sécurité. Fondés sur les bonnes pratiques Supabase.
+    id: Pola database PostgreSQL untuk optimasi kueri, desain skema, pengindeksan, dan keamanan. Berdasarkan praktik terbaik Supabase.
+    it: Pattern per database PostgreSQL per ottimizzazione delle query, progettazione dello schema, indicizzazione e sicurezza. Basati sulle best practice di Supabase.
+    ja: クエリ最適化、スキーマ設計、インデックス、セキュリティに関する PostgreSQL のデータベースパターン。Supabase のベストプラクティスに基づいています。
+    ko: 쿼리 최적화, 스키마 설계, 인덱싱, 보안을 위한 PostgreSQL 데이터베이스 패턴입니다. Supabase 모범 사례를 기반으로 합니다.
+    pl: "Wzorce baz danych PostgreSQL: optymalizacja zapytań, projektowanie schematu, indeksowanie i bezpieczeństwo. Na podstawie dobrych praktyk Supabase."
+    pt: Padrões de banco de dados PostgreSQL para otimização de consultas, design de schema, indexação e segurança. Baseado nas boas práticas do Supabase.
+    pt-br: Padrões de banco de dados PostgreSQL para otimização de consultas, design de schema, indexação e segurança. Baseado nas boas práticas do Supabase.
+    pt-pt: Padrões de bases de dados PostgreSQL para otimização de consultas, design de esquemas, indexação e segurança. Baseados nas boas práticas da Supabase.
+    ro: Tipare de baze de date PostgreSQL pentru optimizarea interogărilor, proiectarea schemei, indexare și securitate. Bazate pe bunele practici Supabase.
+    ru: Паттерны PostgreSQL для оптимизации запросов, проектирования схем, индексации и безопасности. Основано на лучших практиках Supabase.
+    th: รูปแบบการใช้ฐานข้อมูล PostgreSQL สำหรับการปรับแต่ง query, การออกแบบ schema, การทำ index และความปลอดภัย อิงตามแนวปฏิบัติที่ดีของ Supabase
+    tr: Sorgu optimizasyonu, şema tasarımı, indeksleme ve güvenlik için PostgreSQL veritabanı kalıpları. Supabase en iyi uygulamalarına dayanır.
+    uk: Патерни баз даних PostgreSQL для оптимізації запитів, проєктування схем, індексування та безпеки. Засновано на найкращих практиках Supabase.
+    vi: Mẫu cơ sở dữ liệu PostgreSQL cho tối ưu truy vấn, thiết kế schema, đánh chỉ mục và bảo mật. Dựa trên các thực hành tốt nhất của Supabase.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/postgres-patterns
@@ -179,6 +305,24 @@
   description:
     en: JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.
     cn: Spring Boot 中的 JPA/Hibernate 模式，包括实体设计、关系、查询优化、事务、审计、索引、分页和连接池。
+    cs: Vzory JPA/Hibernate pro návrh entit, vztahy, optimalizaci dotazů, transakce, auditování, indexování, stránkování a pooling ve Spring Boot.
+    de: JPA/Hibernate-Muster für Entity-Design, Beziehungen, Abfrageoptimierung, Transaktionen, Auditing, Indizierung, Paginierung und Pooling in Spring Boot.
+    es: Patrones de JPA/Hibernate para diseño de entidades, relaciones, optimización de consultas, transacciones, auditoría, indexación, paginación y pooling en Spring Boot.
+    fr: Patterns JPA/Hibernate pour la conception d'entités, les relations, l'optimisation des requêtes, les transactions, l'audit, l'indexation, la pagination et le pooling dans Spring Boot.
+    id: Pola JPA/Hibernate untuk desain entitas, relasi, optimasi kueri, transaksi, audit, pengindeksan, paginasi, dan pooling di Spring Boot.
+    it: Pattern JPA/Hibernate per progettazione delle entità, relazioni, ottimizzazione delle query, transazioni, auditing, indicizzazione, paginazione e pooling in Spring Boot.
+    ja: Spring Boot におけるエンティティ設計、リレーション、クエリ最適化、トランザクション、監査、インデックス、ページネーション、コネクションプーリングの JPA/Hibernate パターン。
+    ko: Spring Boot에서 엔터티 설계, 연관관계, 쿼리 최적화, 트랜잭션, 감사, 인덱싱, 페이지네이션, 풀링을 위한 JPA/Hibernate 패턴입니다.
+    pl: "Wzorce JPA/Hibernate w Spring Boot: projektowanie encji, relacje, optymalizacja zapytań, transakcje, audyt, indeksowanie, paginacja i pule połączeń."
+    pt: Padrões JPA/Hibernate para design de entidades, relacionamentos, otimização de consultas, transações, auditoria, indexação, paginação e pooling no Spring Boot.
+    pt-br: Padrões JPA/Hibernate para design de entidades, relacionamentos, otimização de consultas, transações, auditoria, indexação, paginação e pooling no Spring Boot.
+    pt-pt: Padrões JPA/Hibernate para design de entidades, relações, otimização de consultas, transações, auditoria, indexação, paginação e pooling em Spring Boot.
+    ro: Tipare JPA/Hibernate pentru proiectarea entităților, relații, optimizarea interogărilor, tranzacții, audit, indexare, paginare și pooling în Spring Boot.
+    ru: "Паттерны JPA/Hibernate для Spring Boot: проектирование сущностей, связи, оптимизация запросов, транзакции, аудит, индексация, пагинация и пулы соединений."
+    th: รูปแบบ JPA/Hibernate สำหรับการออกแบบ entity, ความสัมพันธ์, การปรับแต่ง query, transaction, auditing, การทำ index, pagination และ pooling ใน Spring Boot
+    tr: Spring Boot'ta varlık tasarımı, ilişkiler, sorgu optimizasyonu, transaction'lar, denetim kaydı, indeksleme, sayfalama ve bağlantı havuzu için JPA/Hibernate kalıpları.
+    uk: Патерни JPA/Hibernate для проєктування сутностей, зв'язків, оптимізації запитів, транзакцій, аудиту, індексування, пагінації та пулінгу в Spring Boot.
+    vi: Mẫu JPA/Hibernate cho thiết kế entity, quan hệ, tối ưu truy vấn, giao dịch, kiểm toán, đánh chỉ mục, phân trang và pooling trong Spring Boot.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/jpa-patterns
@@ -203,6 +347,24 @@
   description:
     en: Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.
     cn: 在添加身份验证、处理用户输入、使用密钥、创建 API 端点或实现支付/敏感功能时使用此技能。提供全面的安全检查清单和模式。
+    cs: Použijte tento skill, když přidáváte autentizaci, zpracováváte uživatelský vstup, pracujete se secrets, vytváříte API endpointy nebo implementujete platby či citlivé funkce. Poskytuje komplexní bezpečnostní checklist a vzory.
+    de: Diesen Skill verwenden, wenn Authentifizierung hinzugefügt, Benutzereingaben verarbeitet, mit Secrets gearbeitet, API-Endpunkte erstellt oder Zahlungs- bzw. sensible Funktionen implementiert werden. Bietet eine umfassende Sicherheits-Checkliste und Muster.
+    es: Úsala al añadir autenticación, gestionar entradas de usuario, trabajar con secretos, crear endpoints de API o implementar funciones de pago o sensibles. Ofrece una lista de comprobación y patrones de seguridad completos.
+    fr: Utilisez cette compétence pour ajouter l'authentification, traiter les saisies utilisateur, manipuler des secrets, créer des endpoints d'API ou implémenter des fonctionnalités de paiement ou sensibles. Fournit une checklist de sécurité complète et des patterns.
+    id: Gunakan skill ini saat menambahkan autentikasi, menangani input pengguna, bekerja dengan secret, membuat endpoint API, atau mengimplementasikan fitur pembayaran/sensitif. Menyediakan daftar periksa dan pola keamanan yang lengkap.
+    it: Da usare quando si aggiunge l'autenticazione, si gestisce l'input utente, si lavora con i segreti, si creano endpoint API o si implementano funzionalità di pagamento o sensibili. Fornisce una checklist di sicurezza completa e pattern.
+    ja: 認証の追加、ユーザー入力の処理、シークレットの扱い、API エンドポイントの作成、決済や機密性の高い機能の実装を行う際に使用します。包括的なセキュリティチェックリストとパターンを提供します。
+    ko: 인증 추가, 사용자 입력 처리, 시크릿 취급, API 엔드포인트 생성, 결제/민감 기능 구현 시에 이 스킬을 사용합니다. 종합적인 보안 체크리스트와 패턴을 제공합니다.
+    pl: Używaj przy dodawaniu uwierzytelniania, obsłudze danych od użytkownika, pracy z sekretami, tworzeniu endpointów API lub wdrażaniu płatności i wrażliwych funkcji. Zawiera pełną listę kontrolną i wzorce bezpieczeństwa.
+    pt: Use esta skill ao adicionar autenticação, tratar entradas de usuários, trabalhar com segredos, criar endpoints de API ou implementar pagamentos e recursos sensíveis. Oferece checklist de segurança completo e padrões.
+    pt-br: Use esta skill ao adicionar autenticação, tratar entradas de usuários, trabalhar com segredos, criar endpoints de API ou implementar pagamentos e recursos sensíveis. Oferece checklist de segurança completo e padrões.
+    pt-pt: Usa esta skill quando adicionares autenticação, tratares entradas do utilizador, trabalhares com segredos, criares endpoints de API ou implementares funcionalidades de pagamento/sensíveis. Fornece uma checklist de segurança e padrões abrangentes.
+    ro: Se folosește acest skill la adăugarea autentificării, gestionarea datelor introduse de utilizatori, lucrul cu secrete, crearea de endpointuri API sau implementarea funcționalităților de plată ori sensibile. Oferă o listă de verificare și tipare de securitate cuprinzătoare.
+    ru: Используйте этот навык при добавлении аутентификации, обработке пользовательского ввода, работе с секретами, создании эндпоинтов API, реализации платежей или чувствительной функциональности. Содержит подробный чек-лист безопасности и паттерны.
+    th: ใช้ skill นี้ในการเพิ่มระบบยืนยันตัวตน จัดการข้อมูลจากผู้ใช้ ทำงานกับ secret สร้าง API endpoint หรือพัฒนาฟีเจอร์การชำระเงิน/ข้อมูลอ่อนไหว มีเช็กลิสต์และรูปแบบด้านความปลอดภัยอย่างครบถ้วน
+    tr: Kimlik doğrulama eklediğinizde, kullanıcı girdisi işlediğinizde, gizli bilgilerle çalıştığınızda, API endpoint'leri oluşturduğunuzda veya ödeme ya da hassas özellikler geliştirdiğinizde bu beceriyi kullanın. Kapsamlı güvenlik kontrol listesi ve kalıpları sunar.
+    uk: Використовуйте цю навичку, коли додаєте автентифікацію, обробляєте введення користувача, працюєте із секретами, створюєте API-ендпоінти або реалізуєте платежі чи чутливі функції. Надає повний чекліст безпеки та патерни.
+    vi: Sử dụng skill này khi thêm xác thực, xử lý dữ liệu người dùng nhập, làm việc với secret, tạo API endpoint hoặc triển khai tính năng thanh toán/nhạy cảm. Cung cấp danh sách kiểm tra và mẫu bảo mật toàn diện.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/security-review
@@ -228,6 +390,24 @@
   description:
     en: Universal coding standards, best practices, and patterns for TypeScript, JavaScript, React, and Node.js development.
     cn: TypeScript、JavaScript、React 和 Node.js 开发的通用编码标准、最佳实践和模式。
+    cs: Univerzální standardy kódování, osvědčené postupy a vzory pro vývoj v TypeScript, JavaScript, React a Node.js.
+    de: Universelle Coding-Standards, Best Practices und Muster für die Entwicklung mit TypeScript, JavaScript, React und Node.js.
+    es: Estándares de programación, buenas prácticas y patrones universales para el desarrollo con TypeScript, JavaScript, React y Node.js.
+    fr: Standards de code universels, bonnes pratiques et patterns pour le développement TypeScript, JavaScript, React et Node.js.
+    id: Standar penulisan kode, praktik terbaik, dan pola universal untuk pengembangan TypeScript, JavaScript, React, dan Node.js.
+    it: Standard di codifica universali, best practice e pattern per lo sviluppo con TypeScript, JavaScript, React e Node.js.
+    ja: TypeScript、JavaScript、React、Node.js 開発のための汎用的なコーディング標準、ベストプラクティス、パターン。
+    ko: TypeScript, JavaScript, React, Node.js 개발을 위한 범용 코딩 표준, 모범 사례, 패턴입니다.
+    pl: Uniwersalne standardy kodowania, dobre praktyki i wzorce dla TypeScript, JavaScript, React i Node.js.
+    pt: Padrões universais de codificação, boas práticas e padrões de projeto para desenvolvimento em TypeScript, JavaScript, React e Node.js.
+    pt-br: Padrões universais de codificação, boas práticas e padrões de projeto para desenvolvimento em TypeScript, JavaScript, React e Node.js.
+    pt-pt: Normas de programação universais, boas práticas e padrões para desenvolvimento em TypeScript, JavaScript, React e Node.js.
+    ro: Standarde universale de codare, bune practici și tipare pentru dezvoltarea în TypeScript, JavaScript, React și Node.js.
+    ru: Универсальные стандарты кодирования, лучшие практики и паттерны разработки на TypeScript, JavaScript, React и Node.js.
+    th: มาตรฐานการเขียนโค้ด แนวปฏิบัติที่ดี และรูปแบบที่ใช้ได้ทั่วไปสำหรับการพัฒนา TypeScript, JavaScript, React และ Node.js
+    tr: TypeScript, JavaScript, React ve Node.js geliştirme için evrensel kodlama standartları, en iyi uygulamalar ve kalıplar.
+    uk: Універсальні стандарти кодування, найкращі практики та патерни для розробки на TypeScript, JavaScript, React і Node.js.
+    vi: Tiêu chuẩn viết mã, thực hành tốt nhất và mẫu dùng chung cho phát triển TypeScript, JavaScript, React và Node.js.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/coding-standards
@@ -251,6 +431,24 @@
   description:
     en: "A comprehensive verification system for Claude Code sessions."
     cn: "Claude Code 会话的全面验证系统。"
+    cs: Komplexní verifikační systém pro sezení Claude Code.
+    de: Ein umfassendes Verifikationssystem für Claude Code-Sitzungen.
+    es: Un sistema de verificación completo para sesiones de Claude Code.
+    fr: Un système de vérification complet pour les sessions Claude Code.
+    id: Sistem verifikasi menyeluruh untuk sesi Claude Code.
+    it: Un sistema di verifica completo per le sessioni di Claude Code.
+    ja: Claude Code セッション向けの包括的な検証システム。
+    ko: Claude Code 세션을 위한 종합 검증 시스템입니다.
+    pl: Kompleksowy system weryfikacji dla sesji Claude Code.
+    pt: Um sistema de verificação abrangente para sessões do Claude Code.
+    pt-br: Um sistema de verificação abrangente para sessões do Claude Code.
+    pt-pt: Um sistema de verificação abrangente para sessões do Claude Code.
+    ro: Un sistem de verificare complet pentru sesiunile Claude Code.
+    ru: Комплексная система верификации для сессий Claude Code.
+    th: ระบบตรวจสอบยืนยันแบบครบวงจรสำหรับเซสชัน Claude Code
+    tr: Claude Code oturumları için kapsamlı bir doğrulama sistemi.
+    uk: Комплексна система верифікації для сесій Claude Code.
+    vi: Hệ thống xác minh toàn diện cho các phiên Claude Code.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/verification-loop
@@ -275,6 +473,24 @@
   description:
     en: ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.
     cn: ClickHouse 数据库模式、查询优化、分析和高性能分析工作负载的数据工程最佳实践。
+    cs: Databázové vzory ClickHouse, optimalizace dotazů, analytika a osvědčené postupy datového inženýrství pro vysoce výkonné analytické zátěže.
+    de: ClickHouse-Datenbankmuster, Abfrageoptimierung, Analytics und Best Practices im Data Engineering für leistungsstarke analytische Workloads.
+    es: Patrones de bases de datos ClickHouse, optimización de consultas, analítica y buenas prácticas de ingeniería de datos para cargas analíticas de alto rendimiento.
+    fr: Patterns de base de données ClickHouse, optimisation des requêtes, analytique et bonnes pratiques d'ingénierie des données pour des charges analytiques hautes performances.
+    id: Pola database ClickHouse, optimasi kueri, analitik, dan praktik terbaik rekayasa data untuk beban kerja analitis berkinerja tinggi.
+    it: Pattern per database ClickHouse, ottimizzazione delle query, analisi e best practice di data engineering per carichi analitici ad alte prestazioni.
+    ja: 高性能な分析ワークロード向けの ClickHouse データベースパターン、クエリ最適化、分析、データエンジニアリングのベストプラクティス。
+    ko: 고성능 분석 워크로드를 위한 ClickHouse 데이터베이스 패턴, 쿼리 최적화, 분석, 데이터 엔지니어링 모범 사례입니다.
+    pl: Wzorce baz danych ClickHouse, optymalizacja zapytań, analityka i dobre praktyki inżynierii danych dla wydajnych obciążeń analitycznych.
+    pt: Padrões de banco de dados ClickHouse, otimização de consultas, analytics e boas práticas de engenharia de dados para cargas analíticas de alto desempenho.
+    pt-br: Padrões de banco de dados ClickHouse, otimização de consultas, analytics e boas práticas de engenharia de dados para cargas analíticas de alto desempenho.
+    pt-pt: Padrões de bases de dados ClickHouse, otimização de consultas, análise e boas práticas de engenharia de dados para cargas de trabalho analíticas de elevado desempenho.
+    ro: Tipare de baze de date ClickHouse, optimizarea interogărilor, analiză și bune practici de inginerie a datelor pentru sarcini analitice de înaltă performanță.
+    ru: Паттерны ClickHouse, оптимизация запросов, аналитика и лучшие практики инженерии данных для высокопроизводительных аналитических нагрузок.
+    th: รูปแบบการใช้ฐานข้อมูล ClickHouse, การปรับแต่ง query, การวิเคราะห์ข้อมูล และแนวปฏิบัติที่ดีด้าน data engineering สำหรับงานวิเคราะห์ประสิทธิภาพสูง
+    tr: Yüksek performanslı analitik iş yükleri için ClickHouse veritabanı kalıpları, sorgu optimizasyonu, analitik ve veri mühendisliği en iyi uygulamaları.
+    uk: Патерни баз даних ClickHouse, оптимізація запитів, аналітика та найкращі практики інженерії даних для високопродуктивних аналітичних навантажень.
+    vi: Mẫu cơ sở dữ liệu ClickHouse, tối ưu truy vấn, phân tích và các thực hành kỹ thuật dữ liệu tốt nhất cho khối lượng công việc phân tích hiệu năng cao.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/clickhouse-io
@@ -298,6 +514,24 @@
   description:
     en: Pattern for progressively refining context retrieval to solve the subagent context problem
     cn: 逐步改进上下文检索以解决子代理上下文问题的模式
+    cs: Vzor pro postupné zpřesňování načítání kontextu, který řeší problém s kontextem u subagentů
+    de: Muster zur schrittweisen Verfeinerung des Kontextabrufs, um das Kontextproblem von Subagenten zu lösen
+    es: Patrón para refinar progresivamente la recuperación de contexto y resolver el problema del contexto de los subagentes
+    fr: Pattern d'affinage progressif de la récupération de contexte pour résoudre le problème de contexte des sous-agents
+    id: Pola untuk menyempurnakan pengambilan konteks secara bertahap guna mengatasi masalah konteks subagent
+    it: Pattern per affinare progressivamente il recupero del contesto e risolvere il problema del contesto dei subagenti
+    ja: サブエージェントのコンテキスト問題を解決するために、コンテキスト取得を段階的に洗練させるパターン。
+    ko: 서브에이전트의 컨텍스트 문제를 해결하기 위해 컨텍스트 검색을 점진적으로 개선하는 패턴입니다.
+    pl: Wzorzec stopniowego doprecyzowywania pobieranego kontekstu, który rozwiązuje problem kontekstu subagentów
+    pt: Padrão para refinar progressivamente a recuperação de contexto e resolver o problema de contexto dos subagentes
+    pt-br: Padrão para refinar progressivamente a recuperação de contexto e resolver o problema de contexto dos subagentes
+    pt-pt: Padrão para refinar progressivamente a obtenção de contexto e resolver o problema de contexto dos subagentes
+    ro: Tipar de rafinare progresivă a extragerii contextului pentru a rezolva problema contextului în subagenți
+    ru: Паттерн постепенного уточнения извлекаемого контекста для решения проблемы контекста у субагентов
+    th: รูปแบบสำหรับปรับการดึง context ให้ละเอียดขึ้นทีละขั้น เพื่อแก้ปัญหา context ของ subagent
+    tr: Alt ajan bağlam sorununu çözmek için bağlam getirmeyi kademeli olarak iyileştirme kalıbı
+    uk: Патерн поступового уточнення пошуку контексту для розв'язання проблеми контексту субагентів
+    vi: Mẫu tinh chỉnh dần việc truy xuất ngữ cảnh để giải quyết vấn đề ngữ cảnh của subagent
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/iterative-retrieval
@@ -322,6 +556,24 @@
   description:
     en: Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.
     cn: Java Spring Boot 服务中 Spring Security 最佳实践，包括身份验证/授权、验证、CSRF、密钥、请求头、限流和依赖安全。
+    cs: Osvědčené postupy Spring Security pro authn/authz, validaci, CSRF, secrets, hlavičky, rate limiting a bezpečnost závislostí ve službách Java Spring Boot.
+    de: Best Practices von Spring Security zu Authentifizierung/Autorisierung, Validierung, CSRF, Secrets, Headern, Rate Limiting und Abhängigkeitssicherheit in Java-Spring-Boot-Services.
+    es: Buenas prácticas de Spring Security para authn/authz, validación, CSRF, secretos, cabeceras, limitación de tasa y seguridad de dependencias en servicios Java Spring Boot.
+    fr: Bonnes pratiques Spring Security pour l'authentification et l'autorisation, la validation, le CSRF, les secrets, les en-têtes, la limitation de débit et la sécurité des dépendances dans les services Java Spring Boot.
+    id: Praktik terbaik Spring Security untuk authn/authz, validasi, CSRF, secret, header, pembatasan laju, dan keamanan dependensi pada layanan Java Spring Boot.
+    it: Best practice di Spring Security per autenticazione/autorizzazione, validazione, CSRF, segreti, header, rate limiting e sicurezza delle dipendenze nei servizi Java Spring Boot.
+    ja: Java Spring Boot サービスにおける認証/認可、バリデーション、CSRF、シークレット、ヘッダー、レート制限、依存関係の安全性に関する Spring Security のベストプラクティス。
+    ko: Java Spring Boot 서비스의 인증/인가, 유효성 검사, CSRF, 시크릿, 헤더, 속도 제한, 의존성 보안을 위한 Spring Security 모범 사례입니다.
+    pl: Dobre praktyki Spring Security dotyczące authn/authz, walidacji, CSRF, sekretów, nagłówków, rate limitingu i bezpieczeństwa zależności w usługach Java Spring Boot.
+    pt: Boas práticas do Spring Security para authn/authz, validação, CSRF, segredos, headers, rate limiting e segurança de dependências em serviços Java Spring Boot.
+    pt-br: Boas práticas do Spring Security para authn/authz, validação, CSRF, segredos, headers, rate limiting e segurança de dependências em serviços Java Spring Boot.
+    pt-pt: Boas práticas de Spring Security para autenticação/autorização, validação, CSRF, segredos, cabeçalhos, rate limiting e segurança de dependências em serviços Java Spring Boot.
+    ro: Bune practici Spring Security pentru authn/authz, validare, CSRF, secrete, antete, limitarea ratei și securitatea dependențelor în servicii Java Spring Boot.
+    ru: "Лучшие практики Spring Security для сервисов на Java Spring Boot: аутентификация и авторизация, валидация, CSRF, секреты, заголовки, ограничение частоты запросов и безопасность зависимостей."
+    th: แนวปฏิบัติที่ดีของ Spring Security สำหรับ authn/authz, validation, CSRF, secret, header, rate limiting และความปลอดภัยของ dependency ใน service ที่ใช้ Java Spring Boot
+    tr: Java Spring Boot servislerinde kimlik doğrulama/yetkilendirme, girdi doğrulama, CSRF, gizli bilgiler, header'lar, hız sınırlama ve bağımlılık güvenliği için Spring Security en iyi uygulamaları.
+    uk: Найкращі практики Spring Security для автентифікації та авторизації, валідації, CSRF, секретів, заголовків, обмеження частоти запитів і безпеки залежностей у сервісах Java Spring Boot.
+    vi: Thực hành tốt nhất của Spring Security về authn/authz, kiểm tra hợp lệ, CSRF, secret, header, giới hạn tốc độ và bảo mật phụ thuộc trong các dịch vụ Java Spring Boot.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/springboot-security
@@ -346,6 +598,24 @@
   description:
     en: Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.
     cn: 使用 JUnit 5、Mockito、MockMvc、Testcontainers 和 JaCoCo 进行 Spring Boot 测试驱动开发。在添加功能、修复 bug 或重构时使用。
+    cs: Vývoj řízený testy pro Spring Boot s JUnit 5, Mockito, MockMvc, Testcontainers a JaCoCo. Použijte, když přidáváte funkce, opravujete chyby nebo refaktorujete.
+    de: Testgetriebene Entwicklung für Spring Boot mit JUnit 5, Mockito, MockMvc, Testcontainers und JaCoCo. Verwenden, wenn Features hinzugefügt, Bugs behoben oder Code refaktoriert wird.
+    es: Desarrollo guiado por pruebas para Spring Boot con JUnit 5, Mockito, MockMvc, Testcontainers y JaCoCo. Úsalo al añadir funcionalidades, corregir errores o refactorizar.
+    fr: Développement piloté par les tests pour Spring Boot avec JUnit 5, Mockito, MockMvc, Testcontainers et JaCoCo. À utiliser lorsque vous ajoutez des fonctionnalités, corrigez des bugs ou refactorisez.
+    id: Pengembangan berbasis pengujian untuk Spring Boot menggunakan JUnit 5, Mockito, MockMvc, Testcontainers, dan JaCoCo. Gunakan saat menambahkan fitur, memperbaiki bug, atau melakukan refactoring.
+    it: Test-driven development per Spring Boot con JUnit 5, Mockito, MockMvc, Testcontainers e JaCoCo. Da usare quando si aggiungono funzionalità, si correggono bug o si fa refactoring.
+    ja: JUnit 5、Mockito、MockMvc、Testcontainers、JaCoCo を使った Spring Boot のテスト駆動開発。機能追加、バグ修正、リファクタリングを行う際に使用します。
+    ko: JUnit 5, Mockito, MockMvc, Testcontainers, JaCoCo를 사용한 Spring Boot 테스트 주도 개발입니다. 기능 추가, 버그 수정, 리팩터링 시에 사용합니다.
+    pl: Test-driven development dla Spring Boot z JUnit 5, Mockito, MockMvc, Testcontainers i JaCoCo. Używaj podczas dodawania funkcji, naprawiania błędów i refaktoryzacji.
+    pt: Desenvolvimento orientado a testes para Spring Boot com JUnit 5, Mockito, MockMvc, Testcontainers e JaCoCo. Use quando adicionar funcionalidades, corrigir bugs ou refatorar.
+    pt-br: Desenvolvimento orientado a testes para Spring Boot com JUnit 5, Mockito, MockMvc, Testcontainers e JaCoCo. Use quando adicionar funcionalidades, corrigir bugs ou refatorar.
+    pt-pt: Desenvolvimento orientado por testes para Spring Boot com JUnit 5, Mockito, MockMvc, Testcontainers e JaCoCo. Usa quando adicionares funcionalidades, corrigires bugs ou refatorares.
+    ro: Dezvoltare ghidată de teste pentru Spring Boot cu JUnit 5, Mockito, MockMvc, Testcontainers și JaCoCo. Se folosește la adăugarea de funcționalități, repararea bugurilor sau refactorizare.
+    ru: Разработка через тестирование для Spring Boot с JUnit 5, Mockito, MockMvc, Testcontainers и JaCoCo. Используйте при добавлении функциональности, исправлении багов и рефакторинге.
+    th: การพัฒนาแบบ test-driven สำหรับ Spring Boot ด้วย JUnit 5, Mockito, MockMvc, Testcontainers และ JaCoCo ใช้ในการเพิ่มฟีเจอร์ แก้บั๊ก หรือ refactor
+    tr: JUnit 5, Mockito, MockMvc, Testcontainers ve JaCoCo ile Spring Boot için test güdümlü geliştirme. Özellik eklediğinizde, hata düzelttiğinizde veya kodu yeniden düzenlediğinizde kullanın.
+    uk: Розробка через тестування для Spring Boot з JUnit 5, Mockito, MockMvc, Testcontainers та JaCoCo. Використовуйте, коли додаєте функції, виправляєте баги або рефакторите.
+    vi: Phát triển hướng kiểm thử cho Spring Boot bằng JUnit 5, Mockito, MockMvc, Testcontainers và JaCoCo. Sử dụng khi thêm tính năng, sửa lỗi hoặc refactor.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/springboot-tdd
@@ -370,6 +640,24 @@
   description:
     en: Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices.
     cn: Go 测试模式，包括表驱动测试、子测试、性能测试、模糊测试和测试覆盖率。遵循 TDD 方法论和地道的 Go 实践。
+    cs: Vzory testování v Go včetně tabulkových testů, subtestů, benchmarků, fuzzingu a pokrytí testy. Řídí se metodikou TDD a idiomatickými postupy Go.
+    de: Go-Testmuster einschließlich tabellengesteuerter Tests, Subtests, Benchmarks, Fuzzing und Testabdeckung. Folgt der TDD-Methodik mit idiomatischen Go-Praktiken.
+    es: Patrones de testing en Go, como pruebas basadas en tablas, subtests, benchmarks, fuzzing y cobertura. Sigue la metodología TDD con prácticas idiomáticas de Go.
+    fr: Patterns de test Go, dont les tests pilotés par tables, les sous-tests, les benchmarks, le fuzzing et la couverture de test. Suit la méthodologie TDD avec des pratiques Go idiomatiques.
+    id: Pola pengujian Go termasuk pengujian berbasis tabel, subtest, benchmark, fuzzing, dan cakupan pengujian. Mengikuti metodologi TDD dengan praktik Go yang idiomatis.
+    it: Pattern di testing in Go, inclusi test table-driven, subtest, benchmark, fuzzing e copertura dei test. Segue la metodologia TDD con pratiche Go idiomatiche.
+    ja: テーブル駆動テスト、サブテスト、ベンチマーク、ファジング、テストカバレッジを含む Go のテストパターン。Go らしい書き方で TDD の手法に従います。
+    ko: 테이블 기반 테스트, 서브테스트, 벤치마크, 퍼징, 테스트 커버리지를 포함한 Go 테스트 패턴입니다. 관용적 Go 관행과 함께 TDD 방법론을 따릅니다.
+    pl: "Wzorce testowania w Go: testy tabelaryczne, podtesty, benchmarki, fuzzing i pokrycie testami. Zgodne z metodyką TDD i idiomatycznymi praktykami Go."
+    pt: Padrões de testes em Go, incluindo testes orientados a tabelas, subtestes, benchmarks, fuzzing e cobertura. Segue a metodologia TDD com práticas idiomáticas de Go.
+    pt-br: Padrões de testes em Go, incluindo testes orientados a tabelas, subtestes, benchmarks, fuzzing e cobertura. Segue a metodologia TDD com práticas idiomáticas de Go.
+    pt-pt: Padrões de testes em Go, incluindo testes orientados por tabelas, subtestes, benchmarks, fuzzing e cobertura de testes. Segue a metodologia TDD com práticas idiomáticas de Go.
+    ro: Tipare de testare Go, inclusiv teste bazate pe tabele, subteste, benchmarkuri, fuzzing și acoperirea testelor. Urmează metodologia TDD cu practici Go idiomatice.
+    ru: "Паттерны тестирования в Go: табличные тесты, подтесты, бенчмарки, фаззинг и покрытие. Следует методологии TDD и идиоматичным практикам Go."
+    th: รูปแบบการทดสอบใน Go รวมถึง table-driven test, subtest, benchmark, fuzzing และ test coverage ยึดตามระเบียบวิธี TDD พร้อมแนวปฏิบัติตามสำนวน Go
+    tr: Tablo güdümlü testler, alt testler, benchmark'lar, fuzzing ve test kapsamı dahil Go test kalıpları. Deyimsel Go pratikleriyle TDD metodolojisini izler.
+    uk: Патерни тестування в Go, зокрема табличні тести, субтести, бенчмарки, фазинг і покриття тестами. Дотримується методології TDD та ідіоматичних практик Go.
+    vi: Mẫu kiểm thử Go gồm kiểm thử dạng bảng, subtest, benchmark, fuzzing và độ bao phủ kiểm thử. Tuân theo phương pháp TDD với các thực hành Go chuẩn phong cách.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/golang-testing
@@ -393,6 +681,24 @@
   description:
     en: "Example project-specific skill template based on a real production application."
     cn: "基于真实生产应用的项目特定技能模板示例。"
+    cs: Ukázková šablona skillu pro konkrétní projekt založená na skutečné produkční aplikaci.
+    de: Beispielvorlage für einen projektspezifischen Skill auf Basis einer echten Produktionsanwendung.
+    es: Plantilla de ejemplo de una skill específica de proyecto, basada en una aplicación real en producción.
+    fr: Exemple de modèle de compétence propre à un projet, fondé sur une véritable application en production.
+    id: Contoh templat skill khusus proyek berdasarkan aplikasi produksi nyata.
+    it: Esempio di template di skill specifica per un progetto, basato su un'applicazione reale in produzione.
+    ja: 実際の本番アプリケーションをもとにした、プロジェクト固有スキルのテンプレート例。
+    ko: 실제 프로덕션 애플리케이션을 바탕으로 한 프로젝트 전용 스킬 템플릿 예시입니다.
+    pl: Przykładowy szablon skilla dla konkretnego projektu, oparty na prawdziwej aplikacji produkcyjnej.
+    pt: Exemplo de template de skill específica de projeto, baseado em uma aplicação real em produção.
+    pt-br: Exemplo de template de skill específica de projeto, baseado em uma aplicação real em produção.
+    pt-pt: Exemplo de modelo de skill específica de um projeto, baseado numa aplicação real em produção.
+    ro: Exemplu de șablon de skill specific unui proiect, bazat pe o aplicație reală din producție.
+    ru: Пример шаблона навыка для конкретного проекта, основанный на реальном продакшн-приложении.
+    th: ตัวอย่างเทมเพลต skill เฉพาะโปรเจกต์ที่อิงจากแอปพลิเคชันจริงบน production
+    tr: Gerçek bir üretim uygulamasına dayanan, projeye özel örnek beceri şablonu.
+    uk: Приклад шаблону проєктної навички на основі реального продакшн-застосунку.
+    vi: Mẫu skill ví dụ dành riêng cho dự án, dựa trên một ứng dụng thực tế đang chạy production.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/project-guidelines-example
@@ -416,6 +722,24 @@
   description:
     en: Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.
     cn: 建议在逻辑间隔进行手动上下文压缩，以在任务阶段之间保留上下文，而不是任意的自动压缩。
+    cs: Navrhuje ruční kompakci kontextu v logických intervalech, aby se kontext zachoval napříč fázemi úlohy, místo nahodilé automatické kompakce.
+    de: Schlägt manuelle Kontextkomprimierung an logischen Punkten vor, um den Kontext über Aufgabenphasen hinweg zu erhalten, statt beliebig automatisch zu komprimieren.
+    es: Sugiere compactar el contexto manualmente en intervalos lógicos para conservarlo entre las fases de una tarea, en lugar de una compactación automática arbitraria.
+    fr: Suggère une compaction manuelle du contexte à des intervalles logiques pour préserver le contexte entre les phases d'une tâche, plutôt qu'une auto-compaction arbitraire.
+    id: Menyarankan pemadatan konteks manual pada interval yang logis untuk mempertahankan konteks di sepanjang fase tugas, alih-alih pemadatan otomatis yang sembarangan.
+    it: Suggerisce la compattazione manuale del contesto a intervalli logici, per preservarlo tra le fasi di un'attività invece di affidarsi a un'auto-compattazione arbitraria.
+    ja: 任意のタイミングで実行される自動コンパクションに頼らず、論理的な区切りで手動コンパクションを提案し、タスクの各フェーズを通じてコンテキストを保ちます。
+    ko: 임의의 자동 압축 대신 작업 단계 사이에서 컨텍스트가 유지되도록 논리적인 시점에 수동 컨텍스트 압축을 제안합니다.
+    pl: Sugeruje ręczną kompaktację kontekstu w logicznych momentach, aby zachować kontekst między fazami zadania, zamiast przypadkowej auto-kompaktacji.
+    pt: Sugere a compactação manual do contexto em intervalos lógicos para preservá-lo entre as fases da tarefa, em vez de uma autocompactação arbitrária.
+    pt-br: Sugere a compactação manual do contexto em intervalos lógicos para preservá-lo entre as fases da tarefa, em vez de uma autocompactação arbitrária.
+    pt-pt: Sugere a compactação manual do contexto em intervalos lógicos, para o preservar entre fases de uma tarefa em vez de recorrer a uma compactação automática arbitrária.
+    ro: Sugerează compactarea manuală a contextului la intervale logice, pentru a-l păstra între fazele sarcinii în loc de compactarea automată arbitrară.
+    ru: Предлагает вручную сжимать контекст в логичные моменты, чтобы сохранять его между этапами задачи, а не полагаться на произвольное автосжатие.
+    th: แนะนำให้บีบอัด context ด้วยตนเองในจังหวะที่เหมาะสม เพื่อรักษา context ไว้ตลอดแต่ละช่วงของงาน แทนการบีบอัดอัตโนมัติแบบไม่เป็นจังหวะ
+    tr: Rastgele otomatik sıkıştırma yerine, görev aşamaları boyunca bağlamı korumak için mantıklı aralıklarla manuel bağlam sıkıştırma önerir.
+    uk: Пропонує ручне стиснення контексту в логічні моменти, щоб зберігати контекст між фазами завдання замість довільного автостиснення.
+    vi: Gợi ý nén ngữ cảnh thủ công tại những thời điểm hợp lý để giữ ngữ cảnh qua các giai đoạn công việc, thay vì tự động nén tùy tiện.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/strategic-compact
@@ -440,6 +764,24 @@
   description:
     en: Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1 adds project-scoped instincts to prevent cross-project contamination.
     cn: 基于本能的学习系统，通过钩子观察会话，创建具有置信度评分的原子本能，并将其演化为技能/命令/代理。v2.1 添加了项目范围的本能以防止跨项目污染。
+    cs: Systém učení založený na instinktech, který pozoruje sezení pomocí hooků, vytváří atomické instinkty s hodnocením spolehlivosti a rozvíjí je do skillů, příkazů a agentů. Verze v2.1 přidává instinkty omezené na projekt, aby se zabránilo kontaminaci mezi projekty.
+    de: Instinktbasiertes Lernsystem, das Sitzungen über Hooks beobachtet, atomare Instinkte mit Konfidenzbewertung erzeugt und sie zu Skills, Befehlen und Agenten weiterentwickelt. v2.1 ergänzt projektbezogene Instinkte, um Kontamination zwischen Projekten zu verhindern.
+    es: Sistema de aprendizaje basado en instintos que observa las sesiones mediante hooks, crea instintos atómicos con puntuación de confianza y los convierte en skills, comandos o agentes. La v2.1 añade instintos por proyecto para evitar la contaminación entre proyectos.
+    fr: Système d'apprentissage fondé sur des instincts qui observe les sessions via des hooks, crée des instincts atomiques avec un score de confiance et les fait évoluer en compétences, commandes ou agents. La v2.1 ajoute des instincts limités au projet pour éviter la contamination entre projets.
+    id: Sistem pembelajaran berbasis insting yang mengamati sesi melalui hook, membuat insting atomik dengan skor keyakinan, dan mengembangkannya menjadi skill/command/agent. v2.1 menambahkan insting dengan cakupan proyek untuk mencegah kontaminasi antarproyek.
+    it: Sistema di apprendimento basato su istinti che osserva le sessioni tramite hook, crea istinti atomici con punteggio di confidenza e li fa evolvere in skill, comandi o agenti. La v2.1 aggiunge istinti a livello di progetto per evitare la contaminazione tra progetti.
+    ja: フックでセッションを観察し、信頼度スコア付きの最小単位の「本能」を生成して、スキル/コマンド/エージェントへと進化させる本能ベースの学習システム。v2.1 ではプロジェクト単位の本能を追加し、プロジェクト間の混入を防ぎます。
+    ko: 훅으로 세션을 관찰하고 신뢰도 점수가 매겨진 원자 단위 본능(instinct)을 생성해 스킬/명령/에이전트로 발전시키는 본능 기반 학습 시스템입니다. v2.1은 프로젝트 간 오염을 막기 위해 프로젝트 범위 본능을 추가합니다.
+    pl: "System uczenia oparty na instynktach: obserwuje sesje przez hooki, tworzy atomowe instynkty z oceną pewności i rozwija je w skille, komendy i agentów. v2.1 dodaje instynkty na poziomie projektu, zapobiegając przenikaniu między projektami."
+    pt: Sistema de aprendizado baseado em instintos que observa sessões via hooks, cria instintos atômicos com pontuação de confiança e os evolui para skills/comandos/agentes. A v2.1 adiciona instintos por projeto para evitar contaminação entre projetos.
+    pt-br: Sistema de aprendizado baseado em instintos que observa sessões via hooks, cria instintos atômicos com pontuação de confiança e os evolui para skills/comandos/agentes. A v2.1 adiciona instintos por projeto para evitar contaminação entre projetos.
+    pt-pt: Sistema de aprendizagem baseado em instintos que observa sessões através de hooks, cria instintos atómicos com pontuação de confiança e os transforma em skills/comandos/agentes. A v2.1 acrescenta instintos por projeto para evitar a contaminação entre projetos.
+    ro: Sistem de învățare bazat pe instincte care observă sesiunile prin hook-uri, creează instincte atomice cu scor de încredere și le transformă în skill-uri/comenzi/agenți. v2.1 adaugă instincte limitate la proiect pentru a preveni contaminarea între proiecte.
+    ru: "Система обучения на основе инстинктов: наблюдает за сессиями через хуки, создаёт атомарные инстинкты с оценкой уверенности и развивает их в навыки, команды и агентов. В v2.1 добавлены инстинкты уровня проекта, чтобы избежать загрязнения между проектами."
+    th: ระบบการเรียนรู้ตามสัญชาตญาณที่สังเกตเซสชันผ่าน hook สร้างสัญชาตญาณหน่วยย่อยพร้อมคะแนนความเชื่อมั่น และพัฒนาต่อเป็น skill/command/agent โดย v2.1 เพิ่มสัญชาตญาณระดับโปรเจกต์เพื่อป้องกันการปนเปื้อนข้ามโปรเจกต์
+    tr: Oturumları hook'larla gözlemleyen, güven puanlı atomik içgüdüler oluşturup bunları beceri/komut/ajanlara dönüştüren içgüdü tabanlı öğrenme sistemi. v2.1, projeler arası kirlenmeyi önlemek için proje kapsamlı içgüdüler ekler.
+    uk: Система навчання на основі інстинктів, яка спостерігає за сесіями через хуки, створює атомарні інстинкти з оцінкою впевненості та розвиває їх у навички, команди й агентів. v2.1 додає інстинкти в межах проєкту, щоб запобігти забрудненню між проєктами.
+    vi: Hệ thống học dựa trên bản năng, quan sát các phiên qua hook, tạo các bản năng nguyên tử kèm điểm tin cậy và phát triển chúng thành skill/lệnh/agent. v2.1 bổ sung bản năng theo phạm vi dự án để tránh nhiễm chéo giữa các dự án.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/continuous-learning-v2
@@ -463,6 +805,24 @@
   description:
     en: REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.
     cn: REST API 设计模式，包括资源命名、状态码、分页、过滤、错误响应、版本控制和生产 API 限流。
+    cs: Vzory návrhu REST API pro produkční API včetně pojmenování zdrojů, stavových kódů, stránkování, filtrování, chybových odpovědí, verzování a rate limitingu.
+    de: REST-API-Entwurfsmuster wie Ressourcenbenennung, Statuscodes, Paginierung, Filterung, Fehlerantworten, Versionierung und Rate Limiting für Produktions-APIs.
+    es: Patrones de diseño de REST API, como nomenclatura de recursos, códigos de estado, paginación, filtrado, respuestas de error, versionado y limitación de tasa para API en producción.
+    fr: Patterns de conception de REST API, dont le nommage des ressources, les codes de statut, la pagination, le filtrage, les réponses d'erreur, le versionnage et la limitation de débit pour des API en production.
+    id: Pola desain REST API termasuk penamaan resource, kode status, paginasi, pemfilteran, respons error, pembuatan versi, dan pembatasan laju untuk API produksi.
+    it: Pattern di progettazione di REST API, tra cui denominazione delle risorse, codici di stato, paginazione, filtri, risposte di errore, versionamento e rate limiting per API di produzione.
+    ja: 本番 API 向けの REST API 設計パターン。リソース命名、ステータスコード、ページネーション、フィルタリング、エラーレスポンス、バージョニング、レート制限を扱います。
+    ko: 프로덕션 API를 위한 리소스 명명, 상태 코드, 페이지네이션, 필터링, 오류 응답, 버전 관리, 속도 제한을 포함한 REST API 설계 패턴입니다.
+    pl: "Wzorce projektowania REST API: nazewnictwo zasobów, kody statusu, paginacja, filtrowanie, odpowiedzi błędów, wersjonowanie i rate limiting dla produkcyjnych API."
+    pt: Padrões de design de REST API, incluindo nomenclatura de recursos, códigos de status, paginação, filtragem, respostas de erro, versionamento e rate limiting para APIs de produção.
+    pt-br: Padrões de design de REST API, incluindo nomenclatura de recursos, códigos de status, paginação, filtragem, respostas de erro, versionamento e rate limiting para APIs de produção.
+    pt-pt: Padrões de design de REST API, incluindo nomenclatura de recursos, códigos de estado, paginação, filtragem, respostas de erro, versionamento e rate limiting para API de produção.
+    ro: Tipare de proiectare REST API, inclusiv denumirea resurselor, coduri de stare, paginare, filtrare, răspunsuri de eroare, versionare și limitarea ratei pentru API-uri de producție.
+    ru: "Паттерны проектирования REST API для продакшна: именование ресурсов, коды состояния, пагинация, фильтрация, ответы об ошибках, версионирование и ограничение частоты запросов."
+    th: รูปแบบการออกแบบ REST API รวมถึงการตั้งชื่อ resource, status code, pagination, filtering, การตอบกลับข้อผิดพลาด, versioning และ rate limiting สำหรับ API บน production
+    tr: Üretim API'leri için kaynak adlandırma, durum kodları, sayfalama, filtreleme, hata yanıtları, sürümleme ve hız sınırlama dahil REST API tasarım kalıpları.
+    uk: "Патерни проєктування REST API: іменування ресурсів, коди стану, пагінація, фільтрація, відповіді з помилками, версіонування та обмеження частоти запитів для продакшн-API."
+    vi: Mẫu thiết kế REST API gồm đặt tên tài nguyên, mã trạng thái, phân trang, lọc, phản hồi lỗi, đánh phiên bản và giới hạn tốc độ cho API production.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/api-design
@@ -486,6 +846,24 @@
   description:
     en: Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance.
     cn: 以源自示例或品牌指导的独特风格撰写文章、指南、博客文章、教程、新闻通讯和其他长篇内容。
+    cs: Píše články, návody, blogové příspěvky, tutoriály, vydání newsletterů a další dlouhé texty v osobitém stylu odvozeném z dodaných ukázek nebo pravidel značky.
+    de: Artikel, Anleitungen, Blogbeiträge, Tutorials, Newsletter-Ausgaben und andere Langformate in einem unverwechselbaren Stil schreiben, abgeleitet aus Beispielen oder Markenvorgaben.
+    es: Escribe artículos, guías, entradas de blog, tutoriales, boletines y otros contenidos extensos con una voz propia derivada de ejemplos o de la guía de marca proporcionada.
+    fr: Rédigez des articles, guides, billets de blog, tutoriels, numéros de newsletter et autres contenus longs dans un style distinctif tiré d'exemples fournis ou d'une charte de marque.
+    id: Tulis artikel, panduan, postingan blog, tutorial, edisi newsletter, dan konten panjang lainnya dengan gaya khas yang diturunkan dari contoh atau pedoman merek yang diberikan.
+    it: Scrive articoli, guide, post per blog, tutorial, numeri di newsletter e altri contenuti lunghi con una voce distintiva ricavata dagli esempi forniti o dalle linee guida del brand.
+    ja: 提供されたサンプルやブランドガイドラインから導いた独自の文体で、記事、ガイド、ブログ投稿、チュートリアル、ニュースレターなどの長文コンテンツを執筆します。
+    ko: 제공된 예시나 브랜드 가이드에서 도출한 개성 있는 문체로 기사, 가이드, 블로그 게시물, 튜토리얼, 뉴스레터 등 긴 형식의 콘텐츠를 작성합니다.
+    pl: Pisze artykuły, poradniki, wpisy na blogi, tutoriale, wydania newsletterów i inne długie treści w wyrazistym stylu opartym na dostarczonych przykładach lub wytycznych marki.
+    pt: Escreva artigos, guias, posts de blog, tutoriais, edições de newsletter e outros conteúdos longos com uma voz própria, derivada de exemplos fornecidos ou diretrizes de marca.
+    pt-br: Escreva artigos, guias, posts de blog, tutoriais, edições de newsletter e outros conteúdos longos com uma voz própria, derivada de exemplos fornecidos ou diretrizes de marca.
+    pt-pt: Escrever artigos, guias, publicações de blogue, tutoriais, edições de newsletters e outros conteúdos longos numa voz distintiva derivada de exemplos fornecidos ou de orientações da marca.
+    ro: Scrie articole, ghiduri, postări de blog, tutoriale, ediții de newsletter și alte conținuturi lungi într-un stil distinctiv, derivat din exemplele furnizate sau din ghidul de brand.
+    ru: Пишет статьи, руководства, посты в блог, туториалы, выпуски рассылок и другие большие тексты в узнаваемом стиле, выведенном из предоставленных примеров или бренд-гайда.
+    th: เขียนบทความ คู่มือ โพสต์บล็อก บทช่วยสอน จดหมายข่าว และเนื้อหาขนาดยาวอื่นๆ ด้วยสำเนียงเฉพาะตัวที่ถอดมาจากตัวอย่างหรือแนวทางแบรนด์ที่ให้ไว้
+    tr: Makaleleri, kılavuzları, blog yazılarını, eğitimleri, bülten sayılarını ve diğer uzun içerikleri, verilen örneklerden veya marka yönergelerinden türetilen özgün bir üslupla yazın.
+    uk: Пишіть статті, посібники, дописи в блог, туторіали, випуски розсилок та інші довгі матеріали в неповторному стилі, виведеному з наданих прикладів або бренд-настанов.
+    vi: Viết bài báo, hướng dẫn, bài blog, tutorial, số bản tin và các nội dung dài khác với giọng văn riêng biệt được rút ra từ ví dụ cung cấp hoặc định hướng thương hiệu.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/article-writing
@@ -509,6 +887,24 @@
   description:
     en: Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems.
     cn: 自主 Claude Code 循环的模式和架构——从简单的顺序管道到 RFC 驱动的多代理 DAG 系统。
+    cs: Vzory a architektury pro autonomní smyčky Claude Code — od jednoduchých sekvenčních pipeline po multiagentní DAG systémy řízené RFC.
+    de: Muster und Architekturen für autonome Claude Code-Schleifen – von einfachen sequenziellen Pipelines bis zu RFC-gesteuerten Multi-Agenten-DAG-Systemen.
+    es: "Patrones y arquitecturas para bucles autónomos de Claude Code: desde simples pipelines secuenciales hasta sistemas DAG multiagente guiados por RFC."
+    fr: Patterns et architectures pour les boucles autonomes Claude Code — des pipelines séquentiels simples aux systèmes DAG multi-agents pilotés par RFC.
+    id: Pola dan arsitektur untuk loop Claude Code otonom — dari pipeline berurutan sederhana hingga sistem DAG multi-agen berbasis RFC.
+    it: Pattern e architetture per cicli autonomi di Claude Code, dalle semplici pipeline sequenziali ai sistemi DAG multi-agente guidati da RFC.
+    ja: シンプルな逐次パイプラインから RFC 駆動のマルチエージェント DAG システムまで、自律型 Claude Code ループのパターンとアーキテクチャ。
+    ko: 단순한 순차 파이프라인부터 RFC 기반 멀티 에이전트 DAG 시스템까지, 자율 Claude Code 루프를 위한 패턴과 아키텍처입니다.
+    pl: Wzorce i architektury autonomicznych pętli Claude Code — od prostych potoków sekwencyjnych po wieloagentowe systemy DAG sterowane przez RFC.
+    pt: "Padrões e arquiteturas para loops autônomos no Claude Code: de pipelines sequenciais simples a sistemas DAG multiagente orientados por RFC."
+    pt-br: "Padrões e arquiteturas para loops autônomos no Claude Code: de pipelines sequenciais simples a sistemas DAG multiagente orientados por RFC."
+    pt-pt: Padrões e arquiteturas para loops autónomos do Claude Code — de pipelines sequenciais simples a sistemas DAG multiagente orientados por RFC.
+    ro: Tipare și arhitecturi pentru bucle autonome Claude Code — de la pipeline-uri secvențiale simple la sisteme multi-agent DAG ghidate de RFC.
+    ru: Паттерны и архитектуры автономных циклов Claude Code — от простых последовательных пайплайнов до мультиагентных DAG-систем на основе RFC.
+    th: รูปแบบและสถาปัตยกรรมสำหรับลูป Claude Code อัตโนมัติ ตั้งแต่ pipeline ตามลำดับแบบง่ายไปจนถึงระบบ DAG แบบหลาย agent ที่ขับเคลื่อนด้วย RFC
+    tr: Basit sıralı pipeline'lardan RFC güdümlü çok ajanlı DAG sistemlerine kadar otonom Claude Code döngüleri için kalıplar ve mimariler.
+    uk: Патерни та архітектури автономних циклів Claude Code — від простих послідовних пайплайнів до багатоагентних DAG-систем на основі RFC.
+    vi: Mẫu và kiến trúc cho các vòng lặp Claude Code tự chủ — từ pipeline tuần tự đơn giản đến hệ thống DAG đa agent điều khiển bằng RFC.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/autonomous-loops
@@ -531,6 +927,24 @@
   description:
     en: Interactive installer for Everything Claude Code — guides users through selecting and installing skills and rules.
     cn: Everything Claude Code 的交互式安装程序——引导用户选择和安装技能和规则。
+    cs: Interaktivní instalátor pro Everything Claude Code — provede uživatele výběrem a instalací skillů a pravidel.
+    de: Interaktiver Installer für Everything Claude Code – führt durch die Auswahl und Installation von Skills und Regeln.
+    es: "Instalador interactivo de Everything Claude Code: guía a los usuarios en la selección e instalación de skills y reglas."
+    fr: Installateur interactif pour Everything Claude Code — guide les utilisateurs dans la sélection et l'installation de compétences et de règles.
+    id: Penginstal interaktif untuk Everything Claude Code — memandu pengguna memilih dan memasang skill serta aturan.
+    it: "Installer interattivo per Everything Claude Code: guida gli utenti nella selezione e installazione di skill e regole."
+    ja: Everything Claude Code の対話型インストーラー。スキルとルールの選択とインストールを案内します。
+    ko: Everything Claude Code용 대화형 설치 프로그램으로, 스킬과 규칙의 선택 및 설치를 안내합니다.
+    pl: Interaktywny instalator Everything Claude Code — prowadzi użytkownika przez wybór i instalację skilli i reguł.
+    pt: "Instalador interativo do Everything Claude Code: guia os usuários na seleção e instalação de skills e regras."
+    pt-br: "Instalador interativo do Everything Claude Code: guia os usuários na seleção e instalação de skills e regras."
+    pt-pt: Instalador interativo do Everything Claude Code — guia os utilizadores na seleção e instalação de skills e regras.
+    ro: Program de instalare interactiv pentru Everything Claude Code — ghidează utilizatorii în selectarea și instalarea de skill-uri și reguli.
+    ru: Интерактивный установщик Everything Claude Code — помогает пользователям выбрать и установить навыки и правила.
+    th: ตัวติดตั้งแบบโต้ตอบสำหรับ Everything Claude Code แนะนำผู้ใช้ในการเลือกและติดตั้ง skill และ rule
+    tr: Everything Claude Code için etkileşimli kurulum aracı; kullanıcıları beceri ve kural seçip kurma konusunda yönlendirir.
+    uk: Інтерактивний інсталятор Everything Claude Code — допомагає користувачам вибрати та встановити навички й правила.
+    vi: Trình cài đặt tương tác cho Everything Claude Code — hướng dẫn người dùng chọn và cài đặt skill cùng quy tắc.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/configure-ecc
@@ -553,6 +967,24 @@
   description:
     en: Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns.
     cn: 为 X、LinkedIn、TikTok、YouTube、新闻通讯创建平台原生内容系统，以及多平台活动的再利用。
+    cs: Vytváří obsahové systémy nativní pro platformy X, LinkedIn, TikTok, YouTube a newslettery i kampaně přepracované pro více platforem.
+    de: Plattformnative Content-Systeme für X, LinkedIn, TikTok, YouTube, Newsletter und wiederverwertete plattformübergreifende Kampagnen erstellen.
+    es: Crea sistemas de contenido nativos de cada plataforma para X, LinkedIn, TikTok, YouTube, boletines y campañas multiplataforma reaprovechadas.
+    fr: Créez des systèmes de contenu natifs pour X, LinkedIn, TikTok, YouTube, les newsletters et des campagnes multiplateformes réadaptées.
+    id: Buat sistem konten native platform untuk X, LinkedIn, TikTok, YouTube, newsletter, dan kampanye multiplatform hasil olah ulang.
+    it: Crea sistemi di contenuti nativi per le piattaforme X, LinkedIn, TikTok, YouTube, newsletter e campagne multipiattaforma con contenuti riadattati.
+    ja: X、LinkedIn、TikTok、YouTube、ニュースレター向けや、複数プラットフォームに再利用するキャンペーン向けに、各プラットフォームに最適化されたコンテンツ体系を作成します。
+    ko: X, LinkedIn, TikTok, YouTube, 뉴스레터, 재활용한 멀티 플랫폼 캠페인을 위한 플랫폼 네이티브 콘텐츠 시스템을 만듭니다.
+    pl: Tworzy natywne dla platform systemy treści dla X, LinkedIn, TikTok, YouTube, newsletterów i wieloplatformowych kampanii z recyklingiem treści.
+    pt: Crie sistemas de conteúdo nativos de cada plataforma para X, LinkedIn, TikTok, YouTube, newsletters e campanhas multiplataforma reaproveitadas.
+    pt-br: Crie sistemas de conteúdo nativos de cada plataforma para X, LinkedIn, TikTok, YouTube, newsletters e campanhas multiplataforma reaproveitadas.
+    pt-pt: Criar sistemas de conteúdo nativos de cada plataforma para X, LinkedIn, TikTok, YouTube, newsletters e campanhas multiplataforma reaproveitadas.
+    ro: Creează sisteme de conținut native fiecărei platforme pentru X, LinkedIn, TikTok, YouTube, newslettere și campanii multiplatformă cu conținut readaptat.
+    ru: Создаёт нативные для платформ контент-системы для X, LinkedIn, TikTok, YouTube, рассылок и адаптированных мультиплатформенных кампаний.
+    th: สร้างระบบคอนเทนต์ที่เข้ากับแต่ละแพลตฟอร์มสำหรับ X, LinkedIn, TikTok, YouTube, จดหมายข่าว และแคมเปญหลายแพลตฟอร์มที่นำเนื้อหามาปรับใช้ใหม่
+    tr: X, LinkedIn, TikTok, YouTube, bültenler ve yeniden uyarlanmış çok platformlu kampanyalar için platforma özgü içerik sistemleri oluşturun.
+    uk: Створюйте нативні для платформ контент-системи для X, LinkedIn, TikTok, YouTube, розсилок і перероблених мультиплатформних кампаній.
+    vi: Tạo hệ thống nội dung đúng chất từng nền tảng cho X, LinkedIn, TikTok, YouTube, bản tin và các chiến dịch đa nền tảng tái sử dụng nội dung.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/content-engine
@@ -575,6 +1007,24 @@
   description:
     en: Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation.
     cn: 使用 SHA-256 内容哈希缓存昂贵的文件处理结果——路径无关、自动失效，具有服务层分离。
+    cs: Cachuje výsledky náročného zpracování souborů pomocí obsahových hashů SHA-256 — nezávisle na cestě, s automatickou invalidací a oddělenou servisní vrstvou.
+    de: Ergebnisse aufwendiger Dateiverarbeitung mit SHA-256-Inhaltshashes cachen – pfadunabhängig, selbstinvalidierend und mit getrennter Service-Schicht.
+    es: "Almacena en caché los resultados de procesamientos de archivos costosos mediante hashes SHA-256 del contenido: independiente de la ruta, con invalidación automática y separación de la capa de servicio."
+    fr: Met en cache les résultats de traitements de fichiers coûteux à l'aide de hachages SHA-256 du contenu — indépendant du chemin, auto-invalidant, avec séparation de la couche de service.
+    id: Cache hasil pemrosesan file yang mahal menggunakan hash konten SHA-256 — tidak bergantung pada path, invalidasi otomatis, dengan pemisahan lapisan layanan.
+    it: "Memorizza in cache i risultati di elaborazioni costose sui file usando hash SHA-256 del contenuto: indipendente dal percorso, con invalidazione automatica e separazione del livello di servizio."
+    ja: SHA-256 のコンテンツハッシュを使い、コストの高いファイル処理結果をキャッシュします。パスに依存せず自動的に無効化され、サービス層も分離されます。
+    ko: SHA-256 콘텐츠 해시로 비용이 큰 파일 처리 결과를 캐싱합니다. 경로에 무관하고 자동으로 무효화되며 서비스 계층이 분리됩니다.
+    pl: Cache wyników kosztownego przetwarzania plików oparty na hashach SHA-256 treści — niezależny od ścieżki, samounieważniający się, z wydzieloną warstwą usług.
+    pt: "Armazene em cache resultados de processamento custoso de arquivos usando hashes de conteúdo SHA-256: independente de caminho, com invalidação automática e separação da camada de serviço."
+    pt-br: "Armazene em cache resultados de processamento custoso de arquivos usando hashes de conteúdo SHA-256: independente de caminho, com invalidação automática e separação da camada de serviço."
+    pt-pt: Guardar em cache os resultados de processamentos de ficheiros dispendiosos através de hashes de conteúdo SHA-256 — independente do caminho, com invalidação automática e separação da camada de serviço.
+    ro: Pune în cache rezultatele procesării costisitoare a fișierelor folosind hash-uri de conținut SHA-256 — independent de cale, cu auto-invalidare și separare în strat de servicii.
+    ru: Кэширование результатов дорогостоящей обработки файлов по хешам содержимого SHA-256 — без зависимости от путей, с автоматической инвалидацией и выделенным сервисным слоем.
+    th: แคชผลการประมวลผลไฟล์ที่มีต้นทุนสูงด้วยแฮชเนื้อหา SHA-256 ไม่ขึ้นกับ path, หมดอายุอัตโนมัติ และแยกชั้น service
+    tr: Pahalı dosya işleme sonuçlarını SHA-256 içerik hash'leriyle önbelleğe alın; yoldan bağımsız, kendiliğinden geçersizleşen ve servis katmanı ayrımlı.
+    uk: Кешуйте результати ресурсомісткої обробки файлів за SHA-256-хешами вмісту — незалежно від шляху, з автоматичною інвалідацією та відокремленим сервісним шаром.
+    vi: Lưu cache kết quả xử lý tệp tốn kém bằng hàm băm nội dung SHA-256 — không phụ thuộc đường dẫn, tự vô hiệu hóa, tách riêng tầng dịch vụ.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/content-hash-cache-pattern
@@ -597,6 +1047,24 @@
   description:
     en: Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching.
     cn: LLM API 使用成本优化模式——按任务复杂度进行模型路由、预算跟踪、重试逻辑和提示缓存。
+    cs: Vzory optimalizace nákladů při používání LLM API — směrování modelů podle složitosti úlohy, sledování rozpočtu, logika opakování a prompt caching.
+    de: Muster zur Kostenoptimierung bei der Nutzung von LLM-APIs – Modell-Routing nach Aufgabenkomplexität, Budgetverfolgung, Retry-Logik und Prompt-Caching.
+    es: "Patrones de optimización de costes para el uso de API de LLM: enrutamiento de modelos según la complejidad de la tarea, seguimiento del presupuesto, lógica de reintentos y caché de prompts."
+    fr: Patterns d'optimisation des coûts d'utilisation des API LLM — routage des modèles selon la complexité des tâches, suivi du budget, logique de nouvelle tentative et mise en cache des prompts.
+    id: Pola optimasi biaya untuk penggunaan API LLM — perutean model berdasarkan kompleksitas tugas, pelacakan anggaran, logika coba ulang, dan caching prompt.
+    it: "Pattern di ottimizzazione dei costi per l'uso delle API LLM: instradamento dei modelli in base alla complessità dell'attività, monitoraggio del budget, logica di retry e prompt caching."
+    ja: LLM API 利用のコスト最適化パターン。タスクの複雑さに応じたモデルルーティング、予算管理、リトライ処理、プロンプトキャッシュを扱います。
+    ko: LLM API 사용을 위한 비용 최적화 패턴으로, 작업 복잡도별 모델 라우팅, 예산 추적, 재시도 로직, 프롬프트 캐싱을 다룹니다.
+    pl: Wzorce optymalizacji kosztów użycia API LLM — routing modeli według złożoności zadania, śledzenie budżetu, logika ponowień i prompt caching.
+    pt: "Padrões de otimização de custos no uso de APIs de LLM: roteamento de modelos por complexidade da tarefa, controle de orçamento, lógica de retentativas e cache de prompts."
+    pt-br: "Padrões de otimização de custos no uso de APIs de LLM: roteamento de modelos por complexidade da tarefa, controle de orçamento, lógica de retentativas e cache de prompts."
+    pt-pt: Padrões de otimização de custos na utilização de API de LLM — encaminhamento de modelos por complexidade da tarefa, controlo de orçamento, lógica de repetição e cache de prompts.
+    ro: Tipare de optimizare a costurilor pentru utilizarea API-urilor LLM — rutarea modelelor după complexitatea sarcinii, urmărirea bugetului, logică de reîncercare și prompt caching.
+    ru: "Паттерны оптимизации затрат на LLM API: маршрутизация моделей по сложности задачи, учёт бюджета, повторные попытки и кэширование промптов."
+    th: รูปแบบการลดต้นทุนการใช้ LLM API ได้แก่ การเลือกโมเดลตามความซับซ้อนของงาน การติดตามงบประมาณ ตรรกะ retry และ prompt caching
+    tr: "LLM API kullanımı için maliyet optimizasyonu kalıpları: görev karmaşıklığına göre model yönlendirme, bütçe takibi, yeniden deneme mantığı ve prompt önbellekleme."
+    uk: Патерни оптимізації витрат на LLM API — маршрутизація моделей за складністю завдання, контроль бюджету, логіка повторних спроб і кешування prompt.
+    vi: Mẫu tối ưu chi phí khi dùng API LLM — định tuyến mô hình theo độ phức tạp tác vụ, theo dõi ngân sách, logic thử lại và prompt caching.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/cost-aware-llm-pipeline
@@ -619,6 +1087,24 @@
   description:
     en: C++ coding standards based on the C++ Core Guidelines. Use when writing, reviewing, or refactoring C++ code.
     cn: 基于 C++ 核心指南的 C++ 编码标准。在编写、审查或重构 C++ 代码时使用。
+    cs: Standardy kódování v C++ založené na C++ Core Guidelines. Použijte, když píšete, revidujete nebo refaktorujete kód v C++.
+    de: C++-Coding-Standards auf Basis der C++ Core Guidelines. Verwenden, wenn C++-Code geschrieben, geprüft oder refaktoriert wird.
+    es: Estándares de programación en C++ basados en las C++ Core Guidelines. Úsalos al escribir, revisar o refactorizar código C++.
+    fr: Standards de code C++ fondés sur les C++ Core Guidelines. À utiliser lorsque vous écrivez, relisez ou refactorisez du code C++.
+    id: Standar penulisan kode C++ berdasarkan C++ Core Guidelines. Gunakan saat menulis, meninjau, atau melakukan refactoring kode C++.
+    it: Standard di codifica C++ basati sulle C++ Core Guidelines. Da usare quando si scrive, si revisiona o si fa refactoring di codice C++.
+    ja: C++ Core Guidelines に基づく C++ コーディング標準。C++ コードを書く、レビューする、リファクタリングする際に使用します。
+    ko: C++ Core Guidelines에 기반한 C++ 코딩 표준입니다. C++ 코드를 작성, 리뷰, 리팩터링할 때 사용합니다.
+    pl: Standardy kodowania C++ oparte na C++ Core Guidelines. Używaj podczas pisania, przeglądu lub refaktoryzacji kodu C++.
+    pt: Padrões de codificação C++ baseados nas C++ Core Guidelines. Use quando escrever, revisar ou refatorar código C++.
+    pt-br: Padrões de codificação C++ baseados nas C++ Core Guidelines. Use quando escrever, revisar ou refatorar código C++.
+    pt-pt: Normas de programação C++ baseadas nas C++ Core Guidelines. Usa quando escreveres, revires ou refatorares código C++.
+    ro: Standarde de codare C++ bazate pe C++ Core Guidelines. Se folosește la scrierea, revizuirea sau refactorizarea codului C++.
+    ru: Стандарты кодирования C++ на основе C++ Core Guidelines. Используйте при написании, ревью и рефакторинге кода на C++.
+    th: มาตรฐานการเขียนโค้ด C++ ตาม C++ Core Guidelines ใช้ในการเขียน รีวิว หรือ refactor โค้ด C++
+    tr: C++ Core Guidelines'a dayanan C++ kodlama standartları. C++ kodu yazdığınızda, incelediğinizde veya yeniden düzenlediğinizde kullanın.
+    uk: Стандарти кодування C++ на основі C++ Core Guidelines. Використовуйте, коли пишете, рецензуєте або рефакторите код C++.
+    vi: Tiêu chuẩn viết mã C++ dựa trên C++ Core Guidelines. Sử dụng khi viết, review hoặc refactor mã C++.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/cpp-coding-standards
@@ -642,6 +1128,24 @@
   description:
     en: Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.
     cn: 仅在编写/更新/修复 C++ 测试、配置 GoogleTest/CTest、诊断失败或不稳定的测试或添加覆盖率/清理工具时使用。
+    cs: Použijte pouze tehdy, když píšete, upravujete nebo opravujete testy v C++, konfigurujete GoogleTest/CTest, diagnostikujete selhávající či nestabilní testy nebo přidáváte pokrytí a sanitizéry.
+    de: Nur verwenden, wenn C++-Tests geschrieben, aktualisiert oder repariert, GoogleTest/CTest konfiguriert, fehlschlagende oder instabile Tests analysiert oder Coverage bzw. Sanitizer hinzugefügt werden.
+    es: Úsala solo al escribir, actualizar o corregir pruebas en C++, configurar GoogleTest/CTest, diagnosticar pruebas fallidas o inestables, o añadir cobertura y sanitizers.
+    fr: À utiliser uniquement pour écrire, mettre à jour ou corriger des tests C++, configurer GoogleTest/CTest, diagnostiquer des tests en échec ou instables, ou ajouter la couverture et des sanitizers.
+    id: Gunakan hanya saat menulis/memperbarui/memperbaiki pengujian C++, mengonfigurasi GoogleTest/CTest, mendiagnosis pengujian yang gagal atau tidak stabil, atau menambahkan cakupan/sanitizer.
+    it: Da usare solo quando si scrivono, aggiornano o correggono test C++, si configura GoogleTest/CTest, si analizzano test falliti o instabili o si aggiungono copertura o sanitizer.
+    ja: C++ テストの作成/更新/修正、GoogleTest/CTest の設定、失敗するテストや不安定なテストの診断、カバレッジやサニタイザーの追加を行う場合にのみ使用します。
+    ko: C++ 테스트 작성/수정/고치기, GoogleTest/CTest 설정, 실패하거나 불안정한 테스트 진단, 커버리지/새니타이저 추가 시에만 사용합니다.
+    pl: Używaj tylko podczas pisania, aktualizowania i naprawiania testów C++, konfigurowania GoogleTest/CTest, diagnozowania nieudanych lub niestabilnych testów albo dodawania pokrycia i sanitizerów.
+    pt: Use somente quando escrever, atualizar ou corrigir testes C++, configurar GoogleTest/CTest, diagnosticar testes com falha ou instáveis, ou adicionar cobertura/sanitizers.
+    pt-br: Use somente quando escrever, atualizar ou corrigir testes C++, configurar GoogleTest/CTest, diagnosticar testes com falha ou instáveis, ou adicionar cobertura/sanitizers.
+    pt-pt: Usa apenas quando escreveres/atualizares/corrigires testes C++, configurares GoogleTest/CTest, diagnosticares testes falhados ou instáveis, ou adicionares cobertura/sanitizers.
+    ro: Se folosește numai la scrierea/actualizarea/repararea testelor C++, configurarea GoogleTest/CTest, diagnosticarea testelor care eșuează sau sunt instabile ori adăugarea de acoperire/sanitizere.
+    ru: Используйте только при написании, обновлении или исправлении тестов C++, настройке GoogleTest/CTest, диагностике падающих или нестабильных тестов, добавлении покрытия и санитайзеров.
+    th: ใช้เฉพาะในการเขียน/อัปเดต/แก้ไขเทสต์ C++ ตั้งค่า GoogleTest/CTest วินิจฉัยเทสต์ที่ล้มเหลวหรือไม่เสถียร หรือเพิ่ม coverage/sanitizer
+    tr: Yalnızca C++ testleri yazdığınızda/güncellediğinizde/düzelttiğinizde, GoogleTest/CTest yapılandırdığınızda, başarısız veya kararsız testleri teşhis ettiğinizde ya da kapsam/sanitizer eklediğinizde kullanın.
+    uk: Використовуйте лише тоді, коли пишете, оновлюєте чи виправляєте тести C++, налаштовуєте GoogleTest/CTest, діагностуєте тести, що падають або нестабільні, чи додаєте покриття та санітайзери.
+    vi: Chỉ sử dụng khi viết/cập nhật/sửa kiểm thử C++, cấu hình GoogleTest/CTest, chẩn đoán kiểm thử lỗi hoặc chập chờn, hoặc thêm độ bao phủ/sanitizer.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/cpp-testing
@@ -665,6 +1169,24 @@
   description:
     en: Database migration best practices for schema changes, data migrations, rollbacks, and zero-downtime deployments.
     cn: 模式更改、数据迁移、回滚和零停机部署的数据库迁移最佳实践。
+    cs: Osvědčené postupy databázových migrací pro změny schématu, migrace dat, rollbacky a nasazení bez výpadků.
+    de: "Best Practices für Datenbankmigrationen: Schemaänderungen, Datenmigrationen, Rollbacks und Deployments ohne Ausfallzeit."
+    es: Buenas prácticas de migración de bases de datos para cambios de esquema, migraciones de datos, reversiones y despliegues sin tiempo de inactividad.
+    fr: Bonnes pratiques de migration de bases de données pour les changements de schéma, les migrations de données, les rollbacks et les déploiements sans interruption.
+    id: Praktik terbaik migrasi database untuk perubahan skema, migrasi data, rollback, dan deployment tanpa downtime.
+    it: "Best practice per le migrazioni di database: modifiche allo schema, migrazioni di dati, rollback e deployment senza downtime."
+    ja: スキーマ変更、データ移行、ロールバック、ゼロダウンタイムデプロイのためのデータベースマイグレーションのベストプラクティス。
+    ko: 스키마 변경, 데이터 마이그레이션, 롤백, 무중단 배포를 위한 데이터베이스 마이그레이션 모범 사례입니다.
+    pl: "Dobre praktyki migracji baz danych: zmiany schematu, migracje danych, rollbacki i wdrożenia bez przestojów."
+    pt: Boas práticas de migração de banco de dados para mudanças de schema, migrações de dados, rollbacks e implantações sem downtime.
+    pt-br: Boas práticas de migração de banco de dados para mudanças de schema, migrações de dados, rollbacks e implantações sem downtime.
+    pt-pt: Boas práticas de migração de bases de dados para alterações de esquema, migrações de dados, rollbacks e deployments sem tempo de inatividade.
+    ro: Bune practici de migrare a bazelor de date pentru modificări de schemă, migrări de date, rollback-uri și deployment-uri fără întreruperi.
+    ru: "Лучшие практики миграций баз данных: изменения схемы, миграции данных, откаты и развёртывание без простоя."
+    th: แนวปฏิบัติที่ดีของ database migration สำหรับการเปลี่ยน schema, การย้ายข้อมูล, rollback และการ deploy แบบ zero-downtime
+    tr: Şema değişiklikleri, veri taşıma, geri alma ve kesintisiz dağıtımlar için veritabanı migration en iyi uygulamaları.
+    uk: Найкращі практики міграцій баз даних для змін схеми, міграцій даних, відкатів і розгортань без простою.
+    vi: Thực hành tốt nhất khi migration cơ sở dữ liệu cho thay đổi schema, di chuyển dữ liệu, rollback và triển khai không gián đoạn.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/database-migrations
@@ -687,6 +1209,24 @@
   description:
     en: Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists.
     cn: 部署工作流、CI/CD 管道模式、Docker 容器化、健康检查、回滚策略和生产就绪检查清单。
+    cs: Workflow nasazení, vzory CI/CD pipeline, kontejnerizace v Dockeru, health checky, strategie rollbacku a checklisty připravenosti pro produkci.
+    de: Deployment-Workflows, CI/CD-Pipeline-Muster, Docker-Containerisierung, Health Checks, Rollback-Strategien und Checklisten zur Produktionsreife.
+    es: Flujos de despliegue, patrones de pipelines CI/CD, contenedorización con Docker, comprobaciones de estado, estrategias de reversión y listas de preparación para producción.
+    fr: Workflows de déploiement, patterns de pipelines CI/CD, conteneurisation Docker, health checks, stratégies de rollback et checklists de mise en production.
+    id: Alur kerja deployment, pola pipeline CI/CD, kontainerisasi Docker, health check, strategi rollback, dan daftar periksa kesiapan produksi.
+    it: Workflow di deployment, pattern di pipeline CI/CD, containerizzazione con Docker, health check, strategie di rollback e checklist per la messa in produzione.
+    ja: デプロイワークフロー、CI/CD パイプラインパターン、Docker コンテナ化、ヘルスチェック、ロールバック戦略、本番投入準備のチェックリスト。
+    ko: 배포 워크플로, CI/CD 파이프라인 패턴, Docker 컨테이너화, 상태 점검, 롤백 전략, 프로덕션 준비 체크리스트를 다룹니다.
+    pl: Procesy wdrożeniowe, wzorce potoków CI/CD, konteneryzacja w Dockerze, health checki, strategie rollbacku i listy kontrolne gotowości produkcyjnej.
+    pt: Fluxos de implantação, padrões de pipeline CI/CD, conteinerização com Docker, health checks, estratégias de rollback e checklists de prontidão para produção.
+    pt-br: Fluxos de implantação, padrões de pipeline CI/CD, conteinerização com Docker, health checks, estratégias de rollback e checklists de prontidão para produção.
+    pt-pt: Fluxos de deployment, padrões de pipelines CI/CD, contentorização com Docker, health checks, estratégias de rollback e checklists de prontidão para produção.
+    ro: Fluxuri de deployment, tipare de pipeline CI/CD, containerizare Docker, verificări de stare, strategii de rollback și liste de verificare a pregătirii pentru producție.
+    ru: Процессы развёртывания, паттерны CI/CD-пайплайнов, контейнеризация в Docker, проверки работоспособности, стратегии отката и чек-листы готовности к продакшну.
+    th: เวิร์กโฟลว์การ deploy, รูปแบบ pipeline CI/CD, การทำ container ด้วย Docker, health check, กลยุทธ์ rollback และเช็กลิสต์ความพร้อมสำหรับ production
+    tr: Dağıtım iş akışları, CI/CD pipeline kalıpları, Docker ile container'laştırma, sağlık kontrolleri, geri alma stratejileri ve üretime hazırlık kontrol listeleri.
+    uk: Воркфлоу розгортання, патерни CI/CD-пайплайнів, контейнеризація Docker, перевірки справності, стратегії відкату та чеклісти готовності до продакшну.
+    vi: Quy trình triển khai, mẫu pipeline CI/CD, đóng gói container bằng Docker, kiểm tra tình trạng, chiến lược rollback và danh sách kiểm tra sẵn sàng cho production.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/deployment-patterns
@@ -710,6 +1250,24 @@
   description:
     en: Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.
     cn: Django 架构模式、使用 DRF 的 REST API 设计、ORM 最佳实践、缓存、信号、中间件和生产级 Django 应用。
+    cs: Vzory architektury Django, návrh REST API s DRF, osvědčené postupy pro ORM, cachování, signály, middleware a Django aplikace produkční kvality.
+    de: Django-Architekturmuster, REST-API-Design mit DRF, ORM-Best-Practices, Caching, Signals, Middleware und produktionsreife Django-Apps.
+    es: Patrones de arquitectura de Django, diseño de REST API con DRF, buenas prácticas de ORM, caché, señales, middleware y aplicaciones Django de nivel de producción.
+    fr: Patterns d'architecture Django, conception de REST API avec DRF, bonnes pratiques ORM, mise en cache, signaux, middleware et applications Django de niveau production.
+    id: Pola arsitektur Django, desain REST API dengan DRF, praktik terbaik ORM, caching, signal, middleware, dan aplikasi Django tingkat produksi.
+    it: Pattern di architettura Django, progettazione di REST API con DRF, best practice ORM, caching, segnali, middleware e app Django di livello produzione.
+    ja: Django のアーキテクチャパターン、DRF による REST API 設計、ORM のベストプラクティス、キャッシュ、シグナル、ミドルウェア、本番品質の Django アプリ。
+    ko: Django 아키텍처 패턴, DRF를 사용한 REST API 설계, ORM 모범 사례, 캐싱, 시그널, 미들웨어, 프로덕션급 Django 앱을 다룹니다.
+    pl: Wzorce architektury Django, projektowanie REST API z DRF, dobre praktyki ORM, cache, sygnały, middleware i produkcyjne aplikacje Django.
+    pt: Padrões de arquitetura Django, design de REST API com DRF, boas práticas de ORM, cache, signals, middleware e apps Django prontos para produção.
+    pt-br: Padrões de arquitetura Django, design de REST API com DRF, boas práticas de ORM, cache, signals, middleware e apps Django prontos para produção.
+    pt-pt: Padrões de arquitetura Django, design de REST API com DRF, boas práticas de ORM, cache, sinais, middleware e aplicações Django prontas para produção.
+    ro: Tipare de arhitectură Django, proiectare REST API cu DRF, bune practici ORM, caching, semnale, middleware și aplicații Django de nivel producție.
+    ru: Архитектурные паттерны Django, проектирование REST API с DRF, лучшие практики ORM, кэширование, сигналы, middleware и приложения Django продакшн-уровня.
+    th: รูปแบบสถาปัตยกรรม Django, การออกแบบ REST API ด้วย DRF, แนวปฏิบัติที่ดีของ ORM, caching, signal, middleware และแอป Django ระดับ production
+    tr: Django mimari kalıpları, DRF ile REST API tasarımı, ORM en iyi uygulamaları, önbellekleme, signal'ler, middleware ve üretim düzeyinde Django uygulamaları.
+    uk: Архітектурні патерни Django, проєктування REST API з DRF, найкращі практики ORM, кешування, сигнали, middleware та Django-застосунки продакшн-рівня.
+    vi: Mẫu kiến trúc Django, thiết kế REST API với DRF, thực hành tốt nhất về ORM, caching, signal, middleware và ứng dụng Django đạt chuẩn production.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/django-patterns
@@ -732,6 +1290,24 @@
   description:
     en: Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.
     cn: Django 安全最佳实践、身份验证、授权、CSRF 保护、SQL 注入预防、XSS 预防和安全部署配置。
+    cs: Osvědčené bezpečnostní postupy pro Django, autentizace, autorizace, ochrana proti CSRF, prevence SQL injection a XSS a bezpečná konfigurace nasazení.
+    de: Django-Sicherheits-Best-Practices, Authentifizierung, Autorisierung, CSRF-Schutz, Schutz vor SQL-Injection und XSS sowie sichere Deployment-Konfigurationen.
+    es: "Buenas prácticas de seguridad en Django: autenticación, autorización, protección CSRF, prevención de inyección SQL y XSS, y configuraciones de despliegue seguras."
+    fr: "Bonnes pratiques de sécurité Django : authentification, autorisation, protection CSRF, prévention des injections SQL et des failles XSS, et configurations de déploiement sécurisé."
+    id: Praktik terbaik keamanan Django, autentikasi, otorisasi, perlindungan CSRF, pencegahan SQL injection, pencegahan XSS, dan konfigurasi deployment yang aman.
+    it: "Best practice di sicurezza per Django: autenticazione, autorizzazione, protezione CSRF, prevenzione di SQL injection e XSS e configurazioni di deployment sicure."
+    ja: Django のセキュリティベストプラクティス、認証、認可、CSRF 保護、SQL インジェクション対策、XSS 対策、安全なデプロイ設定。
+    ko: Django 보안 모범 사례, 인증, 인가, CSRF 보호, SQL 인젝션 방지, XSS 방지, 안전한 배포 설정을 다룹니다.
+    pl: "Dobre praktyki bezpieczeństwa Django: uwierzytelnianie, autoryzacja, ochrona przed CSRF, zapobieganie SQL injection i XSS oraz bezpieczna konfiguracja wdrożeń."
+    pt: Boas práticas de segurança no Django, autenticação, autorização, proteção contra CSRF, prevenção de SQL injection e XSS e configurações seguras de implantação.
+    pt-br: Boas práticas de segurança no Django, autenticação, autorização, proteção contra CSRF, prevenção de SQL injection e XSS e configurações seguras de implantação.
+    pt-pt: Boas práticas de segurança em Django, autenticação, autorização, proteção CSRF, prevenção de injeção SQL, prevenção de XSS e configurações de deployment seguras.
+    ro: Bune practici de securitate Django, autentificare, autorizare, protecție CSRF, prevenirea SQL injection și XSS și configurații de deployment sigure.
+    ru: "Лучшие практики безопасности Django: аутентификация, авторизация, защита от CSRF, предотвращение SQL-инъекций и XSS, безопасные конфигурации развёртывания."
+    th: แนวปฏิบัติที่ดีด้านความปลอดภัยของ Django, การยืนยันตัวตน, การกำหนดสิทธิ์, การป้องกัน CSRF, SQL injection และ XSS และการตั้งค่า deploy ที่ปลอดภัย
+    tr: Django güvenlik en iyi uygulamaları, kimlik doğrulama, yetkilendirme, CSRF koruması, SQL injection ve XSS önleme ile güvenli dağıtım yapılandırmaları.
+    uk: Найкращі практики безпеки Django, автентифікація, авторизація, захист від CSRF, запобігання SQL-ін'єкціям і XSS та безпечні конфігурації розгортання.
+    vi: Thực hành tốt nhất về bảo mật Django, xác thực, phân quyền, chống CSRF, ngăn chặn SQL injection, ngăn chặn XSS và cấu hình triển khai an toàn.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/django-security
@@ -755,6 +1331,24 @@
   description:
     en: Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.
     cn: 使用 pytest-django 的 Django 测试策略、TDD 方法论、factory_boy、模拟、覆盖率和 Django REST Framework API 测试。
+    cs: Strategie testování v Django s pytest-django, metodika TDD, factory_boy, mockování, pokrytí a testování API v Django REST Framework.
+    de: Django-Teststrategien mit pytest-django, TDD-Methodik, factory_boy, Mocking, Coverage und Testen von Django REST Framework-APIs.
+    es: Estrategias de testing en Django con pytest-django, metodología TDD, factory_boy, mocking, cobertura y pruebas de API de Django REST Framework.
+    fr: Stratégies de test Django avec pytest-django, méthodologie TDD, factory_boy, mocking, couverture et tests des API Django REST Framework.
+    id: Strategi pengujian Django dengan pytest-django, metodologi TDD, factory_boy, mocking, cakupan, dan pengujian API Django REST Framework.
+    it: Strategie di testing per Django con pytest-django, metodologia TDD, factory_boy, mocking, copertura e test delle API Django REST Framework.
+    ja: pytest-django による Django のテスト戦略、TDD 手法、factory_boy、モック、カバレッジ、Django REST Framework API のテスト。
+    ko: pytest-django를 사용한 Django 테스트 전략, TDD 방법론, factory_boy, 모킹, 커버리지, Django REST Framework API 테스트를 다룹니다.
+    pl: Strategie testowania Django z pytest-django, metodyka TDD, factory_boy, mockowanie, pokrycie i testowanie API w Django REST Framework.
+    pt: Estratégias de testes em Django com pytest-django, metodologia TDD, factory_boy, mocking, cobertura e testes de APIs do Django REST Framework.
+    pt-br: Estratégias de testes em Django com pytest-django, metodologia TDD, factory_boy, mocking, cobertura e testes de APIs do Django REST Framework.
+    pt-pt: Estratégias de testes em Django com pytest-django, metodologia TDD, factory_boy, mocking, cobertura e testes de API do Django REST Framework.
+    ro: Strategii de testare Django cu pytest-django, metodologia TDD, factory_boy, mocking, acoperire și testarea API-urilor Django REST Framework.
+    ru: "Стратегии тестирования Django с pytest-django: методология TDD, factory_boy, моки, покрытие и тестирование API на Django REST Framework."
+    th: กลยุทธ์การทดสอบ Django ด้วย pytest-django, ระเบียบวิธี TDD, factory_boy, mocking, coverage และการทดสอบ API ของ Django REST Framework
+    tr: pytest-django ile Django test stratejileri, TDD metodolojisi, factory_boy, mocking, test kapsamı ve Django REST Framework API'lerinin test edilmesi.
+    uk: Стратегії тестування Django з pytest-django, методологія TDD, factory_boy, мокування, покриття та тестування API на Django REST Framework.
+    vi: Chiến lược kiểm thử Django với pytest-django, phương pháp TDD, factory_boy, mocking, độ bao phủ và kiểm thử API Django REST Framework.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/django-tdd
@@ -777,6 +1371,24 @@
   description:
     en: Verification loop for Django projects - migrations, linting, tests with coverage, security scans, and deployment readiness checks.
     cn: Django 项目的验证循环——迁移、linting、带覆盖率的测试、安全扫描和生产就绪检查。
+    cs: Verifikační smyčka pro projekty Django - migrace, linting, testy s pokrytím, bezpečnostní skeny a kontroly připravenosti k nasazení.
+    de: Verifikationsschleife für Django-Projekte – Migrationen, Linting, Tests mit Coverage, Sicherheitsscans und Prüfungen der Deployment-Reife.
+    es: "Bucle de verificación para proyectos Django: migraciones, linting, pruebas con cobertura, análisis de seguridad y comprobaciones previas al despliegue."
+    fr: Boucle de vérification pour les projets Django - migrations, linting, tests avec couverture, analyses de sécurité et contrôles de préparation au déploiement.
+    id: Loop verifikasi untuk proyek Django - migrasi, linting, pengujian dengan cakupan, pemindaian keamanan, dan pemeriksaan kesiapan deployment.
+    it: "Ciclo di verifica per progetti Django: migrazioni, linting, test con copertura, scansioni di sicurezza e controlli di idoneità al deployment."
+    ja: Django プロジェクト向けの検証ループ。マイグレーション、lint、カバレッジ付きテスト、セキュリティスキャン、デプロイ準備チェックを実行します。
+    ko: Django 프로젝트용 검증 루프로, 마이그레이션, 린팅, 커버리지를 포함한 테스트, 보안 스캔, 배포 준비 점검을 수행합니다.
+    pl: "Pętla weryfikacji dla projektów Django: migracje, linting, testy z pokryciem, skanowanie bezpieczeństwa i kontrola gotowości do wdrożenia."
+    pt: "Loop de verificação para projetos Django: migrações, linting, testes com cobertura, varreduras de segurança e checagens de prontidão para implantação."
+    pt-br: "Loop de verificação para projetos Django: migrações, linting, testes com cobertura, varreduras de segurança e checagens de prontidão para implantação."
+    pt-pt: Ciclo de verificação para projetos Django - migrações, linting, testes com cobertura, análises de segurança e verificações de prontidão para deployment.
+    ro: Buclă de verificare pentru proiecte Django - migrări, linting, teste cu acoperire, scanări de securitate și verificări ale pregătirii pentru deployment.
+    ru: "Цикл верификации проектов Django: миграции, линтинг, тесты с покрытием, сканирование безопасности и проверки готовности к развёртыванию."
+    th: ลูปตรวจสอบยืนยันสำหรับโปรเจกต์ Django ได้แก่ migration, linting, เทสต์พร้อม coverage, การสแกนความปลอดภัย และการตรวจความพร้อมก่อน deploy
+    tr: "Django projeleri için doğrulama döngüsü: migration'lar, linting, kapsam ölçümlü testler, güvenlik taramaları ve dağıtıma hazırlık kontrolleri."
+    uk: "Цикл верифікації для проєктів Django: міграції, лінтинг, тести з покриттям, сканування безпеки та перевірки готовності до розгортання."
+    vi: Vòng lặp xác minh cho dự án Django - migration, linting, kiểm thử kèm độ bao phủ, quét bảo mật và kiểm tra sẵn sàng triển khai.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/django-verification
@@ -799,6 +1411,24 @@
   description:
     en: Docker and Docker Compose patterns for local development, container security, networking, volume strategies, and multi-service orchestration.
     cn: 本地开发的 Docker 和 Docker Compose 模式、容器安全、网络、卷策略和多服务编排。
+    cs: Vzory Dockeru a Docker Compose pro lokální vývoj, zabezpečení kontejnerů, síťování, strategie volumes a orchestraci více služeb.
+    de: Docker- und Docker-Compose-Muster für lokale Entwicklung, Container-Sicherheit, Netzwerke, Volume-Strategien und Orchestrierung mehrerer Services.
+    es: Patrones de Docker y Docker Compose para desarrollo local, seguridad de contenedores, redes, estrategias de volúmenes y orquestación de múltiples servicios.
+    fr: Patterns Docker et Docker Compose pour le développement local, la sécurité des conteneurs, le réseau, les stratégies de volumes et l'orchestration multiservice.
+    id: Pola Docker dan Docker Compose untuk pengembangan lokal, keamanan container, jaringan, strategi volume, dan orkestrasi multilayanan.
+    it: Pattern Docker e Docker Compose per sviluppo locale, sicurezza dei container, networking, strategie per i volumi e orchestrazione multi-servizio.
+    ja: ローカル開発、コンテナセキュリティ、ネットワーク、ボリューム戦略、マルチサービスのオーケストレーションに関する Docker と Docker Compose のパターン。
+    ko: 로컬 개발, 컨테이너 보안, 네트워킹, 볼륨 전략, 멀티 서비스 오케스트레이션을 위한 Docker 및 Docker Compose 패턴입니다.
+    pl: "Wzorce Docker i Docker Compose: lokalny development, bezpieczeństwo kontenerów, sieci, strategie wolumenów i orkiestracja wielu usług."
+    pt: Padrões de Docker e Docker Compose para desenvolvimento local, segurança de contêineres, redes, estratégias de volumes e orquestração de múltiplos serviços.
+    pt-br: Padrões de Docker e Docker Compose para desenvolvimento local, segurança de contêineres, redes, estratégias de volumes e orquestração de múltiplos serviços.
+    pt-pt: Padrões de Docker e Docker Compose para desenvolvimento local, segurança de contentores, redes, estratégias de volumes e orquestração multisserviço.
+    ro: Tipare Docker și Docker Compose pentru dezvoltare locală, securitatea containerelor, rețele, strategii de volume și orchestrarea mai multor servicii.
+    ru: Паттерны Docker и Docker Compose для локальной разработки, безопасности контейнеров, сетей, стратегий работы с томами и оркестрации нескольких сервисов.
+    th: รูปแบบการใช้ Docker และ Docker Compose สำหรับการพัฒนาบนเครื่อง, ความปลอดภัยของ container, เครือข่าย, กลยุทธ์ volume และการจัดการหลาย service
+    tr: Yerel geliştirme, container güvenliği, ağ yapılandırması, volume stratejileri ve çok servisli orkestrasyon için Docker ve Docker Compose kalıpları.
+    uk: Патерни Docker і Docker Compose для локальної розробки, безпеки контейнерів, мереж, стратегій томів та оркестрації кількох сервісів.
+    vi: Mẫu Docker và Docker Compose cho phát triển cục bộ, bảo mật container, mạng, chiến lược volume và điều phối đa dịch vụ.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/docker-patterns
@@ -821,6 +1451,24 @@
   description:
     en: Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.
     cn: Playwright 端到端测试模式、页面对象模型、配置、CI/CD 集成、制品管理和不稳定测试策略。
+    cs: Vzory E2E testování v Playwright, Page Object Model, konfigurace, integrace CI/CD, správa artefaktů a strategie pro nestabilní testy.
+    de: Playwright-Muster für E2E-Tests, Page Object Model, Konfiguration, CI/CD-Integration, Artefaktverwaltung und Strategien gegen instabile Tests.
+    es: Patrones de pruebas E2E con Playwright, Page Object Model, configuración, integración con CI/CD, gestión de artefactos y estrategias contra pruebas inestables.
+    fr: Patterns de tests E2E Playwright, Page Object Model, configuration, intégration CI/CD, gestion des artefacts et stratégies face aux tests instables.
+    id: Pola pengujian E2E Playwright, Page Object Model, konfigurasi, integrasi CI/CD, manajemen artefak, dan strategi untuk pengujian yang tidak stabil.
+    it: Pattern di test E2E con Playwright, Page Object Model, configurazione, integrazione CI/CD, gestione degli artefatti e strategie per i test instabili.
+    ja: Playwright の E2E テストパターン、Page Object Model、設定、CI/CD 連携、成果物管理、不安定なテストへの対処法。
+    ko: Playwright E2E 테스트 패턴, Page Object Model, 설정, CI/CD 통합, 아티팩트 관리, 불안정한 테스트 대응 전략입니다.
+    pl: Wzorce testów E2E w Playwright, Page Object Model, konfiguracja, integracja z CI/CD, zarządzanie artefaktami i strategie dla niestabilnych testów.
+    pt: Padrões de testes E2E com Playwright, Page Object Model, configuração, integração CI/CD, gerenciamento de artefatos e estratégias para testes instáveis.
+    pt-br: Padrões de testes E2E com Playwright, Page Object Model, configuração, integração CI/CD, gerenciamento de artefatos e estratégias para testes instáveis.
+    pt-pt: Padrões de testes E2E com Playwright, Page Object Model, configuração, integração CI/CD, gestão de artefactos e estratégias para testes instáveis.
+    ro: Tipare de testare E2E cu Playwright, Page Object Model, configurare, integrare CI/CD, gestionarea artefactelor și strategii pentru teste instabile.
+    ru: "Паттерны E2E-тестирования с Playwright: Page Object Model, настройка, интеграция с CI/CD, управление артефактами и стратегии борьбы с нестабильными тестами."
+    th: รูปแบบ E2E testing ด้วย Playwright, Page Object Model, การตั้งค่า, การผสาน CI/CD, การจัดการ artifact และกลยุทธ์รับมือเทสต์ที่ไม่เสถียร
+    tr: Playwright E2E test kalıpları, Page Object Model, yapılandırma, CI/CD entegrasyonu, artifact yönetimi ve kararsız test stratejileri.
+    uk: Патерни E2E-тестування з Playwright, Page Object Model, конфігурація, інтеграція з CI/CD, керування артефактами та стратегії для нестабільних тестів.
+    vi: Mẫu kiểm thử E2E với Playwright, Page Object Model, cấu hình, tích hợp CI/CD, quản lý artifact và chiến lược xử lý kiểm thử chập chờn.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/e2e-testing
@@ -843,6 +1491,24 @@
   description:
     en: Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles.
     cn: 实施评估驱动开发 (EDD) 原则的 Claude Code 会话正式评估框架。
+    cs: Formální evaluační framework pro sezení Claude Code, který uplatňuje principy vývoje řízeného evaluacemi (EDD).
+    de: Formales Evaluierungs-Framework für Claude Code-Sitzungen, das die Prinzipien der Eval-Driven Development (EDD) umsetzt.
+    es: Marco de evaluación formal para sesiones de Claude Code que aplica los principios del desarrollo guiado por evaluaciones (EDD).
+    fr: Cadre d'évaluation formel pour les sessions Claude Code appliquant les principes du développement piloté par les évaluations (EDD).
+    id: Framework evaluasi formal untuk sesi Claude Code yang menerapkan prinsip eval-driven development (EDD).
+    it: Framework di valutazione formale per le sessioni di Claude Code che implementa i principi dell'eval-driven development (EDD).
+    ja: 評価駆動開発（EDD）の原則を実装した、Claude Code セッション向けの正式な評価フレームワーク。
+    ko: 평가 주도 개발(EDD) 원칙을 구현하는 Claude Code 세션용 공식 평가 프레임워크입니다.
+    pl: Formalny framework ewaluacji sesji Claude Code realizujący zasady eval-driven development (EDD).
+    pt: Framework formal de avaliação para sessões do Claude Code que implementa os princípios do desenvolvimento orientado a avaliações (EDD).
+    pt-br: Framework formal de avaliação para sessões do Claude Code que implementa os princípios do desenvolvimento orientado a avaliações (EDD).
+    pt-pt: Framework de avaliação formal para sessões do Claude Code que implementa os princípios do desenvolvimento orientado por avaliações (EDD).
+    ro: Cadru formal de evaluare pentru sesiunile Claude Code, care implementează principiile dezvoltării ghidate de evaluări (EDD).
+    ru: Формальный фреймворк оценки сессий Claude Code, реализующий принципы разработки через оценки (EDD).
+    th: เฟรมเวิร์กประเมินผลอย่างเป็นทางการสำหรับเซสชัน Claude Code ตามหลักการ eval-driven development (EDD)
+    tr: Claude Code oturumları için değerlendirme güdümlü geliştirme (EDD) ilkelerini uygulayan resmi değerlendirme çerçevesi.
+    uk: Формальний фреймворк оцінювання для сесій Claude Code, що реалізує принципи розробки на основі оцінювання (EDD).
+    vi: Framework đánh giá chính quy cho các phiên Claude Code, triển khai các nguyên tắc phát triển hướng đánh giá (EDD).
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/eval-harness
@@ -866,6 +1532,24 @@
   description:
     en: Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+.
     cn: Apple FoundationModels 设备端 LLM 框架——iOS 26+ 中的文本生成、使用 @Generable 的引导生成、工具调用和快照流。
+    cs: Framework Apple FoundationModels pro LLM na zařízení — generování textu, řízené generování s @Generable, volání nástrojů a streamování snapshotů v iOS 26+.
+    de: Apple-Framework FoundationModels für LLMs auf dem Gerät – Textgenerierung, geführte Generierung mit @Generable, Tool Calling und Snapshot-Streaming ab iOS 26.
+    es: "Framework FoundationModels de Apple para LLM en el dispositivo: generación de texto, generación guiada con @Generable, llamada a herramientas y streaming de instantáneas en iOS 26+."
+    fr: Framework Apple FoundationModels pour LLM sur l'appareil — génération de texte, génération guidée avec @Generable, appel d'outils et streaming par instantanés sur iOS 26+.
+    id: Framework Apple FoundationModels untuk LLM di perangkat — pembuatan teks, guided generation dengan @Generable, pemanggilan tool, dan snapshot streaming di iOS 26+.
+    it: "Framework Apple FoundationModels per LLM on-device: generazione di testo, generazione guidata con @Generable, tool calling e streaming di snapshot in iOS 26+."
+    ja: オンデバイス LLM 向けの Apple FoundationModels フレームワーク。iOS 26+ でのテキスト生成、@Generable によるガイド付き生成、ツール呼び出し、スナップショットストリーミングを扱います。
+    ko: 온디바이스 LLM을 위한 Apple FoundationModels 프레임워크로, iOS 26+의 텍스트 생성, @Generable을 사용한 가이드 생성, 도구 호출, 스냅샷 스트리밍을 다룹니다.
+    pl: Framework Apple FoundationModels dla LLM działającego na urządzeniu — generowanie tekstu, generowanie sterowane z @Generable, wywoływanie narzędzi i strumieniowanie migawek w iOS 26+.
+    pt: "Framework FoundationModels da Apple para LLM no dispositivo: geração de texto, geração guiada com @Generable, chamada de ferramentas e streaming de snapshots no iOS 26+."
+    pt-br: "Framework FoundationModels da Apple para LLM no dispositivo: geração de texto, geração guiada com @Generable, chamada de ferramentas e streaming de snapshots no iOS 26+."
+    pt-pt: Framework FoundationModels da Apple para LLM no dispositivo — geração de texto, geração guiada com @Generable, tool calling e streaming de snapshots em iOS 26+.
+    ro: Framework-ul Apple FoundationModels pentru LLM pe dispozitiv — generare de text, generare ghidată cu @Generable, apelare de instrumente și streaming de snapshot-uri în iOS 26+.
+    ru: "Фреймворк Apple FoundationModels для LLM на устройстве: генерация текста, управляемая генерация с @Generable, вызов инструментов и потоковая передача снимков в iOS 26+."
+    th: เฟรมเวิร์ก Apple FoundationModels สำหรับ LLM บนอุปกรณ์ ได้แก่ การสร้างข้อความ, guided generation ด้วย @Generable, tool calling และ snapshot streaming ใน iOS 26+
+    tr: "Cihaz üzerinde LLM için Apple FoundationModels çerçevesi: iOS 26+ üzerinde metin üretimi, @Generable ile yönlendirilmiş üretim, araç çağırma ve anlık görüntü akışı."
+    uk: Фреймворк Apple FoundationModels для LLM на пристрої — генерація тексту, керована генерація з @Generable, виклик інструментів і потокові знімки в iOS 26+.
+    vi: Framework FoundationModels của Apple cho LLM chạy trên thiết bị — sinh văn bản, sinh có định hướng với @Generable, gọi công cụ và streaming snapshot trên iOS 26+.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/foundation-models-on-device
@@ -888,6 +1572,24 @@
   description:
     en: Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.
     cn: 从头创建或通过转换 PowerPoint 文件创建令人惊叹的动画丰富 HTML 演示文稿。
+    cs: Vytváří působivé HTML prezentace bohaté na animace, a to od nuly nebo převodem souborů PowerPoint.
+    de: Beeindruckende HTML-Präsentationen mit vielen Animationen von Grund auf oder durch Konvertieren von PowerPoint-Dateien erstellen.
+    es: Crea presentaciones HTML espectaculares y llenas de animaciones desde cero o convirtiendo archivos de PowerPoint.
+    fr: Créez de superbes présentations HTML riches en animations, à partir de zéro ou en convertissant des fichiers PowerPoint.
+    id: Buat presentasi HTML yang memukau dan kaya animasi dari nol atau dengan mengonversi file PowerPoint.
+    it: Crea straordinarie presentazioni HTML ricche di animazioni, da zero o convertendo file PowerPoint.
+    ja: ゼロから、または PowerPoint ファイルの変換により、アニメーション豊かで魅力的な HTML プレゼンテーションを作成します。
+    ko: 처음부터 새로 만들거나 PowerPoint 파일을 변환해 애니메이션이 풍부한 멋진 HTML 프레젠테이션을 만듭니다.
+    pl: Tworzy efektowne, bogate w animacje prezentacje HTML od zera lub przez konwersję plików PowerPoint.
+    pt: Crie apresentações HTML impressionantes e ricas em animações do zero ou convertendo arquivos PowerPoint.
+    pt-br: Crie apresentações HTML impressionantes e ricas em animações do zero ou convertendo arquivos PowerPoint.
+    pt-pt: Criar apresentações HTML impressionantes e ricas em animações, de raiz ou através da conversão de ficheiros PowerPoint.
+    ro: Creează prezentări HTML spectaculoase, bogate în animații, de la zero sau prin conversia fișierelor PowerPoint.
+    ru: Создаёт эффектные HTML-презентации с богатой анимацией с нуля или путём конвертации файлов PowerPoint.
+    th: สร้างงานนำเสนอ HTML ที่สวยโดดเด่นและเต็มไปด้วยแอนิเมชัน จากศูนย์หรือโดยแปลงจากไฟล์ PowerPoint
+    tr: Sıfırdan veya PowerPoint dosyalarını dönüştürerek etkileyici, animasyon açısından zengin HTML sunumları oluşturun.
+    uk: Створюйте вражаючі HTML-презентації з багатою анімацією з нуля або шляхом конвертації файлів PowerPoint.
+    vi: Tạo bài thuyết trình HTML ấn tượng, giàu hiệu ứng động, từ đầu hoặc bằng cách chuyển đổi tệp PowerPoint.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/frontend-slides
@@ -910,6 +1612,24 @@
   description:
     en: Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials.
     cn: 创建和更新投售方案、单页材料、投资者备忘录、加速器申请、财务模型和融资材料。
+    cs: Vytváří a aktualizuje pitch decky, one-pagery, memoranda pro investory, přihlášky do akcelerátorů, finanční modely a materiály pro fundraising.
+    de: Pitch Decks, One-Pager, Investoren-Memos, Accelerator-Bewerbungen, Finanzmodelle und Fundraising-Unterlagen erstellen und aktualisieren.
+    es: Crea y actualiza pitch decks, resúmenes de una página, memorandos para inversores, solicitudes a aceleradoras, modelos financieros y materiales de captación de fondos.
+    fr: Créez et actualisez des pitch decks, one-pagers, mémos investisseurs, candidatures à des accélérateurs, modèles financiers et documents de levée de fonds.
+    id: Buat dan perbarui pitch deck, one-pager, memo investor, aplikasi akselerator, model keuangan, dan materi penggalangan dana.
+    it: Crea e aggiorna pitch deck, one-pager, memo per investitori, candidature ad acceleratori, modelli finanziari e materiali per la raccolta fondi.
+    ja: ピッチデック、ワンページ資料、投資家向けメモ、アクセラレーター応募書類、財務モデル、資金調達資料を作成・更新します。
+    ko: 피치 덱, 원페이저, 투자자 메모, 액셀러레이터 지원서, 재무 모델, 투자 유치 자료를 작성하고 업데이트합니다.
+    pl: Tworzy i aktualizuje pitch decki, one-pagery, memo dla inwestorów, zgłoszenia do akceleratorów, modele finansowe i materiały do pozyskiwania funduszy.
+    pt: Crie e atualize pitch decks, one-pagers, memorandos para investidores, inscrições em aceleradoras, modelos financeiros e materiais de captação.
+    pt-br: Crie e atualize pitch decks, one-pagers, memorandos para investidores, inscrições em aceleradoras, modelos financeiros e materiais de captação.
+    pt-pt: Criar e atualizar pitch decks, one-pagers, memorandos para investidores, candidaturas a aceleradoras, modelos financeiros e materiais de angariação de fundos.
+    ro: Creează și actualizează pitch deck-uri, one-pagere, memorandumuri pentru investitori, candidaturi la acceleratoare, modele financiare și materiale de atragere de fonduri.
+    ru: Создаёт и обновляет питч-деки, одностраничники, инвесторские меморандумы, заявки в акселераторы, финансовые модели и материалы для привлечения инвестиций.
+    th: สร้างและอัปเดต pitch deck, เอกสารสรุปหน้าเดียว, บันทึกถึงนักลงทุน, ใบสมัคร accelerator, โมเดลการเงิน และเอกสารระดมทุน
+    tr: Sunum dosyaları, tek sayfalık özetler, yatırımcı notları, hızlandırıcı başvuruları, finansal modeller ve yatırım toplama materyalleri oluşturun ve güncelleyin.
+    uk: Створюйте та оновлюйте пітч-деки, односторінкові огляди, меморандуми для інвесторів, заявки в акселератори, фінансові моделі та матеріали для залучення інвестицій.
+    vi: Tạo và cập nhật pitch deck, bản tóm tắt một trang, memo cho nhà đầu tư, hồ sơ ứng tuyển accelerator, mô hình tài chính và tài liệu gọi vốn.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/investor-materials
@@ -932,6 +1652,24 @@
   description:
     en: Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising.
     cn: 起草冷邮件、温暖介绍简介、后续邮件、更新邮件和投资者沟通，用于融资。
+    cs: Připravuje cold e-maily, texty pro doporučená představení, navazující zprávy, aktualizační e-maily a komunikaci s investory pro fundraising.
+    de: Kaltakquise-E-Mails, Texte für persönliche Vorstellungen, Follow-ups, Update-E-Mails und Investorenkommunikation für das Fundraising entwerfen.
+    es: Redacta correos en frío, textos para presentaciones a través de contactos, seguimientos, correos de novedades y comunicaciones con inversores para captar fondos.
+    fr: Rédigez des e-mails de prospection, des textes de mise en relation, des relances, des e-mails de suivi et des communications aux investisseurs pour une levée de fonds.
+    id: Susun draf cold email, pengantar singkat untuk perkenalan, tindak lanjut, email pembaruan, dan komunikasi investor untuk penggalangan dana.
+    it: Redige cold email, brevi testi per presentazioni mediate, follow-up, email di aggiornamento e comunicazioni con gli investitori per la raccolta fondi.
+    ja: 資金調達向けのコールドメール、紹介依頼用の短文、フォローアップ、近況報告メールなど、投資家とのコミュニケーション文面を作成します。
+    ko: 투자 유치를 위한 콜드 이메일, 소개용 문구, 후속 메일, 업데이트 메일, 투자자 커뮤니케이션 초안을 작성합니다.
+    pl: Przygotowuje cold maile, notki polecające, follow-upy, maile z aktualizacjami i komunikację z inwestorami przy pozyskiwaniu funduszy.
+    pt: Redija cold emails, textos de apresentação por indicação, follow-ups, e-mails de atualização e comunicações com investidores para captação de recursos.
+    pt-br: Redija cold emails, textos de apresentação por indicação, follow-ups, e-mails de atualização e comunicações com investidores para captação de recursos.
+    pt-pt: Redigir cold emails, textos de apresentação para warm intros, follow-ups, emails de atualização e comunicações com investidores para angariação de fundos.
+    ro: Redactează e-mailuri la rece, texte scurte pentru introduceri prin intermediari, follow-up-uri, e-mailuri de actualizare și comunicări către investitori pentru atragerea de fonduri.
+    ru: Составляет холодные письма, тексты для тёплых знакомств, follow-up, письма с новостями и переписку с инвесторами для привлечения финансирования.
+    th: ร่าง cold email, ข้อความแนะนำตัวผ่านคนรู้จัก, อีเมลติดตามผล, อีเมลอัปเดต และการสื่อสารกับนักลงทุนเพื่อการระดมทุน
+    tr: Yatırım toplama için soğuk e-postalar, tanıştırma metinleri, takip ve bilgilendirme e-postaları ile yatırımcı yazışmaları hazırlayın.
+    uk: Складайте холодні листи, короткі тексти для теплих знайомств, фолоу-апи, листи з новинами та комунікації з інвесторами для залучення коштів.
+    vi: Soạn email chào lạnh, đoạn giới thiệu qua người quen, email theo dõi, email cập nhật và thư từ với nhà đầu tư phục vụ gọi vốn.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/investor-outreach
@@ -955,6 +1693,24 @@
   description:
     en: iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit.
     cn: iOS 26 Liquid Glass 设计系统——具有模糊、反射和交互式变形的动态玻璃材质，用于 SwiftUI、UIKit 和 WidgetKit。
+    cs: Designový systém iOS 26 Liquid Glass — dynamický skleněný materiál s rozostřením, odrazy a interaktivním morfováním pro SwiftUI, UIKit a WidgetKit.
+    de: Designsystem Liquid Glass für iOS 26 – dynamisches Glasmaterial mit Unschärfe, Reflexion und interaktivem Morphing für SwiftUI, UIKit und WidgetKit.
+    es: "Sistema de diseño Liquid Glass de iOS 26: material de vidrio dinámico con desenfoque, reflejos y transformaciones interactivas para SwiftUI, UIKit y WidgetKit."
+    fr: Système de design Liquid Glass d'iOS 26 — matériau verre dynamique avec flou, reflets et morphing interactif pour SwiftUI, UIKit et WidgetKit.
+    id: Sistem desain Liquid Glass iOS 26 — material kaca dinamis dengan blur, pantulan, dan morphing interaktif untuk SwiftUI, UIKit, dan WidgetKit.
+    it: "Il design system Liquid Glass di iOS 26: materiale vetro dinamico con sfocatura, riflessi e morphing interattivo per SwiftUI, UIKit e WidgetKit."
+    ja: iOS 26 の Liquid Glass デザインシステム。SwiftUI、UIKit、WidgetKit 向けに、ぼかし、反射、インタラクティブなモーフィングを備えた動的なガラス素材を扱います。
+    ko: iOS 26 Liquid Glass 디자인 시스템으로, SwiftUI, UIKit, WidgetKit에서 블러, 반사, 인터랙티브 모핑을 갖춘 동적 글래스 소재를 다룹니다.
+    pl: System projektowy Liquid Glass z iOS 26 — dynamiczny szklany materiał z rozmyciem, odbiciami i interaktywnym morfingiem dla SwiftUI, UIKit i WidgetKit.
+    pt: "Sistema de design Liquid Glass do iOS 26: material de vidro dinâmico com desfoque, reflexo e transformações interativas para SwiftUI, UIKit e WidgetKit."
+    pt-br: "Sistema de design Liquid Glass do iOS 26: material de vidro dinâmico com desfoque, reflexo e transformações interativas para SwiftUI, UIKit e WidgetKit."
+    pt-pt: Sistema de design Liquid Glass do iOS 26 — material de vidro dinâmico com desfoque, reflexo e morphing interativo para SwiftUI, UIKit e WidgetKit.
+    ro: Sistemul de design iOS 26 Liquid Glass — material de sticlă dinamic cu estompare, reflexie și transformare interactivă pentru SwiftUI, UIKit și WidgetKit.
+    ru: "Дизайн-система Liquid Glass для iOS 26: динамический стеклянный материал с размытием, отражениями и интерактивным морфингом для SwiftUI, UIKit и WidgetKit."
+    th: ระบบดีไซน์ Liquid Glass ของ iOS 26 วัสดุกระจกแบบไดนามิกที่มีความเบลอ การสะท้อน และการแปรรูปร่างแบบโต้ตอบ สำหรับ SwiftUI, UIKit และ WidgetKit
+    tr: "iOS 26 Liquid Glass tasarım sistemi: SwiftUI, UIKit ve WidgetKit için bulanıklık, yansıma ve etkileşimli şekil dönüşümüne sahip dinamik cam malzeme."
+    uk: Дизайн-система Liquid Glass для iOS 26 — динамічний скляний матеріал із розмиттям, відблисками та інтерактивним морфінгом для SwiftUI, UIKit і WidgetKit.
+    vi: Hệ thống thiết kế Liquid Glass của iOS 26 — chất liệu kính động với hiệu ứng mờ, phản chiếu và biến hình tương tác cho SwiftUI, UIKit và WidgetKit.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/liquid-glass-design
@@ -977,6 +1733,24 @@
   description:
     en: Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries.
     cn: 进行市场研究、竞争分析、投资者尽职调查和行业情报，并提供来源归属和面向决策的摘要。
+    cs: Provádí průzkum trhu, analýzu konkurence, investorskou due diligence a oborový monitoring s uváděním zdrojů a shrnutími pro rozhodování.
+    de: Marktforschung, Wettbewerbsanalysen, Investoren-Due-Diligence und Branchenrecherchen mit Quellenangaben und entscheidungsorientierten Zusammenfassungen durchführen.
+    es: Realiza estudios de mercado, análisis competitivos, due diligence de inversores e inteligencia sectorial, con atribución de fuentes y resúmenes orientados a la toma de decisiones.
+    fr: Menez des études de marché, des analyses concurrentielles, des due diligences d'investisseurs et de la veille sectorielle avec attribution des sources et synthèses orientées décision.
+    id: Lakukan riset pasar, analisis kompetitif, uji tuntas investor, dan intelijen industri dengan atribusi sumber serta ringkasan yang berorientasi pada keputusan.
+    it: Svolge ricerche di mercato, analisi competitive, due diligence per investitori e intelligence di settore, con attribuzione delle fonti e sintesi orientate alle decisioni.
+    ja: 市場調査、競合分析、投資家向けデューデリジェンス、業界情報の収集を行い、出典を明記した意思決定向けの要約を作成します。
+    ko: 출처 표기와 의사결정 중심 요약을 갖춘 시장 조사, 경쟁 분석, 투자자 실사, 산업 인텔리전스를 수행합니다.
+    pl: Prowadzi badania rynku, analizę konkurencji, due diligence inwestorów i wywiad branżowy z podaniem źródeł i podsumowaniami ułatwiającymi decyzje.
+    pt: Realize pesquisas de mercado, análises competitivas, due diligence de investidores e inteligência setorial, com atribuição de fontes e resumos voltados à decisão.
+    pt-br: Realize pesquisas de mercado, análises competitivas, due diligence de investidores e inteligência setorial, com atribuição de fontes e resumos voltados à decisão.
+    pt-pt: Realizar estudos de mercado, análises da concorrência, due diligence de investidores e inteligência setorial, com atribuição de fontes e resumos orientados para a decisão.
+    ro: Realizează studii de piață, analize concurențiale, due diligence pentru investitori și informații despre industrie, cu atribuirea surselor și rezumate orientate spre decizie.
+    ru: Проводит исследования рынка, конкурентный анализ, инвесторский due diligence и отраслевую разведку с указанием источников и сводками для принятия решений.
+    th: ทำวิจัยตลาด วิเคราะห์คู่แข่ง ตรวจสอบสถานะสำหรับนักลงทุน และหาข้อมูลเชิงลึกของอุตสาหกรรม พร้อมระบุแหล่งที่มาและสรุปที่เน้นการตัดสินใจ
+    tr: Kaynak gösterimi ve karar odaklı özetlerle pazar araştırması, rekabet analizi, yatırımcı durum tespiti ve sektör istihbaratı çalışmaları yürütün.
+    uk: Проводьте дослідження ринку, конкурентний аналіз, due diligence інвесторів і галузеву розвідку з посиланнями на джерела та висновками, орієнтованими на рішення.
+    vi: Nghiên cứu thị trường, phân tích cạnh tranh, thẩm định cho nhà đầu tư và thu thập thông tin ngành, có dẫn nguồn và tóm tắt hướng đến quyết định.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/market-research
@@ -998,7 +1772,25 @@
   name: nutrient-document-processing
   description:
     en: Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API.
-    cn: 使用 Nutrient DWS API 处理、转换、OCR、提取、编辑、签名和填写文档。
+    cn: 使用 Nutrient DWS API 处理、转换、OCR、提取、涂黑、签名和填写文档。
+    cs: Zpracovává, převádí, čte pomocí OCR, extrahuje, anonymizuje, podepisuje a vyplňuje dokumenty přes Nutrient DWS API.
+    de: Dokumente mit der Nutrient DWS API verarbeiten, konvertieren, per OCR erkennen, extrahieren, schwärzen, signieren und ausfüllen.
+    es: Procesa, convierte, aplica OCR, extrae, censura, firma y rellena documentos con la API Nutrient DWS.
+    fr: Traitez, convertissez, extrayez, caviardez, signez et remplissez des documents, avec OCR, à l'aide de l'API Nutrient DWS.
+    id: Proses, konversi, OCR, ekstrak, sensor, tanda tangani, dan isi dokumen menggunakan Nutrient DWS API.
+    it: Elabora, converte, esegue l'OCR, estrae, oscura, firma e compila documenti usando la Nutrient DWS API.
+    ja: Nutrient DWS API を使って、ドキュメントの処理、変換、OCR、抽出、墨消し、署名、入力を行います。
+    ko: Nutrient DWS API를 사용해 문서를 처리, 변환, OCR, 추출, 민감 정보 가림, 서명, 양식 작성합니다.
+    pl: Przetwarza, konwertuje, rozpoznaje (OCR), wyodrębnia, redaguje, podpisuje i wypełnia dokumenty za pomocą API Nutrient DWS.
+    pt: Processe, converta, aplique OCR, extraia, oculte dados, assine e preencha documentos usando a API Nutrient DWS.
+    pt-br: Processe, converta, aplique OCR, extraia, oculte dados, assine e preencha documentos usando a API Nutrient DWS.
+    pt-pt: Processar, converter, aplicar OCR, extrair, expurgar, assinar e preencher documentos com a API Nutrient DWS.
+    ro: Procesează, convertește, aplică OCR, extrage, redactează, semnează și completează documente folosind API-ul Nutrient DWS.
+    ru: Обработка, конвертация, OCR, извлечение, редактирование конфиденциальных данных, подписание и заполнение документов через Nutrient DWS API.
+    th: ประมวลผล แปลง ทำ OCR ดึงข้อมูล ปกปิดข้อมูล ลงนาม และกรอกเอกสารด้วย Nutrient DWS API
+    tr: Nutrient DWS API ile belgeleri işleyin, dönüştürün, OCR uygulayın, veri çıkarın, karartın, imzalayın ve doldurun.
+    uk: Обробляйте, конвертуйте, розпізнавайте (OCR), видобувайте, редагуйте конфіденційні дані, підписуйте та заповнюйте документи за допомогою Nutrient DWS API.
+    vi: Xử lý, chuyển đổi, OCR, trích xuất, che thông tin, ký và điền tài liệu bằng Nutrient DWS API.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/nutrient-document-processing
@@ -1021,6 +1813,24 @@
   description:
     en: Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks.
     cn: 使用 Plankton 在写入时强制执行代码质量——通过钩子在每次文件编辑时自动格式化、linting 和 Claude 驱动的修复。
+    cs: Vynucuje kvalitu kódu už při zápisu pomocí Planktonu — automatické formátování, linting a opravy pomocí Claude při každé úpravě souboru přes hooky.
+    de: Durchsetzung von Codequalität beim Schreiben mit Plankton – automatisches Formatieren, Linting und Claude-gestützte Korrekturen bei jeder Dateiänderung über Hooks.
+    es: "Control de calidad del código en el momento de escribirlo con Plankton: autoformato, linting y correcciones impulsadas por Claude en cada edición de archivo mediante hooks."
+    fr: Contrôle de la qualité du code à l'écriture avec Plankton — formatage automatique, linting et corrections par Claude à chaque modification de fichier via des hooks.
+    id: Penegakan kualitas kode saat penulisan menggunakan Plankton — pemformatan otomatis, linting, dan perbaikan bertenaga Claude pada setiap pengeditan file melalui hook.
+    it: "Controllo della qualità del codice in fase di scrittura con Plankton: formattazione automatica, linting e correzioni basate su Claude a ogni modifica di file tramite hook."
+    ja: Plankton を使い、コード記述時点で品質を担保します。ファイル編集のたびにフックで自動整形、lint、Claude による修正を実行します。
+    ko: Plankton을 사용해 작성 시점에 코드 품질을 강제합니다. 훅을 통해 파일을 편집할 때마다 자동 포맷팅, 린팅, Claude 기반 수정을 수행합니다.
+    pl: Egzekwowanie jakości kodu w momencie zapisu z Plankton — automatyczne formatowanie, linting i poprawki od Claude przy każdej edycji pliku przez hooki.
+    pt: "Garantia de qualidade de código no momento da escrita com Plankton: formatação automática, linting e correções com Claude a cada edição de arquivo, via hooks."
+    pt-br: "Garantia de qualidade de código no momento da escrita com Plankton: formatação automática, linting e correções com Claude a cada edição de arquivo, via hooks."
+    pt-pt: Imposição da qualidade do código no momento da escrita com Plankton — formatação automática, linting e correções com Claude em cada edição de ficheiro através de hooks.
+    ro: Impunerea calității codului la momentul scrierii cu Plankton — formatare automată, linting și corecturi bazate pe Claude la fiecare editare de fișier, prin hook-uri.
+    ru: "Контроль качества кода в момент написания с помощью Plankton: автоформатирование, линтинг и исправления силами Claude при каждом редактировании файла через хуки."
+    th: บังคับคุณภาพโค้ดขณะเขียนด้วย Plankton โดยจัดรูปแบบอัตโนมัติ lint และแก้ไขด้วย Claude ทุกครั้งที่แก้ไฟล์ผ่าน hook
+    tr: "Plankton ile yazım anında kod kalitesi denetimi: hook'lar aracılığıyla her dosya düzenlemesinde otomatik biçimlendirme, linting ve Claude destekli düzeltmeler."
+    uk: Контроль якості коду під час запису з Plankton — автоформатування, лінтинг і виправлення за допомогою Claude після кожного редагування файлу через хуки.
+    vi: Kiểm soát chất lượng mã ngay khi viết bằng Plankton — tự động định dạng, linting và sửa lỗi nhờ Claude qua hook mỗi khi chỉnh sửa tệp.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/plankton-code-quality
@@ -1043,6 +1853,24 @@
   description:
     en: Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications.
     cn: Pythonic 习惯用法、PEP 8 标准、类型提示和构建健壮、高效、可维护 Python 应用程序的最佳实践。
+    cs: Pythonické idiomy, standardy PEP 8, type hints a osvědčené postupy pro tvorbu robustních, efektivních a udržovatelných aplikací v Pythonu.
+    de: Pythonische Idiome, PEP 8-Standards, Type Hints und Best Practices für robuste, effiziente und wartbare Python-Anwendungen.
+    es: Modismos pythónicos, estándares PEP 8, anotaciones de tipos y buenas prácticas para crear aplicaciones Python robustas, eficientes y mantenibles.
+    fr: Idiomes pythoniques, standards PEP 8, annotations de type et bonnes pratiques pour créer des applications Python robustes, efficaces et maintenables.
+    id: Idiom Pythonic, standar PEP 8, type hint, dan praktik terbaik untuk membangun aplikasi Python yang tangguh, efisien, dan mudah dipelihara.
+    it: Idiomi pythonici, standard PEP 8, type hint e best practice per creare applicazioni Python robuste, efficienti e manutenibili.
+    ja: 堅牢で効率的、かつ保守しやすい Python アプリケーションを構築するための、Pythonic なイディオム、PEP 8 準拠の標準、型ヒント、ベストプラクティス。
+    ko: 견고하고 효율적이며 유지보수하기 쉬운 Python 애플리케이션을 만들기 위한 파이썬다운 관용구, PEP 8 표준, 타입 힌트, 모범 사례입니다.
+    pl: Pythonowe idiomy, standardy PEP 8, type hints i dobre praktyki budowania solidnych, wydajnych i łatwych w utrzymaniu aplikacji w Pythonie.
+    pt: Idiomas pythônicos, padrões PEP 8, type hints e boas práticas para criar aplicações Python robustas, eficientes e fáceis de manter.
+    pt-br: Idiomas pythônicos, padrões PEP 8, type hints e boas práticas para criar aplicações Python robustas, eficientes e fáceis de manter.
+    pt-pt: Expressões idiomáticas Pythonic, normas PEP 8, type hints e boas práticas para criar aplicações Python robustas, eficientes e fáceis de manter.
+    ro: Idiomuri pythonice, standarde PEP 8, type hints și bune practici pentru construirea de aplicații Python robuste, eficiente și ușor de întreținut.
+    ru: Питонические идиомы, стандарты PEP 8, аннотации типов и лучшие практики создания надёжных, эффективных и поддерживаемых приложений на Python.
+    th: สำนวนแบบ Pythonic, มาตรฐาน PEP 8, type hint และแนวปฏิบัติที่ดีสำหรับสร้างแอปพลิเคชัน Python ที่แข็งแกร่ง มีประสิทธิภาพ และดูแลรักษาง่าย
+    tr: Sağlam, verimli ve bakımı kolay Python uygulamaları geliştirmek için Pythonic deyimler, PEP 8 standartları, tip ipuçları ve en iyi uygulamalar.
+    uk: Пітонічні ідіоми, стандарти PEP 8, підказки типів і найкращі практики для створення надійних, ефективних і підтримуваних застосунків на Python.
+    vi: Lối viết đậm chất Python, chuẩn PEP 8, type hint và thực hành tốt nhất để xây dựng ứng dụng Python mạnh mẽ, hiệu quả và dễ bảo trì.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/python-patterns
@@ -1066,6 +1894,24 @@
   description:
     en: Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.
     cn: 使用 pytest 的 Python 测试策略、TDD 方法论、fixtures、模拟、参数化和覆盖率要求。
+    cs: Strategie testování v Pythonu s pytest, metodika TDD, fixtures, mockování, parametrizace a požadavky na pokrytí.
+    de: Python-Teststrategien mit pytest, TDD-Methodik, Fixtures, Mocking, Parametrisierung und Coverage-Anforderungen.
+    es: Estrategias de testing en Python con pytest, metodología TDD, fixtures, mocking, parametrización y requisitos de cobertura.
+    fr: Stratégies de test Python avec pytest, méthodologie TDD, fixtures, mocking, paramétrisation et exigences de couverture.
+    id: Strategi pengujian Python menggunakan pytest, metodologi TDD, fixture, mocking, parametrisasi, dan persyaratan cakupan.
+    it: Strategie di testing in Python con pytest, metodologia TDD, fixture, mocking, parametrizzazione e requisiti di copertura.
+    ja: pytest による Python のテスト戦略、TDD 手法、フィクスチャ、モック、パラメータ化、カバレッジ要件。
+    ko: pytest, TDD 방법론, 픽스처, 모킹, 매개변수화, 커버리지 요구사항을 활용한 Python 테스트 전략입니다.
+    pl: Strategie testowania w Pythonie z pytest, metodyka TDD, fixtures, mockowanie, parametryzacja i wymagania dotyczące pokrycia.
+    pt: Estratégias de testes em Python com pytest, metodologia TDD, fixtures, mocking, parametrização e requisitos de cobertura.
+    pt-br: Estratégias de testes em Python com pytest, metodologia TDD, fixtures, mocking, parametrização e requisitos de cobertura.
+    pt-pt: Estratégias de testes em Python com pytest, metodologia TDD, fixtures, mocking, parametrização e requisitos de cobertura.
+    ro: Strategii de testare Python cu pytest, metodologia TDD, fixtures, mocking, parametrizare și cerințe de acoperire.
+    ru: "Стратегии тестирования Python с pytest: методология TDD, фикстуры, моки, параметризация и требования к покрытию."
+    th: กลยุทธ์การทดสอบ Python ด้วย pytest, ระเบียบวิธี TDD, fixture, mocking, parametrization และข้อกำหนดด้าน coverage
+    tr: pytest, TDD metodolojisi, fixture'lar, mocking, parametrelendirme ve kapsam gereksinimleriyle Python test stratejileri.
+    uk: Стратегії тестування Python з pytest, методологія TDD, фікстури, мокування, параметризація та вимоги до покриття.
+    vi: Chiến lược kiểm thử Python với pytest, phương pháp TDD, fixture, mocking, tham số hóa và yêu cầu về độ bao phủ.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/python-testing
@@ -1088,6 +1934,24 @@
   description:
     en: Decision framework for choosing between regex and LLM when parsing structured text — start with regex, add LLM only for low-confidence edge cases.
     cn: 在解析结构化文本时选择正则表达式和 LLM 的决策框架——从正则表达式开始，仅在低置信度边缘情况下添加 LLM。
+    cs: Rozhodovací rámec pro volbu mezi regexem a LLM při parsování strukturovaného textu — začněte regexem a LLM přidejte jen pro okrajové případy s nízkou spolehlivostí.
+    de: Entscheidungsrahmen für die Wahl zwischen Regex und LLM beim Parsen strukturierter Texte – mit Regex beginnen, LLM nur für Grenzfälle mit geringer Konfidenz ergänzen.
+    es: "Marco de decisión para elegir entre regex y LLM al analizar texto estructurado: empieza con regex y añade un LLM solo para casos límite de baja confianza."
+    fr: Cadre de décision pour choisir entre regex et LLM lors de l'analyse de texte structuré — commencez par les regex et n'ajoutez un LLM que pour les cas limites à faible confiance.
+    id: Kerangka pengambilan keputusan untuk memilih antara regex dan LLM saat mengurai teks terstruktur — mulai dengan regex, tambahkan LLM hanya untuk kasus tepi dengan keyakinan rendah.
+    it: "Framework decisionale per scegliere tra regex e LLM nel parsing di testo strutturato: iniziare con le regex e aggiungere un LLM solo per i casi limite a bassa confidenza."
+    ja: 構造化テキストの解析で正規表現と LLM を使い分ける判断フレームワーク。まず正規表現で始め、信頼度の低いエッジケースにのみ LLM を追加します。
+    ko: 구조화된 텍스트를 파싱할 때 정규식과 LLM 중 선택하기 위한 의사결정 프레임워크입니다. 정규식으로 시작하고, 신뢰도가 낮은 예외 사례에만 LLM을 추가합니다.
+    pl: Framework decyzyjny wyboru między regex a LLM przy parsowaniu ustrukturyzowanego tekstu — zacznij od regex, a LLM dodaj tylko dla przypadków brzegowych o niskiej pewności.
+    pt: "Framework de decisão para escolher entre regex e LLM ao analisar texto estruturado: comece com regex e adicione LLM apenas em casos extremos de baixa confiança."
+    pt-br: "Framework de decisão para escolher entre regex e LLM ao analisar texto estruturado: comece com regex e adicione LLM apenas em casos extremos de baixa confiança."
+    pt-pt: Modelo de decisão para escolher entre regex e LLM na análise de texto estruturado — começar com regex e adicionar um LLM apenas para casos limite de baixa confiança.
+    ro: Cadru de decizie pentru alegerea între regex și LLM la parsarea textului structurat — începeți cu regex și adăugați LLM doar pentru cazurile limită cu încredere scăzută.
+    ru: "Схема выбора между regex и LLM при разборе структурированного текста: начинайте с regex и подключайте LLM только для пограничных случаев с низкой уверенностью."
+    th: กรอบการตัดสินใจเลือกระหว่าง regex กับ LLM ในการแยกวิเคราะห์ข้อความมีโครงสร้าง เริ่มด้วย regex และเพิ่ม LLM เฉพาะกรณีขอบที่ความเชื่อมั่นต่ำ
+    tr: "Yapılandırılmış metin ayrıştırırken regex ile LLM arasında seçim için karar çerçevesi: regex ile başlayın, LLM'yi yalnızca düşük güvenli uç durumlar için ekleyin."
+    uk: Фреймворк вибору між регулярними виразами та LLM для розбору структурованого тексту — починайте з regex, а LLM додавайте лише для крайніх випадків із низькою впевненістю.
+    vi: Khung quyết định chọn giữa regex và LLM khi phân tích văn bản có cấu trúc — bắt đầu với regex, chỉ thêm LLM cho các trường hợp biên có độ tin cậy thấp.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/regex-vs-llm-structured-text
@@ -1110,6 +1974,24 @@
   description:
     en: Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent.
     cn: 研究优先于编码的工作流。在编写自定义代码之前搜索现有的工具、库和模式。调用研究人员代理。
+    cs: Workflow „nejdřív průzkum, pak kód“. Před psaním vlastního kódu vyhledá existující nástroje, knihovny a vzory. Spouští výzkumného agenta.
+    de: Workflow „erst recherchieren, dann programmieren“. Vor dem Schreiben eigenen Codes nach vorhandenen Tools, Bibliotheken und Mustern suchen. Ruft den Researcher-Agenten auf.
+    es: Flujo de trabajo de investigar antes de programar. Busca herramientas, bibliotecas y patrones existentes antes de escribir código propio. Invoca el agente investigador.
+    fr: Workflow « rechercher avant de coder ». Recherchez les outils, bibliothèques et patterns existants avant d'écrire du code sur mesure. Invoque l'agent chercheur.
+    id: Alur kerja riset sebelum menulis kode. Cari tool, library, dan pola yang sudah ada sebelum menulis kode kustom. Memanggil agent peneliti.
+    it: "Workflow che antepone la ricerca al codice: cerca strumenti, librerie e pattern esistenti prima di scrivere codice personalizzato. Invoca l'agente ricercatore."
+    ja: コーディング前に調査するワークフロー。独自コードを書く前に既存のツール、ライブラリ、パターンを検索します。調査用エージェントを呼び出します。
+    ko: 코딩 전에 조사하는 워크플로입니다. 커스텀 코드를 작성하기 전에 기존 도구, 라이브러리, 패턴을 검색합니다. researcher 에이전트를 호출합니다.
+    pl: Workflow „najpierw research, potem kod”. Wyszukuje istniejące narzędzia, biblioteki i wzorce przed pisaniem własnego kodu. Wywołuje agenta badawczego.
+    pt: Fluxo de pesquisar antes de codificar. Busque ferramentas, bibliotecas e padrões existentes antes de escrever código próprio. Aciona o agente pesquisador.
+    pt-br: Fluxo de pesquisar antes de codificar. Busque ferramentas, bibliotecas e padrões existentes antes de escrever código próprio. Aciona o agente pesquisador.
+    pt-pt: Fluxo de trabalho de pesquisar antes de programar. Procurar ferramentas, bibliotecas e padrões existentes antes de escrever código próprio. Invoca o agente investigador.
+    ro: Flux de lucru „cercetare înainte de codare”. Caută instrumente, biblioteci și tipare existente înainte de a scrie cod propriu. Invocă agentul de cercetare.
+    ru: "Подход «сначала исследование, потом код»: поиск готовых инструментов, библиотек и паттернов перед написанием собственного кода. Вызывает агента-исследователя."
+    th: เวิร์กโฟลว์ค้นคว้าก่อนเขียนโค้ด ค้นหาเครื่องมือ ไลบรารี และรูปแบบที่มีอยู่ก่อนเขียนโค้ดเอง โดยเรียกใช้ agent นักวิจัย
+    tr: Kodlamadan önce araştırma iş akışı. Özel kod yazmadan önce mevcut araç, kütüphane ve kalıpları arayın. Araştırmacı ajanı çağırır.
+    uk: Воркфлоу «спершу дослідження, потім код». Шукайте наявні інструменти, бібліотеки та патерни перед написанням власного коду. Викликає агента-дослідника.
+    vi: Quy trình nghiên cứu trước khi viết mã. Tìm công cụ, thư viện và mẫu có sẵn trước khi viết mã riêng. Gọi agent nghiên cứu.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/search-first
@@ -1132,6 +2014,24 @@
   description:
     en: Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield.
     cn: 使用 AgentShield 扫描 Claude Code 配置（.claude/ 目录）以查找安全漏洞、配置错误和注入风险。
+    cs: Pomocí AgentShield prověří konfiguraci Claude Code (adresář .claude/) na bezpečnostní zranitelnosti, chybná nastavení a rizika injection.
+    de: Die Claude Code-Konfiguration (Verzeichnis .claude/) mit AgentShield auf Sicherheitslücken, Fehlkonfigurationen und Injection-Risiken scannen.
+    es: Analiza tu configuración de Claude Code (directorio .claude/) en busca de vulnerabilidades, errores de configuración y riesgos de inyección con AgentShield.
+    fr: Analysez votre configuration Claude Code (répertoire .claude/) pour détecter les vulnérabilités, erreurs de configuration et risques d'injection avec AgentShield.
+    id: Pindai konfigurasi Claude Code Anda (direktori .claude/) untuk mencari kerentanan keamanan, salah konfigurasi, dan risiko injeksi menggunakan AgentShield.
+    it: Analizza la configurazione di Claude Code (directory .claude/) alla ricerca di vulnerabilità di sicurezza, errori di configurazione e rischi di injection usando AgentShield.
+    ja: AgentShield を使い、Claude Code の設定（.claude/ ディレクトリ）の脆弱性、設定ミス、インジェクションのリスクをスキャンします。
+    ko: AgentShield를 사용해 Claude Code 설정(.claude/ 디렉터리)의 보안 취약점, 잘못된 구성, 인젝션 위험을 스캔합니다.
+    pl: Skanuje konfigurację Claude Code (katalog .claude/) pod kątem luk bezpieczeństwa, błędów konfiguracji i ryzyka injection za pomocą AgentShield.
+    pt: Verifique sua configuração do Claude Code (diretório .claude/) em busca de vulnerabilidades, configurações incorretas e riscos de injeção usando AgentShield.
+    pt-br: Verifique sua configuração do Claude Code (diretório .claude/) em busca de vulnerabilidades, configurações incorretas e riscos de injeção usando AgentShield.
+    pt-pt: Analisar a tua configuração do Claude Code (diretório .claude/) em busca de vulnerabilidades de segurança, erros de configuração e riscos de injeção com AgentShield.
+    ro: Scanează configurația Claude Code (directorul .claude/) pentru vulnerabilități de securitate, configurări greșite și riscuri de injectare, folosind AgentShield.
+    ru: Сканирует конфигурацию Claude Code (каталог .claude/) на уязвимости, ошибки настройки и риски инъекций с помощью AgentShield.
+    th: สแกนการตั้งค่า Claude Code (ไดเรกทอรี .claude/) เพื่อหาช่องโหว่ การตั้งค่าผิดพลาด และความเสี่ยงจาก injection ด้วย AgentShield
+    tr: AgentShield ile Claude Code yapılandırmanızı (.claude/ dizini) güvenlik açıkları, yanlış yapılandırmalar ve injection riskleri için tarayın.
+    uk: Скануйте конфігурацію Claude Code (каталог .claude/) за допомогою AgentShield на вразливості безпеки, помилки конфігурації та ризики ін'єкцій.
+    vi: Quét cấu hình Claude Code (thư mục .claude/) để tìm lỗ hổng bảo mật, cấu hình sai và rủi ro injection bằng AgentShield.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/security-scan
@@ -1154,6 +2054,24 @@
   description:
     en: Use when auditing Claude skills and commands for quality. Supports Quick Scan and Full Stocktake modes.
     cn: 在审计 Claude 技能和命令的质量时使用。支持快速扫描和全面盘点模式。
+    cs: Použijte, když auditujete kvalitu skillů a příkazů pro Claude. Podporuje režimy rychlé kontroly a úplné inventury.
+    de: Verwenden, wenn Claude-Skills und -Befehle auf Qualität geprüft werden. Unterstützt die Modi Schnellscan und vollständige Bestandsaufnahme.
+    es: Úsala al auditar la calidad de las skills y los comandos de Claude. Admite los modos Quick Scan y Full Stocktake.
+    fr: À utiliser lorsque vous auditez la qualité des compétences et commandes Claude. Prend en charge les modes analyse rapide et inventaire complet.
+    id: Gunakan saat mengaudit kualitas skill dan command Claude. Mendukung mode Quick Scan dan Full Stocktake.
+    it: Da usare quando si verifica la qualità di skill e comandi di Claude. Supporta le modalità Quick Scan e Full Stocktake.
+    ja: Claude のスキルとコマンドの品質を監査する際に使用します。Quick Scan と Full Stocktake の 2 つのモードに対応します。
+    ko: Claude 스킬과 명령의 품질을 감사할 때 사용합니다. Quick Scan 및 Full Stocktake 모드를 지원합니다.
+    pl: Używaj podczas audytu jakości skilli i komend Claude. Obsługuje tryby Quick Scan i Full Stocktake.
+    pt: Use quando auditar a qualidade de skills e comandos do Claude. Suporta os modos Quick Scan e Full Stocktake.
+    pt-br: Use quando auditar a qualidade de skills e comandos do Claude. Suporta os modos Quick Scan e Full Stocktake.
+    pt-pt: Usa quando auditares a qualidade de skills e comandos do Claude. Suporta os modos Quick Scan e Full Stocktake.
+    ro: Se folosește la auditarea calității skill-urilor și comenzilor Claude. Acceptă modurile Quick Scan și Full Stocktake.
+    ru: Используйте при аудите качества навыков и команд Claude. Поддерживает режимы Quick Scan и Full Stocktake.
+    th: ใช้ในการตรวจประเมินคุณภาพของ skill และ command ของ Claude รองรับโหมด Quick Scan และ Full Stocktake
+    tr: Claude becerilerini ve komutlarını kalite açısından denetlediğinizde kullanın. Quick Scan ve Full Stocktake modlarını destekler.
+    uk: Використовуйте, коли проводите аудит якості навичок і команд Claude. Підтримує режими Quick Scan і Full Stocktake.
+    vi: Sử dụng khi kiểm tra chất lượng skill và lệnh của Claude. Hỗ trợ chế độ Quick Scan và Full Stocktake.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/skill-stocktake
@@ -1176,6 +2094,24 @@
   description:
     en: Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.
     cn: 在 Swift 中使用 actor 进行线程安全的数据持久化——带文件支持的内存缓存，从设计上消除数据竞争。
+    cs: Thread-safe perzistence dat ve Swiftu pomocí actorů — cache v paměti s úložištěm v souborech, která už svým návrhem vylučuje souběhy nad daty.
+    de: Threadsichere Datenpersistenz in Swift mit Actors – In-Memory-Cache mit dateibasiertem Speicher, der Data Races konstruktionsbedingt ausschließt.
+    es: "Persistencia de datos segura entre hilos en Swift con actores: caché en memoria con almacenamiento respaldado en archivos, que elimina las condiciones de carrera por diseño."
+    fr: Persistance des données thread-safe en Swift avec les actors — cache en mémoire adossé à un stockage fichier, éliminant par conception les accès concurrents aux données.
+    id: Persistensi data thread-safe di Swift menggunakan actor — cache dalam memori dengan penyimpanan berbasis file, menghilangkan data race sejak tahap desain.
+    it: "Persistenza dei dati thread-safe in Swift con gli actor: cache in memoria con archiviazione su file, che elimina per progettazione le data race."
+    ja: actor を使った Swift のスレッドセーフなデータ永続化。ファイルに保存するインメモリキャッシュで、設計段階からデータ競合を排除します。
+    ko: actor를 사용한 Swift의 스레드 안전 데이터 영속화입니다. 파일 기반 저장소를 갖춘 인메모리 캐시로, 설계 단계에서 데이터 경쟁을 없앱니다.
+    pl: Bezpieczna wątkowo trwałość danych w Swift z aktorami — cache w pamięci z zapisem w plikach, który z założenia eliminuje wyścigi danych.
+    pt: "Persistência de dados thread-safe em Swift com actors: cache em memória com armazenamento em arquivo, eliminando data races por design."
+    pt-br: "Persistência de dados thread-safe em Swift com actors: cache em memória com armazenamento em arquivo, eliminando data races por design."
+    pt-pt: Persistência de dados thread-safe em Swift com actors — cache em memória com armazenamento em ficheiro, eliminando data races por design.
+    ro: Persistență thread-safe a datelor în Swift cu actori — cache în memorie cu stocare în fișiere, care elimină prin design condițiile de concurență pe date.
+    ru: "Потокобезопасное хранение данных в Swift на акторах: кэш в памяти с файловым хранилищем, исключающий гонки данных на уровне архитектуры."
+    th: การเก็บข้อมูลแบบ thread-safe ใน Swift ด้วย actor คือแคชในหน่วยความจำที่มีไฟล์รองรับ ขจัด data race ได้ตั้งแต่การออกแบบ
+    tr: "Swift'te actor'larla thread-safe veri kalıcılığı: dosya destekli depolamaya sahip bellek içi önbellek, veri yarışlarını tasarım gereği ortadan kaldırır."
+    uk: Потокобезпечне збереження даних у Swift за допомогою акторів — кеш у пам'яті з файловим сховищем, що усуває гонки даних на рівні дизайну.
+    vi: Lưu trữ dữ liệu an toàn luồng trong Swift bằng actor — cache trong bộ nhớ kèm lưu trữ trên tệp, loại bỏ data race ngay từ thiết kế.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/swift-actor-persistence
@@ -1198,6 +2134,24 @@
   description:
     en: Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types.
     cn: Swift 6.2 易用并发——默认单线程，@concurrent 用于明确的后台卸载，为主 actor 类型提供隔离一致性。
+    cs: Přístupná souběžnost ve Swift 6.2 — ve výchozím stavu jednovláknové zpracování, @concurrent pro explicitní přesun na pozadí a izolované conformance pro typy na main actoru.
+    de: Approachable Concurrency in Swift 6.2 – standardmäßig single-threaded, @concurrent für explizites Auslagern in den Hintergrund, isolierte Konformitäten für Main-Actor-Typen.
+    es: "Approachable Concurrency de Swift 6.2: un solo hilo por defecto, @concurrent para delegar explícitamente en segundo plano y conformidades aisladas para tipos del actor principal."
+    fr: Approachable Concurrency de Swift 6.2 — monothread par défaut, @concurrent pour déporter explicitement en arrière-plan, conformités isolées pour les types du main actor.
+    id: Approachable Concurrency di Swift 6.2 — single-threaded secara default, @concurrent untuk pengalihan eksplisit ke latar belakang, isolated conformance untuk tipe main actor.
+    it: "Approachable Concurrency di Swift 6.2: single-thread per impostazione predefinita, @concurrent per l'offload esplicito in background, conformance isolate per i tipi main actor."
+    ja: Swift 6.2 の Approachable Concurrency。デフォルトはシングルスレッドで、明示的なバックグラウンド処理には @concurrent、main actor の型には隔離された準拠を使います。
+    ko: "Swift 6.2 Approachable Concurrency: 기본은 단일 스레드, 명시적 백그라운드 오프로딩에는 @concurrent, 메인 actor 타입에는 격리된 준수를 사용합니다."
+    pl: Approachable Concurrency w Swift 6.2 — domyślnie jednowątkowo, @concurrent do jawnego przenoszenia pracy w tło, izolowane conformances dla typów main actor.
+    pt: "Approachable Concurrency do Swift 6.2: single-threaded por padrão, @concurrent para delegar explicitamente ao segundo plano e conformidades isoladas para tipos do main actor."
+    pt-br: "Approachable Concurrency do Swift 6.2: single-threaded por padrão, @concurrent para delegar explicitamente ao segundo plano e conformidades isoladas para tipos do main actor."
+    pt-pt: Approachable Concurrency do Swift 6.2 — single-threaded por predefinição, @concurrent para delegação explícita em segundo plano e conformidades isoladas para tipos do main actor.
+    ro: Swift 6.2 Approachable Concurrency — implicit pe un singur fir, @concurrent pentru delegare explicită în fundal, conformități izolate pentru tipurile main actor.
+    ru: "Approachable Concurrency в Swift 6.2: однопоточность по умолчанию, @concurrent для явного переноса работы в фон, изолированные соответствия протоколам для типов главного актора."
+    th: Approachable Concurrency ของ Swift 6.2 ทำงานแบบเธรดเดียวเป็นค่าเริ่มต้น, ใช้ @concurrent เพื่อย้ายงานไปเบื้องหลังอย่างชัดเจน และ isolated conformance สำหรับชนิดบน main actor
+    tr: "Swift 6.2 Approachable Concurrency: varsayılan olarak tek thread, açıkça arka plana aktarma için @concurrent, main actor tipleri için izole uyumluluklar."
+    uk: Approachable Concurrency у Swift 6.2 — за замовчуванням один потік, @concurrent для явного перенесення у фоновий потік, ізольовані conformance для типів main actor.
+    vi: Approachable Concurrency của Swift 6.2 — mặc định đơn luồng, @concurrent để chủ động đẩy tác vụ xuống nền, conformance cô lập cho kiểu main actor.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/swift-concurrency-6-2
@@ -1220,6 +2174,24 @@
   description:
     en: Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.
     cn: 用于可测试 Swift 代码的基于协议的依赖注入——使用聚焦协议和 Swift Testing 模拟文件系统、网络和外部 API。
+    cs: Dependency injection založená na protokolech pro testovatelný kód ve Swiftu — mockování souborového systému, sítě a externích API pomocí úzce zaměřených protokolů a Swift Testing.
+    de: Protokollbasierte Dependency Injection für testbaren Swift-Code – Dateisystem, Netzwerk und externe APIs mit fokussierten Protokollen und Swift Testing mocken.
+    es: "Inyección de dependencias basada en protocolos para código Swift comprobable: simula el sistema de archivos, la red y las API externas con protocolos específicos y Swift Testing."
+    fr: Injection de dépendances fondée sur les protocoles pour du code Swift testable — simulez le système de fichiers, le réseau et les API externes avec des protocoles ciblés et Swift Testing.
+    id: Dependency injection berbasis protokol untuk kode Swift yang dapat diuji — mock sistem file, jaringan, dan API eksternal menggunakan protokol terfokus dan Swift Testing.
+    it: "Dependency injection basata su protocolli per codice Swift testabile: simula file system, rete e API esterne con protocolli mirati e Swift Testing."
+    ja: テストしやすい Swift コードのためのプロトコルベースの依存性注入。目的を絞ったプロトコルと Swift Testing で、ファイルシステム、ネットワーク、外部 API をモックします。
+    ko: 테스트 가능한 Swift 코드를 위한 프로토콜 기반 의존성 주입입니다. 목적이 좁은 프로토콜과 Swift Testing으로 파일 시스템, 네트워크, 외부 API를 모킹합니다.
+    pl: Wstrzykiwanie zależności oparte na protokołach dla testowalnego kodu Swift — mockowanie systemu plików, sieci i zewnętrznych API za pomocą wąskich protokołów i Swift Testing.
+    pt: "Injeção de dependência baseada em protocolos para código Swift testável: simule sistema de arquivos, rede e APIs externas com protocolos focados e Swift Testing."
+    pt-br: "Injeção de dependência baseada em protocolos para código Swift testável: simule sistema de arquivos, rede e APIs externas com protocolos focados e Swift Testing."
+    pt-pt: Injeção de dependências baseada em protocolos para código Swift testável — simular o sistema de ficheiros, a rede e API externas com protocolos focados e Swift Testing.
+    ro: Injectarea dependențelor bazată pe protocoale pentru cod Swift testabil — simulează sistemul de fișiere, rețeaua și API-urile externe cu protocoale specializate și Swift Testing.
+    ru: "Внедрение зависимостей через протоколы для тестируемого кода на Swift: моки файловой системы, сети и внешних API с помощью узких протоколов и Swift Testing."
+    th: dependency injection แบบอิง protocol เพื่อโค้ด Swift ที่ทดสอบได้ โดย mock ระบบไฟล์ เครือข่าย และ API ภายนอกด้วย protocol เฉพาะจุดและ Swift Testing
+    tr: "Test edilebilir Swift kodu için protokol tabanlı bağımlılık enjeksiyonu: odaklı protokoller ve Swift Testing ile dosya sistemini, ağı ve harici API'leri mock'layın."
+    uk: Впровадження залежностей на основі протоколів для тестованого коду Swift — імітуйте файлову систему, мережу та зовнішні API за допомогою вузьконаправлених протоколів і Swift Testing.
+    vi: Dependency injection dựa trên protocol để mã Swift dễ kiểm thử — mock hệ thống tệp, mạng và API bên ngoài bằng các protocol chuyên biệt và Swift Testing.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/swift-protocol-di-testing
@@ -1243,6 +2215,24 @@
   description:
     en: SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices.
     cn: SwiftUI 架构模式、使用 @Observable 的状态管理、视图组合、导航、性能优化和现代 iOS/macOS UI 最佳实践。
+    cs: Vzory architektury SwiftUI, správa stavu s @Observable, kompozice views, navigace, optimalizace výkonu a moderní osvědčené postupy pro UI na iOS/macOS.
+    de: SwiftUI-Architekturmuster, State-Management mit @Observable, View-Komposition, Navigation, Performance-Optimierung und moderne UI-Best-Practices für iOS/macOS.
+    es: Patrones de arquitectura de SwiftUI, gestión de estado con @Observable, composición de vistas, navegación, optimización del rendimiento y buenas prácticas modernas de UI para iOS/macOS.
+    fr: Patterns d'architecture SwiftUI, gestion d'état avec @Observable, composition de vues, navigation, optimisation des performances et bonnes pratiques d'UI modernes pour iOS/macOS.
+    id: Pola arsitektur SwiftUI, manajemen state dengan @Observable, komposisi view, navigasi, optimasi performa, dan praktik terbaik UI iOS/macOS modern.
+    it: Pattern di architettura SwiftUI, gestione dello stato con @Observable, composizione delle view, navigazione, ottimizzazione delle prestazioni e best practice moderne per la UI iOS/macOS.
+    ja: SwiftUI のアーキテクチャパターン、@Observable による状態管理、ビューの合成、ナビゲーション、パフォーマンス最適化、モダンな iOS/macOS UI のベストプラクティス。
+    ko: SwiftUI 아키텍처 패턴, @Observable을 사용한 상태 관리, 뷰 구성, 내비게이션, 성능 최적화, 최신 iOS/macOS UI 모범 사례입니다.
+    pl: Wzorce architektury SwiftUI, zarządzanie stanem z @Observable, kompozycja widoków, nawigacja, optymalizacja wydajności i dobre praktyki nowoczesnego UI dla iOS/macOS.
+    pt: Padrões de arquitetura SwiftUI, gerenciamento de estado com @Observable, composição de views, navegação, otimização de desempenho e boas práticas modernas de UI para iOS/macOS.
+    pt-br: Padrões de arquitetura SwiftUI, gerenciamento de estado com @Observable, composição de views, navegação, otimização de desempenho e boas práticas modernas de UI para iOS/macOS.
+    pt-pt: Padrões de arquitetura SwiftUI, gestão de estado com @Observable, composição de vistas, navegação, otimização de desempenho e boas práticas modernas de UI para iOS/macOS.
+    ro: Tipare de arhitectură SwiftUI, gestionarea stării cu @Observable, compunerea view-urilor, navigare, optimizarea performanței și bune practici moderne de UI pentru iOS/macOS.
+    ru: "Архитектурные паттерны SwiftUI: управление состоянием с @Observable, композиция представлений, навигация, оптимизация производительности и лучшие практики современного UI для iOS/macOS."
+    th: รูปแบบสถาปัตยกรรม SwiftUI, การจัดการ state ด้วย @Observable, การประกอบ view, navigation, การปรับแต่งประสิทธิภาพ และแนวปฏิบัติที่ดีของ UI บน iOS/macOS ยุคใหม่
+    tr: SwiftUI mimari kalıpları, @Observable ile durum yönetimi, view kompozisyonu, navigasyon, performans optimizasyonu ve modern iOS/macOS UI en iyi uygulamaları.
+    uk: Архітектурні патерни SwiftUI, керування станом з @Observable, композиція view, навігація, оптимізація продуктивності та найкращі практики сучасного UI для iOS/macOS.
+    vi: Mẫu kiến trúc SwiftUI, quản lý state với @Observable, kết hợp view, điều hướng, tối ưu hiệu năng và thực hành UI hiện đại tốt nhất cho iOS/macOS.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/swiftui-patterns
@@ -1265,6 +2255,24 @@
   description:
     en: Translate visa application documents (images) to English and create a bilingual PDF with original and translation.
     cn: 将签证申请文件（图片）翻译成英文，并创建包含原文和译文的双语 PDF。
+    cs: Překládá dokumenty k žádosti o vízum (obrázky) do angličtiny a vytváří dvojjazyčné PDF s originálem i překladem.
+    de: Visaantragsdokumente (Bilder) ins Englische übersetzen und eine zweisprachige PDF mit Original und Übersetzung erstellen.
+    es: Traduce al inglés documentos de solicitud de visado (imágenes) y crea un PDF bilingüe con el original y la traducción.
+    fr: Traduisez en anglais des documents de demande de visa (images) et créez un PDF bilingue avec l'original et la traduction.
+    id: Terjemahkan dokumen permohonan visa (gambar) ke bahasa Inggris dan buat PDF dwibahasa berisi dokumen asli dan terjemahannya.
+    it: Traduce in inglese i documenti (immagini) per le richieste di visto e crea un PDF bilingue con originale e traduzione.
+    ja: ビザ申請書類（画像）を英語に翻訳し、原文と訳文を併記したバイリンガル PDF を作成します。
+    ko: 비자 신청 서류(이미지)를 영어로 번역하고 원문과 번역문이 담긴 이중 언어 PDF를 만듭니다.
+    pl: Tłumaczy dokumenty do wniosku wizowego (obrazy) na angielski i tworzy dwujęzyczny PDF z oryginałem i tłumaczeniem.
+    pt: Traduza documentos de solicitação de visto (imagens) para o inglês e crie um PDF bilíngue com o original e a tradução.
+    pt-br: Traduza documentos de solicitação de visto (imagens) para o inglês e crie um PDF bilíngue com o original e a tradução.
+    pt-pt: Traduzir para inglês documentos (imagens) de pedidos de visto e criar um PDF bilingue com o original e a tradução.
+    ro: Traduce în engleză documentele pentru cererea de viză (imagini) și creează un PDF bilingv cu originalul și traducerea.
+    ru: Переводит документы для визовой заявки (изображения) на английский и создаёт двуязычный PDF с оригиналом и переводом.
+    th: แปลเอกสารยื่นวีซ่า (รูปภาพ) เป็นภาษาอังกฤษ และสร้าง PDF สองภาษาที่มีทั้งต้นฉบับและคำแปล
+    tr: Vize başvuru belgelerini (görseller) İngilizceye çevirin ve aslı ile çevirisini içeren iki dilli bir PDF oluşturun.
+    uk: Перекладайте візові документи (зображення) англійською та створюйте двомовний PDF з оригіналом і перекладом.
+    vi: Dịch hồ sơ xin visa (hình ảnh) sang tiếng Anh và tạo PDF song ngữ gồm bản gốc và bản dịch.
   author: Affaan Mustafa
   avatar: https://avatars.githubusercontent.com/u/124439313
   path: /affaanmustafa/visa-doc-translate

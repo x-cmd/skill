@@ -13,6 +13,24 @@
   description:
     en: Up-to-date code documentation for LLMs and AI code editors
     cn: 为 LLM 和 AI 代码编辑器提供的最新代码文档
+    cs: Aktuální dokumentace ke kódu pro LLM a AI editory kódu
+    de: Aktuelle Code-Dokumentation für LLMs und KI-Code-Editoren
+    es: Documentación de código actualizada para LLM y editores de código con IA
+    fr: Documentation de code à jour pour les LLM et les éditeurs de code IA
+    id: Dokumentasi kode terbaru untuk LLM dan editor kode AI
+    it: Documentazione del codice aggiornata per LLM ed editor di codice con IA
+    ja: LLM と AI コードエディター向けの最新のコードドキュメント
+    ko: LLM과 AI 코드 편집기를 위한 최신 코드 문서입니다
+    pl: Aktualna dokumentacja kodu dla LLM i edytorów kodu AI
+    pt: Documentação de código atualizada para LLMs e editores de código com IA
+    pt-br: Documentação de código atualizada para LLMs e editores de código com IA
+    pt-pt: Documentação de código atualizada para LLM e editores de código com IA
+    ro: Documentație de cod la zi pentru LLM-uri și editoare de cod cu AI
+    ru: Актуальная документация по коду для LLM и ИИ-редакторов кода
+    th: เอกสารโค้ดที่อัปเดตล่าสุดสำหรับ LLM และ AI code editor
+    tr: LLM'ler ve yapay zekâ kod editörleri için güncel kod belgeleri
+    uk: Актуальна документація з коду для LLM і ШІ-редакторів коду
+    vi: Tài liệu mã luôn cập nhật cho LLM và trình soạn mã AI
   author: Upstash
   avatar: https://avatars.githubusercontent.com/u/74989412
   path: /
@@ -39,6 +57,24 @@
   description:
     en: GitHub operations - PRs, issues, repos
     cn: GitHub 操作 - PR、问题、仓库
+    cs: Operace na GitHubu - PR, issues, repozitáře
+    de: GitHub-Operationen – PRs, Issues, Repos
+    es: "Operaciones de GitHub: PR, issues y repositorios"
+    fr: Opérations GitHub - PR, issues, dépôts
+    id: Operasi GitHub - PR, issue, repo
+    it: "Operazioni GitHub: PR, issue, repository"
+    ja: GitHub の操作（PR、issue、リポジトリ）
+    ko: GitHub 작업 - PR, 이슈, 저장소
+    pl: Operacje na GitHubie - PR, issues, repozytoria
+    pt: "Operações no GitHub: PRs, issues, repositórios"
+    pt-br: "Operações no GitHub: PRs, issues, repositórios"
+    pt-pt: Operações do GitHub - PR, issues, repositórios
+    ro: Operațiuni GitHub - PR-uri, issue-uri, depozite
+    ru: "Операции в GitHub: pull request, issues, репозитории"
+    th: การทำงานกับ GitHub - PR, issue, repo
+    tr: "GitHub işlemleri: PR'lar, issue'lar, depolar"
+    uk: Операції GitHub — pull request, issues, репозиторії
+    vi: Thao tác GitHub - pull request, issue, repo
   author: Model Context Protocol
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -65,6 +101,24 @@
   description:
     en: Web scraping and crawling
     cn: 网页抓取和爬取
+    cs: Scraping a procházení webu
+    de: Web-Scraping und Crawling
+    es: Scraping y rastreo web
+    fr: Scraping et crawling web
+    id: Web scraping dan crawling
+    it: Web scraping e crawling
+    ja: Web のスクレイピングとクロール
+    ko: 웹 스크레이핑 및 크롤링
+    pl: Scraping i crawling stron internetowych
+    pt: Web scraping e crawling
+    pt-br: Web scraping e crawling
+    pt-pt: Web scraping e crawling
+    ro: Web scraping și crawling
+    ru: Веб-скрейпинг и краулинг
+    th: การ scrape และ crawl เว็บ
+    tr: Web scraping ve tarama
+    uk: Вебскрейпінг і краулінг
+    vi: Thu thập và crawl dữ liệu web
   author: Firecrawl
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -91,6 +145,24 @@
   description:
     en: Supabase database operations
     cn: Supabase 数据库操作
+    cs: Databázové operace v Supabase
+    de: Supabase-Datenbankoperationen
+    es: Operaciones con bases de datos de Supabase
+    fr: Opérations sur les bases de données Supabase
+    id: Operasi database Supabase
+    it: Operazioni sul database Supabase
+    ja: Supabase のデータベース操作
+    ko: Supabase 데이터베이스 작업
+    pl: Operacje na bazie danych Supabase
+    pt: Operações de banco de dados no Supabase
+    pt-br: Operações de banco de dados no Supabase
+    pt-pt: Operações de base de dados Supabase
+    ro: Operațiuni cu baze de date Supabase
+    ru: Операции с базой данных Supabase
+    th: การทำงานกับฐานข้อมูล Supabase
+    tr: Supabase veritabanı işlemleri
+    uk: Операції з базою даних Supabase
+    vi: Thao tác cơ sở dữ liệu Supabase
   author: Supabase
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -116,6 +188,24 @@
   description:
     en: Persistent memory across sessions
     cn: 跨会话的持久化内存
+    cs: Trvalá paměť napříč sezeními
+    de: Persistentes Gedächtnis über Sitzungen hinweg
+    es: Memoria persistente entre sesiones
+    fr: Mémoire persistante entre les sessions
+    id: Memori persisten lintas sesi
+    it: Memoria persistente tra le sessioni
+    ja: セッションをまたぐ永続メモリ
+    ko: 세션 간에 유지되는 메모리
+    pl: Trwała pamięć między sesjami
+    pt: Memória persistente entre sessões
+    pt-br: Memória persistente entre sessões
+    pt-pt: Memória persistente entre sessões
+    ro: Memorie persistentă între sesiuni
+    ru: Постоянная память между сессиями
+    th: หน่วยความจำถาวรข้ามเซสชัน
+    tr: Oturumlar arası kalıcı bellek
+    uk: Постійна пам'ять між сесіями
+    vi: Bộ nhớ lưu giữ qua các phiên
   author: Model Context Protocol
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -140,6 +230,24 @@
   description:
     en: Chain-of-thought reasoning
     cn: 思维链推理
+    cs: Uvažování v řetězci myšlenek (chain-of-thought)
+    de: Chain-of-Thought-Reasoning
+    es: Razonamiento en cadena de pensamiento
+    fr: Raisonnement en chaîne de pensée
+    id: Penalaran chain-of-thought
+    it: Ragionamento chain-of-thought
+    ja: 思考の連鎖（Chain-of-thought）による推論
+    ko: 단계적 사고(chain-of-thought) 추론
+    pl: Rozumowanie krok po kroku (chain-of-thought)
+    pt: Raciocínio em cadeia (chain-of-thought)
+    pt-br: Raciocínio em cadeia (chain-of-thought)
+    pt-pt: Raciocínio em cadeia (chain-of-thought)
+    ro: Raționament de tip chain-of-thought
+    ru: Пошаговые рассуждения (chain-of-thought)
+    th: การให้เหตุผลแบบ chain-of-thought
+    tr: Düşünce zinciriyle akıl yürütme
+    uk: Покрокові міркування (chain-of-thought)
+    vi: Suy luận theo chuỗi tư duy
   author: Model Context Protocol
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -164,6 +272,24 @@
   description:
     en: Vercel deployments and projects
     cn: Vercel 部署和项目
+    cs: Nasazení a projekty na Vercel
+    de: Vercel-Deployments und -Projekte
+    es: Despliegues y proyectos de Vercel
+    fr: Déploiements et projets Vercel
+    id: Deployment dan proyek Vercel
+    it: Deployment e progetti Vercel
+    ja: Vercel のデプロイとプロジェクト
+    ko: Vercel 배포 및 프로젝트
+    pl: Wdrożenia i projekty Vercel
+    pt: Implantações e projetos na Vercel
+    pt-br: Implantações e projetos na Vercel
+    pt-pt: Deployments e projetos Vercel
+    ro: Deployment-uri și proiecte Vercel
+    ru: Развёртывания и проекты Vercel
+    th: deployment และโปรเจกต์ของ Vercel
+    tr: Vercel dağıtımları ve projeleri
+    uk: Розгортання та проєкти Vercel
+    vi: Bản triển khai và dự án trên Vercel
   author: Vercel
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -185,6 +311,24 @@
   description:
     en: Railway deployments
     cn: Railway 部署
+    cs: Nasazení na Railway
+    de: Railway-Deployments
+    es: Despliegues en Railway
+    fr: Déploiements Railway
+    id: Deployment Railway
+    it: Deployment su Railway
+    ja: Railway のデプロイ
+    ko: Railway 배포
+    pl: Wdrożenia w Railway
+    pt: Implantações no Railway
+    pt-br: Implantações no Railway
+    pt-pt: Deployments no Railway
+    ro: Deployment-uri Railway
+    ru: Развёртывания в Railway
+    th: deployment บน Railway
+    tr: Railway dağıtımları
+    uk: Розгортання на Railway
+    vi: Triển khai trên Railway
   author: Railway
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -209,6 +353,24 @@
   description:
     en: Cloudflare documentation search
     cn: Cloudflare 文档搜索
+    cs: Vyhledávání v dokumentaci Cloudflare
+    de: Suche in der Cloudflare-Dokumentation
+    es: Búsqueda en la documentación de Cloudflare
+    fr: Recherche dans la documentation Cloudflare
+    id: Pencarian dokumentasi Cloudflare
+    it: Ricerca nella documentazione di Cloudflare
+    ja: Cloudflare のドキュメント検索
+    ko: Cloudflare 문서 검색
+    pl: Wyszukiwanie w dokumentacji Cloudflare
+    pt: Busca na documentação da Cloudflare
+    pt-br: Busca na documentação da Cloudflare
+    pt-pt: Pesquisa na documentação da Cloudflare
+    ro: Căutare în documentația Cloudflare
+    ru: Поиск по документации Cloudflare
+    th: ค้นหาเอกสารของ Cloudflare
+    tr: Cloudflare belgelerinde arama
+    uk: Пошук у документації Cloudflare
+    vi: Tìm kiếm tài liệu Cloudflare
   author: Cloudflare
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -230,6 +392,24 @@
   description:
     en: Cloudflare Workers builds
     cn: Cloudflare Workers 构建
+    cs: Sestavení Cloudflare Workers
+    de: Cloudflare-Workers-Builds
+    es: Compilaciones de Cloudflare Workers
+    fr: Builds Cloudflare Workers
+    id: Build Cloudflare Workers
+    it: Build di Cloudflare Workers
+    ja: Cloudflare Workers のビルド
+    ko: Cloudflare Workers 빌드
+    pl: Buildy Cloudflare Workers
+    pt: Builds do Cloudflare Workers
+    pt-br: Builds do Cloudflare Workers
+    pt-pt: Builds do Cloudflare Workers
+    ro: Build-uri Cloudflare Workers
+    ru: Сборки Cloudflare Workers
+    th: การ build ของ Cloudflare Workers
+    tr: Cloudflare Workers derlemeleri
+    uk: Збірки Cloudflare Workers
+    vi: Các bản build Cloudflare Workers
   author: Cloudflare
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -251,6 +431,24 @@
   description:
     en: Cloudflare Workers bindings
     cn: Cloudflare Workers 绑定
+    cs: Bindings pro Cloudflare Workers
+    de: Cloudflare-Workers-Bindings
+    es: Bindings de Cloudflare Workers
+    fr: Bindings Cloudflare Workers
+    id: Binding Cloudflare Workers
+    it: Binding di Cloudflare Workers
+    ja: Cloudflare Workers のバインディング
+    ko: Cloudflare Workers 바인딩
+    pl: Bindingi Cloudflare Workers
+    pt: Bindings do Cloudflare Workers
+    pt-br: Bindings do Cloudflare Workers
+    pt-pt: Bindings do Cloudflare Workers
+    ro: Binding-uri Cloudflare Workers
+    ru: Привязки Cloudflare Workers
+    th: binding ของ Cloudflare Workers
+    tr: Cloudflare Workers binding'leri
+    uk: Прив'язки Cloudflare Workers
+    vi: Binding của Cloudflare Workers
   author: Cloudflare
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -273,6 +471,24 @@
   description:
     en: Cloudflare observability/logs
     cn: Cloudflare 可观测性/日志
+    cs: Observabilita a logy v Cloudflare
+    de: Cloudflare-Observability und -Logs
+    es: Observabilidad y registros de Cloudflare
+    fr: Observabilité et logs Cloudflare
+    id: Observabilitas/log Cloudflare
+    it: Osservabilità e log di Cloudflare
+    ja: Cloudflare のオブザーバビリティ/ログ
+    ko: Cloudflare 관측성/로그
+    pl: Observability i logi Cloudflare
+    pt: Observabilidade e logs da Cloudflare
+    pt-br: Observabilidade e logs da Cloudflare
+    pt-pt: Observabilidade/logs da Cloudflare
+    ro: Observabilitate/jurnale Cloudflare
+    ru: Наблюдаемость и логи Cloudflare
+    th: observability/log ของ Cloudflare
+    tr: Cloudflare gözlemlenebilirliği/logları
+    uk: Спостережуваність і логи Cloudflare
+    vi: Khả năng quan sát/log của Cloudflare
   author: Cloudflare
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -294,6 +510,24 @@
   description:
     en: ClickHouse analytics queries
     cn: ClickHouse 分析查询
+    cs: Analytické dotazy v ClickHouse
+    de: ClickHouse-Analytics-Abfragen
+    es: Consultas analíticas en ClickHouse
+    fr: Requêtes analytiques ClickHouse
+    id: Kueri analitik ClickHouse
+    it: Query analitiche ClickHouse
+    ja: ClickHouse の分析クエリ
+    ko: ClickHouse 분석 쿼리
+    pl: Zapytania analityczne w ClickHouse
+    pt: Consultas analíticas no ClickHouse
+    pt-br: Consultas analíticas no ClickHouse
+    pt-pt: Consultas analíticas no ClickHouse
+    ro: Interogări analitice ClickHouse
+    ru: Аналитические запросы ClickHouse
+    th: query เชิงวิเคราะห์บน ClickHouse
+    tr: ClickHouse analitik sorguları
+    uk: Аналітичні запити ClickHouse
+    vi: Truy vấn phân tích ClickHouse
   author: ClickHouse
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -315,6 +549,24 @@
   description:
     en: Magic UI components
     cn: Magic UI 组件
+    cs: UI komponenty Magic
+    de: Magic UI-Komponenten
+    es: Componentes de Magic UI
+    fr: Composants Magic UI
+    id: Komponen Magic UI
+    it: Componenti Magic UI
+    ja: Magic UI コンポーネント
+    ko: Magic UI 컴포넌트
+    pl: Komponenty Magic UI
+    pt: Componentes Magic UI
+    pt-br: Componentes Magic UI
+    pt-pt: Componentes Magic UI
+    ro: Componente Magic UI
+    ru: Компоненты Magic UI
+    th: UI component ของ Magic
+    tr: Magic UI bileşenleri
+    uk: UI-компоненти Magic
+    vi: Component Magic UI
   author: magicuidesign
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -339,6 +591,24 @@
   description:
     en: Filesystem operations (set your path)
     cn: 文件系统操作（设置您的路径）
+    cs: Operace se souborovým systémem (nastavte svou cestu)
+    de: Dateisystemoperationen (eigenen Pfad festlegen)
+    es: Operaciones del sistema de archivos (configura tu ruta)
+    fr: Opérations sur le système de fichiers (définissez votre chemin)
+    id: Operasi sistem file (atur path Anda)
+    it: Operazioni sul filesystem (impostare il proprio percorso)
+    ja: ファイルシステム操作（パスを設定してください）
+    ko: 파일 시스템 작업(경로를 설정하세요)
+    pl: Operacje na systemie plików (ustaw swoją ścieżkę)
+    pt: Operações no sistema de arquivos (defina seu caminho)
+    pt-br: Operações no sistema de arquivos (defina seu caminho)
+    pt-pt: Operações no sistema de ficheiros (define o teu caminho)
+    ro: Operațiuni cu sistemul de fișiere (setați calea dvs.)
+    ru: Операции с файловой системой (укажите свой путь)
+    th: การทำงานกับระบบไฟล์ (กำหนด path ของคุณ)
+    tr: Dosya sistemi işlemleri (yolunuzu ayarlayın)
+    uk: Операції з файловою системою (вкажіть свій шлях)
+    vi: Thao tác hệ thống tệp (đặt đường dẫn của bạn)
   author: modelcontextprotocol
   avatar: https://avatars.githubusercontent.com/u/123000460
   path: /
@@ -365,6 +635,24 @@
   description:
     en: Search and access context from meetings
     cn: 搜索和访问会议上下文
+    cs: Vyhledávání a přístup ke kontextu ze schůzek
+    de: Kontext aus Meetings durchsuchen und abrufen
+    es: Busca y accede al contexto de tus reuniones
+    fr: Recherchez et consultez le contexte de vos réunions
+    id: Cari dan akses konteks dari rapat
+    it: Cerca e consulta il contesto delle riunioni
+    ja: 会議のコンテキストを検索して参照
+    ko: 회의 컨텍스트를 검색하고 접근합니다
+    pl: Wyszukiwanie i dostęp do kontekstu ze spotkań
+    pt: Busque e acesse o contexto de reuniões
+    pt-br: Busque e acesse o contexto de reuniões
+    pt-pt: Pesquisar e aceder ao contexto de reuniões
+    ro: Căutare și acces la contextul din întâlniri
+    ru: Поиск и доступ к контексту из встреч
+    th: ค้นหาและเข้าถึง context จากการประชุม
+    tr: Toplantılardaki bağlamı arayın ve ona erişin
+    uk: Пошук і доступ до контексту із зустрічей
+    vi: Tìm kiếm và truy cập ngữ cảnh từ các cuộc họp
   author: circleback
   avatar: https://downloads.intercomcdn.com/i/o/ce04lvza/830504/d5f83a81861c16a12527cb8aca51/70883c6f22f918b074f5e6e772073b9d.png
   path: /
@@ -386,6 +674,24 @@
   description:
     en: Create presentations, docs, socials, and sites with AI
     cn: 使用 AI 创建演示文稿、文档、社交媒体和网站
+    cs: Tvorba prezentací, dokumentů, příspěvků na sociální sítě a webů s AI
+    de: Präsentationen, Dokumente, Social-Media-Inhalte und Websites mit KI erstellen
+    es: Crea presentaciones, documentos, publicaciones y sitios con IA
+    fr: Créez des présentations, documents, contenus sociaux et sites avec l'IA
+    id: Buat presentasi, dokumen, konten media sosial, dan situs dengan AI
+    it: Crea presentazioni, documenti, contenuti social e siti con l'IA
+    ja: AI でプレゼンテーション、ドキュメント、SNS 投稿、サイトを作成
+    ko: AI로 프레젠테이션, 문서, 소셜 콘텐츠, 사이트를 만듭니다
+    pl: Tworzenie z AI prezentacji, dokumentów, treści społecznościowych i stron
+    pt: Crie apresentações, documentos, posts sociais e sites com IA
+    pt-br: Crie apresentações, documentos, posts sociais e sites com IA
+    pt-pt: Criar apresentações, documentos, publicações sociais e sites com IA
+    ro: Creați prezentări, documente, postări sociale și site-uri cu AI
+    ru: Создание презентаций, документов, постов и сайтов с ИИ
+    th: สร้างงานนำเสนอ เอกสาร โพสต์โซเชียล และเว็บไซต์ด้วย AI
+    tr: Yapay zekâ ile sunumlar, belgeler, sosyal medya içerikleri ve siteler oluşturun
+    uk: Створюйте презентації, документи, дописи для соцмереж і сайти за допомогою ШІ
+    vi: Tạo bài thuyết trình, tài liệu, bài đăng mạng xã hội và website bằng AI
   author: gama
   avatar: https://cdn.gamma.app/zc87vhr30n8uf3n/0f029c68490148cc931e4be6670d7afb/optimized/Gamma_Symbol_DeepOcean-Sky.svg
   path: /
@@ -406,6 +712,24 @@
   description:
     en: Analyze & update CRM records
     cn: 分析和更新 CRM 记录
+    cs: Analýza a aktualizace záznamů v CRM
+    de: CRM-Datensätze analysieren und aktualisieren
+    es: Analiza y actualiza registros de CRM
+    fr: Analysez et mettez à jour les fiches CRM
+    id: Analisis & perbarui data CRM
+    it: Analizza e aggiorna i record del CRM
+    ja: CRM レコードの分析と更新
+    ko: CRM 레코드를 분석하고 업데이트합니다
+    pl: Analiza i aktualizacja rekordów CRM
+    pt: Analise e atualize registros de CRM
+    pt-br: Analise e atualize registros de CRM
+    pt-pt: Analisar e atualizar registos de CRM
+    ro: Analiza și actualizarea înregistrărilor CRM
+    ru: Анализ и обновление записей CRM
+    th: วิเคราะห์และอัปเดตข้อมูลใน CRM
+    tr: CRM kayıtlarını analiz edin ve güncelleyin
+    uk: Аналізуйте та оновлюйте записи CRM
+    vi: Phân tích và cập nhật bản ghi CRM
   author: Day AI
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -425,6 +749,24 @@
   description:
     en: Access bioRxiv and medRxiv preprint data
     cn: 访问 bioRxiv 和 medRxiv 预印本数据
+    cs: Přístup k datům preprintů z bioRxiv a medRxiv
+    de: Zugriff auf Preprint-Daten von bioRxiv und medRxiv
+    es: Accede a datos de preprints de bioRxiv y medRxiv
+    fr: Accédez aux prépublications bioRxiv et medRxiv
+    id: Akses data pracetak bioRxiv dan medRxiv
+    it: Accesso ai dati dei preprint di bioRxiv e medRxiv
+    ja: bioRxiv と medRxiv のプレプリントデータにアクセス
+    ko: bioRxiv 및 medRxiv 프리프린트 데이터에 접근합니다
+    pl: Dostęp do danych o preprintach bioRxiv i medRxiv
+    pt: Acesse dados de preprints do bioRxiv e medRxiv
+    pt-br: Acesse dados de preprints do bioRxiv e medRxiv
+    pt-pt: Aceder a dados de preprints do bioRxiv e do medRxiv
+    ro: Acces la datele preprinturilor bioRxiv și medRxiv
+    ru: Доступ к данным препринтов bioRxiv и medRxiv
+    th: เข้าถึงข้อมูล preprint ของ bioRxiv และ medRxiv
+    tr: bioRxiv ve medRxiv preprint verilerine erişin
+    uk: Доступ до даних препринтів bioRxiv і medRxiv
+    vi: Truy cập dữ liệu preprint của bioRxiv và medRxiv
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -444,6 +786,24 @@
   description:
     en: Access the ChEMBL Database
     cn: 访问 ChEMBL 数据库
+    cs: Přístup k databázi ChEMBL
+    de: Zugriff auf die ChEMBL-Datenbank
+    es: Accede a la base de datos ChEMBL
+    fr: Accédez à la base de données ChEMBL
+    id: Akses database ChEMBL
+    it: Accesso al database ChEMBL
+    ja: ChEMBL Database にアクセス
+    ko: ChEMBL 데이터베이스에 접근합니다
+    pl: Dostęp do bazy ChEMBL
+    pt: Acesse o banco de dados ChEMBL
+    pt-br: Acesse o banco de dados ChEMBL
+    pt-pt: Aceder à base de dados ChEMBL
+    ro: Acces la baza de date ChEMBL
+    ru: Доступ к базе данных ChEMBL
+    th: เข้าถึงฐานข้อมูล ChEMBL
+    tr: ChEMBL veritabanına erişin
+    uk: Доступ до бази даних ChEMBL
+    vi: Truy cập cơ sở dữ liệu ChEMBL
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -463,6 +823,24 @@
   description:
     en: Access ClinicalTrials.gov data
     cn: 访问 ClinicalTrials.gov 数据
+    cs: Přístup k datům z ClinicalTrials.gov
+    de: Zugriff auf Daten von ClinicalTrials.gov
+    es: Accede a datos de ClinicalTrials.gov
+    fr: Accédez aux données de ClinicalTrials.gov
+    id: Akses data ClinicalTrials.gov
+    it: Accesso ai dati di ClinicalTrials.gov
+    ja: ClinicalTrials.gov のデータにアクセス
+    ko: ClinicalTrials.gov 데이터에 접근합니다
+    pl: Dostęp do danych ClinicalTrials.gov
+    pt: Acesse dados do ClinicalTrials.gov
+    pt-br: Acesse dados do ClinicalTrials.gov
+    pt-pt: Aceder a dados do ClinicalTrials.gov
+    ro: Acces la datele ClinicalTrials.gov
+    ru: Доступ к данным ClinicalTrials.gov
+    th: เข้าถึงข้อมูลจาก ClinicalTrials.gov
+    tr: ClinicalTrials.gov verilerine erişin
+    uk: Доступ до даних ClinicalTrials.gov
+    vi: Truy cập dữ liệu ClinicalTrials.gov
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -482,6 +860,24 @@
   description:
     en: Access the CMS Coverage Database
     cn: 访问 CMS 覆盖数据库
+    cs: Přístup k databázi CMS Coverage
+    de: Zugriff auf die CMS Coverage Database
+    es: Accede a CMS Coverage Database
+    fr: Accédez à la CMS Coverage Database
+    id: Akses CMS Coverage Database
+    it: Accesso al CMS Coverage Database
+    ja: CMS Coverage Database にアクセス
+    ko: CMS Coverage Database에 접근합니다
+    pl: Dostęp do bazy CMS Coverage
+    pt: Acesse o CMS Coverage Database
+    pt-br: Acesse o CMS Coverage Database
+    pt-pt: Aceder à base de dados de cobertura da CMS
+    ro: Acces la baza de date CMS Coverage
+    ru: Доступ к CMS Coverage Database
+    th: เข้าถึง CMS Coverage Database
+    tr: CMS Coverage Database'e erişin
+    uk: Доступ до бази даних CMS Coverage
+    vi: Truy cập CMS Coverage Database
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -501,6 +897,24 @@
   description:
     en: Access ICD-10-CM and ICD-10-PCS code sets
     cn: 访问 ICD-10-CM 和 ICD-10-PCS 代码集
+    cs: Přístup k sadám kódů ICD-10-CM a ICD-10-PCS
+    de: Zugriff auf die Codesätze ICD-10-CM und ICD-10-PCS
+    es: Accede a los conjuntos de códigos ICD-10-CM e ICD-10-PCS
+    fr: Accédez aux jeux de codes ICD-10-CM et ICD-10-PCS
+    id: Akses set kode ICD-10-CM dan ICD-10-PCS
+    it: Accesso ai set di codici ICD-10-CM e ICD-10-PCS
+    ja: ICD-10-CM と ICD-10-PCS のコードセットにアクセス
+    ko: ICD-10-CM 및 ICD-10-PCS 코드 세트에 접근합니다
+    pl: Dostęp do zestawów kodów ICD-10-CM i ICD-10-PCS
+    pt: Acesse os conjuntos de códigos ICD-10-CM e ICD-10-PCS
+    pt-br: Acesse os conjuntos de códigos ICD-10-CM e ICD-10-PCS
+    pt-pt: Aceder aos conjuntos de códigos ICD-10-CM e ICD-10-PCS
+    ro: Acces la seturile de coduri ICD-10-CM și ICD-10-PCS
+    ru: Доступ к наборам кодов ICD-10-CM и ICD-10-PCS
+    th: เข้าถึงชุดรหัส ICD-10-CM และ ICD-10-PCS
+    tr: ICD-10-CM ve ICD-10-PCS kod setlerine erişin
+    uk: Доступ до наборів кодів ICD-10-CM та ICD-10-PCS
+    vi: Truy cập bộ mã ICD-10-CM và ICD-10-PCS
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -520,6 +934,24 @@
   description:
     en: Access US National Provider Identifier (NPI) Registry
     cn: 访问美国国家提供者标识符 (NPI) 注册表
+    cs: Přístup k americkému registru National Provider Identifier (NPI)
+    de: Zugriff auf das US-Register National Provider Identifier (NPI)
+    es: Accede al registro US National Provider Identifier (NPI)
+    fr: Accédez au registre américain National Provider Identifier (NPI)
+    id: Akses registri National Provider Identifier (NPI) AS
+    it: Accesso al registro National Provider Identifier (NPI) degli Stati Uniti
+    ja: 米国の National Provider Identifier（NPI）Registry にアクセス
+    ko: 미국 National Provider Identifier(NPI) Registry에 접근합니다
+    pl: Dostęp do amerykańskiego rejestru National Provider Identifier (NPI)
+    pt: Acesse o registro US National Provider Identifier (NPI)
+    pt-br: Acesse o registro US National Provider Identifier (NPI)
+    pt-pt: Aceder ao registo National Provider Identifier (NPI) dos EUA
+    ro: Acces la registrul US National Provider Identifier (NPI)
+    ru: Доступ к реестру US National Provider Identifier (NPI)
+    th: เข้าถึงทะเบียน National Provider Identifier (NPI) ของสหรัฐฯ
+    tr: ABD National Provider Identifier (NPI) Registry'sine erişin
+    uk: Доступ до реєстру US National Provider Identifier (NPI)
+    vi: Truy cập sổ đăng ký National Provider Identifier (NPI) của Hoa Kỳ
   author: DeepSense
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -539,6 +971,24 @@
   description:
     en: Search and update your company's knowledge graph
     cn: 搜索和更新您公司的知识图谱
+    cs: Vyhledávání a aktualizace znalostního grafu vaší firmy
+    de: Den Knowledge Graph des Unternehmens durchsuchen und aktualisieren
+    es: Busca y actualiza el grafo de conocimiento de tu empresa
+    fr: Recherchez et mettez à jour le graphe de connaissances de votre entreprise
+    id: Cari dan perbarui knowledge graph perusahaan Anda
+    it: Cerca e aggiorna il knowledge graph della tua azienda
+    ja: 会社のナレッジグラフを検索・更新
+    ko: 회사의 지식 그래프를 검색하고 업데이트합니다
+    pl: Wyszukiwanie i aktualizowanie grafu wiedzy Twojej firmy
+    pt: Busque e atualize o grafo de conhecimento da sua empresa
+    pt-br: Busque e atualize o grafo de conhecimento da sua empresa
+    pt-pt: Pesquisar e atualizar o grafo de conhecimento da tua empresa
+    ro: Căutare și actualizare în graful de cunoștințe al companiei
+    ru: Поиск и обновление графа знаний вашей компании
+    th: ค้นหาและอัปเดต knowledge graph ของบริษัทคุณ
+    tr: Şirketinizin bilgi grafında arama yapın ve güncelleyin
+    uk: Шукайте та оновлюйте граф знань своєї компанії
+    vi: Tìm kiếm và cập nhật đồ thị tri thức của công ty bạn
   author: DevRev
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -558,6 +1008,24 @@
   description:
     en: Discover, research, and enrich companies and people
     cn: 发现、研究和丰富公司及人员信息
+    cs: Objevování, prověřování a obohacování údajů o firmách a lidech
+    de: Unternehmen und Personen entdecken, recherchieren und Daten anreichern
+    es: Descubre, investiga y enriquece datos de empresas y personas
+    fr: Découvrez, étudiez et enrichissez des entreprises et des personnes
+    id: Temukan, riset, dan perkaya data perusahaan serta orang
+    it: Scopri, analizza e arricchisci dati su aziende e persone
+    ja: 企業と人物の発見、調査、情報の拡充
+    ko: 기업과 인물을 발굴, 조사하고 정보를 보강합니다
+    pl: Odkrywanie, badanie i wzbogacanie danych o firmach i osobach
+    pt: Descubra, pesquise e enriqueça dados de empresas e pessoas
+    pt-br: Descubra, pesquise e enriqueça dados de empresas e pessoas
+    pt-pt: Descobrir, investigar e enriquecer dados de empresas e pessoas
+    ro: Descoperiți, cercetați și îmbogățiți date despre companii și persoane
+    ru: Поиск, изучение и обогащение данных о компаниях и людях
+    th: ค้นหา ศึกษา และเติมข้อมูลของบริษัทและบุคคล
+    tr: Şirketleri ve kişileri keşfedin, araştırın ve bilgilerini zenginleştirin
+    uk: Знаходьте, досліджуйте та збагачуйте дані про компанії та людей
+    vi: Khám phá, nghiên cứu và làm giàu dữ liệu về công ty và con người
   author: Harmonic
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -577,6 +1045,24 @@
   description:
     en: Add real-time social media data to your searches
     cn: 将实时社交媒体数据添加到您的搜索中
+    cs: Přidejte do svých vyhledávání data ze sociálních sítí v reálném čase
+    de: Suchanfragen um Echtzeit-Social-Media-Daten ergänzen
+    es: Añade datos de redes sociales en tiempo real a tus búsquedas
+    fr: Ajoutez des données de réseaux sociaux en temps réel à vos recherches
+    id: Tambahkan data media sosial real-time ke pencarian Anda
+    it: Aggiungi dati dei social media in tempo reale alle tue ricerche
+    ja: 検索にリアルタイムのソーシャルメディアデータを追加
+    ko: 검색에 실시간 소셜 미디어 데이터를 더합니다
+    pl: Dodaj do wyszukiwań dane z mediów społecznościowych w czasie rzeczywistym
+    pt: Adicione dados de redes sociais em tempo real às suas buscas
+    pt-br: Adicione dados de redes sociais em tempo real às suas buscas
+    pt-pt: Adiciona dados de redes sociais em tempo real às tuas pesquisas
+    ro: Adăugați date din rețelele sociale în timp real la căutări
+    ru: Добавьте в поиск данные соцсетей в реальном времени
+    th: เพิ่มข้อมูลโซเชียลมีเดียแบบเรียลไทม์ให้การค้นหาของคุณ
+    tr: Aramalarınıza gerçek zamanlı sosyal medya verileri ekleyin
+    uk: Додавайте до пошуку дані соцмереж у реальному часі
+    vi: Bổ sung dữ liệu mạng xã hội thời gian thực vào tìm kiếm của bạn
   author: LunarCrush
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -596,6 +1082,24 @@
   description:
     en: Enhance responses with scholarly research and citations
     cn: 通过学术研究和引用增强回答
+    cs: Obohacení odpovědí o odborný výzkum a citace
+    de: Antworten mit wissenschaftlicher Recherche und Zitaten anreichern
+    es: Mejora las respuestas con investigación académica y citas
+    fr: Enrichissez les réponses avec des recherches scientifiques et des citations
+    id: Perkaya respons dengan riset ilmiah dan sitasi
+    it: Arricchisci le risposte con ricerca accademica e citazioni
+    ja: 学術研究と引用で回答を強化
+    ko: 학술 연구와 인용으로 응답을 강화합니다
+    pl: Wzbogacanie odpowiedzi o badania naukowe i cytowania
+    pt: Aprimore respostas com pesquisas acadêmicas e citações
+    pt-br: Aprimore respostas com pesquisas acadêmicas e citações
+    pt-pt: Melhorar respostas com investigação académica e citações
+    ro: Îmbogățiți răspunsurile cu cercetare academică și citări
+    ru: Ответы, усиленные научными исследованиями и цитатами
+    th: เสริมคำตอบด้วยงานวิจัยวิชาการและการอ้างอิง
+    tr: Yanıtları akademik araştırmalar ve atıflarla zenginleştirin
+    uk: Збагачуйте відповіді науковими дослідженнями та цитуваннями
+    vi: Nâng cao câu trả lời bằng nghiên cứu học thuật và trích dẫn
   author: Scholar Gateway
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -615,6 +1119,24 @@
   description:
     en: Event platform for managing tickets, orders & more
     cn: 管理门票、订单等的活动平台
+    cs: Platforma pro akce ke správě vstupenek, objednávek a dalšího
+    de: Event-Plattform zur Verwaltung von Tickets, Bestellungen und mehr
+    es: Plataforma de eventos para gestionar entradas, pedidos y más
+    fr: Plateforme événementielle pour gérer billets, commandes et plus
+    id: Platform acara untuk mengelola tiket, pesanan & lainnya
+    it: Piattaforma per eventi per gestire biglietti, ordini e altro
+    ja: チケットや注文などを管理するイベントプラットフォーム
+    ko: 티켓, 주문 등을 관리하는 이벤트 플랫폼
+    pl: Platforma eventowa do zarządzania biletami, zamówieniami i nie tylko
+    pt: Plataforma de eventos para gerenciar ingressos, pedidos e muito mais
+    pt-br: Plataforma de eventos para gerenciar ingressos, pedidos e muito mais
+    pt-pt: Plataforma de eventos para gerir bilhetes, encomendas e muito mais
+    ro: Platformă de evenimente pentru gestionarea biletelor, comenzilor și altele
+    ru: Событийная платформа для управления билетами, заказами и другим
+    th: แพลตฟอร์มอีเวนต์สำหรับจัดการบัตร คำสั่งซื้อ และอื่นๆ
+    tr: Bilet, sipariş ve daha fazlasını yönetmeye yönelik etkinlik platformu
+    uk: Платформа подій для керування квитками, замовленнями тощо
+    vi: Nền tảng sự kiện để quản lý vé, đơn hàng và hơn thế
   author: Ticket Tailor
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -634,6 +1156,24 @@
   description:
     en: Find company & contact data
     cn: 查找公司和联系数据
+    cs: Vyhledávání údajů o firmách a kontaktech
+    de: Unternehmens- und Kontaktdaten finden
+    es: Encuentra datos de empresas y contactos
+    fr: Trouvez des données d'entreprises et de contacts
+    id: Temukan data perusahaan & kontak
+    it: Trova dati su aziende e contatti
+    ja: 企業と連絡先のデータを検索
+    ko: 기업 및 연락처 데이터를 찾습니다
+    pl: Wyszukiwanie danych firm i kontaktów
+    pt: Encontre dados de empresas e contatos
+    pt-br: Encontre dados de empresas e contatos
+    pt-pt: Encontrar dados de empresas e contactos
+    ro: Găsiți date despre companii și contacte
+    ru: Поиск данных о компаниях и контактах
+    th: ค้นหาข้อมูลบริษัทและผู้ติดต่อ
+    tr: Şirket ve iletişim verilerini bulun
+    uk: Пошук даних про компанії та контакти
+    vi: Tìm dữ liệu công ty và liên hệ
   author: Vibe Prospecting
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -653,6 +1193,24 @@
   description:
     en: Connect 325+ marketing, analytics and CRM data sources
     cn: 连接 325+ 个营销、分析和 CRM 数据源
+    cs: Propojení 325+ datových zdrojů z marketingu, analytiky a CRM
+    de: 325+ Datenquellen aus Marketing, Analytics und CRM verbinden
+    es: Conecta más de 325 fuentes de datos de marketing, analítica y CRM
+    fr: Connectez 325+ sources de données marketing, analytics et CRM
+    id: Hubungkan 325+ sumber data pemasaran, analitik, dan CRM
+    it: Collega 325+ fonti di dati di marketing, analytics e CRM
+    ja: 325 以上のマーケティング、分析、CRM データソースを接続
+    ko: 325개 이상의 마케팅, 분석, CRM 데이터 소스를 연결합니다
+    pl: Połączenie z ponad 325 źródłami danych marketingowych, analitycznych i CRM
+    pt: Conecte mais de 325 fontes de dados de marketing, analytics e CRM
+    pt-br: Conecte mais de 325 fontes de dados de marketing, analytics e CRM
+    pt-pt: Ligar mais de 325 fontes de dados de marketing, análise e CRM
+    ro: Conectați peste 325 de surse de date de marketing, analiză și CRM
+    ru: Подключение 325+ источников маркетинговых, аналитических и CRM-данных
+    th: เชื่อมต่อแหล่งข้อมูลการตลาด การวิเคราะห์ และ CRM กว่า 325+ แหล่ง
+    tr: 325+ pazarlama, analitik ve CRM veri kaynağını bağlayın
+    uk: Підключайте 325+ джерел маркетингових, аналітичних і CRM-даних
+    vi: Kết nối hơn 325 nguồn dữ liệu marketing, phân tích và CRM
   author: Windsor.ai
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -672,6 +1230,24 @@
   description:
     en: Manage issues, projects & team workflows in Linear
     cn: 在 Linear 中管理问题、项目和团队工作流
+    cs: Správa issues, projektů a týmových workflow v Linear
+    de: Issues, Projekte und Team-Workflows in Linear verwalten
+    es: Gestiona incidencias, proyectos y flujos de equipo en Linear
+    fr: Gérez les issues, projets et workflows d'équipe dans Linear
+    id: Kelola issue, proyek & alur kerja tim di Linear
+    it: Gestisce issue, progetti e workflow del team in Linear
+    ja: Linear で issue、プロジェクト、チームのワークフローを管理します
+    ko: Linear에서 이슈, 프로젝트, 팀 워크플로를 관리합니다
+    pl: Zarządza zgłoszeniami, projektami i workflow zespołu w Linear
+    pt: Gerencie issues, projetos e fluxos de equipe no Linear
+    pt-br: Gerencie issues, projetos e fluxos de equipe no Linear
+    pt-pt: Gerir issues, projetos e fluxos de equipa no Linear
+    ro: Gestionează issue-uri, proiecte și fluxuri de echipă în Linear
+    ru: Управление задачами, проектами и командными процессами в Linear
+    th: จัดการ issue, โปรเจกต์ และเวิร์กโฟลว์ของทีมใน Linear
+    tr: Linear'da issue'ları, projeleri ve ekip iş akışlarını yönetin
+    uk: Керуйте задачами, проєктами та командними воркфлоу в Linear
+    vi: Quản lý issue, dự án và quy trình nhóm trong Linear
   author: Linear
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -691,6 +1267,24 @@
   description:
     en: Create, deploy, manage, and secure websites on Netlify
     cn: 在 Netlify 上创建、部署、管理和保护网站
+    cs: Vytváření, nasazování, správa a zabezpečení webů na Netlify
+    de: Websites auf Netlify erstellen, deployen, verwalten und absichern
+    es: Crea, despliega, gestiona y protege sitios web en Netlify
+    fr: Créez, déployez, gérez et sécurisez des sites web sur Netlify
+    id: Buat, deploy, kelola, dan amankan situs web di Netlify
+    it: Crea, distribuisci, gestisci e proteggi siti web su Netlify
+    ja: Netlify でウェブサイトを作成、デプロイ、管理、保護
+    ko: Netlify에서 웹사이트를 생성, 배포, 관리, 보호합니다
+    pl: Tworzenie, wdrażanie, zabezpieczanie stron w Netlify i zarządzanie nimi
+    pt: Crie, implante, gerencie e proteja sites na Netlify
+    pt-br: Crie, implante, gerencie e proteja sites na Netlify
+    pt-pt: Criar, fazer deploy, gerir e proteger sites na Netlify
+    ro: Creați, implementați, gestionați și securizați site-uri pe Netlify
+    ru: Создание, развёртывание, управление и защита сайтов в Netlify
+    th: สร้าง deploy จัดการ และรักษาความปลอดภัยเว็บไซต์บน Netlify
+    tr: Netlify'da web siteleri oluşturun, dağıtın, yönetin ve güvenliğini sağlayın
+    uk: Створюйте, розгортайте, керуйте та захищайте вебсайти на Netlify
+    vi: Tạo, triển khai, quản lý và bảo vệ website trên Netlify
   author: Netlify
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -710,6 +1304,24 @@
   description:
     en: Discover, evaluate, and buy solutions for the cloud
     cn: 发现、评估和购买云解决方案
+    cs: Objevujte, vyhodnocujte a nakupujte cloudová řešení
+    de: Lösungen für die Cloud entdecken, bewerten und kaufen
+    es: Descubre, evalúa y compra soluciones para la nube
+    fr: Découvrez, évaluez et achetez des solutions pour le cloud
+    id: Temukan, evaluasi, dan beli solusi untuk cloud
+    it: Scopri, valuta e acquista soluzioni per il cloud
+    ja: クラウド向けソリューションの発見、評価、購入
+    ko: 클라우드용 솔루션을 탐색, 평가, 구매합니다
+    pl: Odkrywaj, oceniaj i kupuj rozwiązania dla chmury
+    pt: Descubra, avalie e compre soluções para a nuvem
+    pt-br: Descubra, avalie e compre soluções para a nuvem
+    pt-pt: Descobrir, avaliar e comprar soluções para a cloud
+    ro: Descoperiți, evaluați și cumpărați soluții pentru cloud
+    ru: Поиск, оценка и покупка решений для облака
+    th: ค้นหา ประเมิน และซื้อโซลูชันสำหรับคลาวด์
+    tr: Bulut için çözümleri keşfedin, değerlendirin ve satın alın
+    uk: Знаходьте, оцінюйте та купуйте хмарні рішення
+    vi: Khám phá, đánh giá và mua giải pháp cho đám mây
   author: AWS
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -729,6 +1341,24 @@
   description:
     en: Access the Hugging Face Hub and thousands of Gradio Apps
     cn: 访问 Hugging Face Hub 和数千个 Gradio 应用
+    cs: Přístup k Hugging Face Hub a tisícům aplikací Gradio
+    de: Zugriff auf den Hugging Face Hub und Tausende Gradio Apps
+    es: Accede a Hugging Face Hub y a miles de Gradio Apps
+    fr: Accédez au Hugging Face Hub et à des milliers d'applications Gradio
+    id: Akses Hugging Face Hub dan ribuan Gradio App
+    it: Accesso a Hugging Face Hub e a migliaia di app Gradio
+    ja: Hugging Face Hub と数千の Gradio Apps にアクセス
+    ko: Hugging Face Hub와 수천 개의 Gradio 앱에 접근합니다
+    pl: Dostęp do Hugging Face Hub i tysięcy aplikacji Gradio
+    pt: Acesse o Hugging Face Hub e milhares de apps Gradio
+    pt-br: Acesse o Hugging Face Hub e milhares de apps Gradio
+    pt-pt: Aceder ao Hugging Face Hub e a milhares de aplicações Gradio
+    ro: Acces la Hugging Face Hub și la mii de aplicații Gradio
+    ru: Доступ к Hugging Face Hub и тысячам Gradio Apps
+    th: เข้าถึง Hugging Face Hub และแอป Gradio หลายพันรายการ
+    tr: Hugging Face Hub'a ve binlerce Gradio uygulamasına erişin
+    uk: Доступ до Hugging Face Hub і тисяч Gradio Apps
+    vi: Truy cập Hugging Face Hub và hàng nghìn Gradio App
   author: Hugging Face
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -748,6 +1378,24 @@
   description:
     en: SEO & AI search analytics
     cn: SEO 和 AI 搜索分析
+    cs: Analytika SEO a AI vyhledávání
+    de: Analytics für SEO und KI-Suche
+    es: Analítica de SEO y búsqueda con IA
+    fr: Analyse SEO et recherche IA
+    id: Analitik SEO & pencarian AI
+    it: Analisi SEO e della ricerca con IA
+    ja: SEO と AI 検索の分析
+    ko: SEO 및 AI 검색 분석
+    pl: Analityka SEO i wyszukiwania AI
+    pt: Análise de SEO e de buscas com IA
+    pt-br: Análise de SEO e de buscas com IA
+    pt-pt: SEO e análise de pesquisa com IA
+    ro: Analiză SEO și căutare AI
+    ru: Аналитика SEO и ИИ-поиска
+    th: การวิเคราะห์ SEO และการค้นหาด้วย AI
+    tr: SEO ve yapay zekâ arama analitiği
+    uk: Аналітика SEO та ШІ-пошуку
+    vi: Phân tích SEO và tìm kiếm AI
   author: Ahrefs
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -767,6 +1415,24 @@
   description:
     en: Craft content that wins AI search
     cn: 创作赢得 AI 搜索的内容
+    cs: Tvořte obsah, který uspěje v AI vyhledávání
+    de: Inhalte erstellen, die in der KI-Suche vorne liegen
+    es: Crea contenido que triunfa en la búsqueda con IA
+    fr: Créez des contenus qui s'imposent dans la recherche IA
+    id: Buat konten yang unggul di pencarian AI
+    it: Crea contenuti che si affermano nella ricerca con IA
+    ja: AI 検索で選ばれるコンテンツを作成
+    ko: AI 검색에서 앞서는 콘텐츠를 제작합니다
+    pl: Twórz treści, które wygrywają w wyszukiwaniu AI
+    pt: Crie conteúdo que se destaca nas buscas com IA
+    pt-br: Crie conteúdo que se destaca nas buscas com IA
+    pt-pt: Cria conteúdo que se destaca na pesquisa com IA
+    ro: Creați conținut care câștigă în căutarea AI
+    ru: Создание контента, побеждающего в ИИ-поиске
+    th: สร้างคอนเทนต์ที่โดดเด่นในการค้นหาด้วย AI
+    tr: Yapay zekâ aramalarında öne çıkan içerikler üretin
+    uk: Створюйте контент, що перемагає в ШІ-пошуку
+    vi: Tạo nội dung chiếm ưu thế trên tìm kiếm AI
   author: AirOps
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -786,6 +1452,24 @@
   description:
     en: Search, access, and get insights on your Amplitude data
     cn: 搜索、访问和分析您的 Amplitude 数据
+    cs: Vyhledávejte, zpřístupňujte a získávejte poznatky ze svých dat v Amplitude
+    de: Amplitude-Daten durchsuchen, abrufen und Erkenntnisse gewinnen
+    es: Busca, consulta y obtén insights de tus datos de Amplitude
+    fr: Recherchez, consultez et analysez vos données Amplitude
+    id: Cari, akses, dan dapatkan wawasan dari data Amplitude Anda
+    it: Cerca, consulta e ricava insight dai tuoi dati Amplitude
+    ja: Amplitude のデータを検索、参照してインサイトを取得
+    ko: Amplitude 데이터를 검색하고, 접근하고, 인사이트를 얻습니다
+    pl: Wyszukiwanie, przeglądanie i analiza danych z Amplitude
+    pt: Busque, acesse e obtenha insights dos seus dados do Amplitude
+    pt-br: Busque, acesse e obtenha insights dos seus dados do Amplitude
+    pt-pt: Pesquisar, aceder e obter insights sobre os teus dados do Amplitude
+    ro: Căutați, accesați și obțineți informații din datele Amplitude
+    ru: Поиск, доступ и аналитика по вашим данным Amplitude
+    th: ค้นหา เข้าถึง และรับข้อมูลเชิงลึกจากข้อมูล Amplitude ของคุณ
+    tr: Amplitude verilerinizde arama yapın, erişin ve içgörü edinin
+    uk: Шукайте, переглядайте та аналізуйте свої дані Amplitude
+    vi: Tìm kiếm, truy cập và khai thác insight từ dữ liệu Amplitude của bạn
   author: Amplitude
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -805,6 +1489,24 @@
   description:
     en: Connect to Asana to coordinate tasks, projects, and goals
     cn: 连接 Asana 来协调任务、项目和目标
+    cs: Připojení k Asana pro koordinaci úkolů, projektů a cílů
+    de: Mit Asana verbinden, um Aufgaben, Projekte und Ziele zu koordinieren
+    es: Conecta con Asana para coordinar tareas, proyectos y objetivos
+    fr: Connectez-vous à Asana pour coordonner tâches, projets et objectifs
+    id: Hubungkan ke Asana untuk mengoordinasikan tugas, proyek, dan target
+    it: Collegati ad Asana per coordinare attività, progetti e obiettivi
+    ja: Asana に接続してタスク、プロジェクト、目標を調整
+    ko: Asana에 연결해 작업, 프로젝트, 목표를 조율합니다
+    pl: Połączenie z Asana do koordynowania zadań, projektów i celów
+    pt: Conecte-se ao Asana para coordenar tarefas, projetos e metas
+    pt-br: Conecte-se ao Asana para coordenar tarefas, projetos e metas
+    pt-pt: Ligar ao Asana para coordenar tarefas, projetos e objetivos
+    ro: Conectați-vă la Asana pentru a coordona sarcini, proiecte și obiective
+    ru: Подключение к Asana для координации задач, проектов и целей
+    th: เชื่อมต่อ Asana เพื่อประสานงาน โปรเจกต์ และเป้าหมาย
+    tr: Görevleri, projeleri ve hedefleri koordine etmek için Asana'ya bağlanın
+    uk: Підключіться до Asana, щоб координувати завдання, проєкти та цілі
+    vi: Kết nối với Asana để điều phối công việc, dự án và mục tiêu
   author: Asana
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -824,6 +1526,24 @@
   description:
     en: Access Jira & Confluence from Claude
     cn: 从 Claude 访问 Jira 和 Confluence
+    cs: Přístup k Jira a Confluence z Claude
+    de: Von Claude aus auf Jira und Confluence zugreifen
+    es: Accede a Jira y Confluence desde Claude
+    fr: Accédez à Jira et Confluence depuis Claude
+    id: Akses Jira & Confluence dari Claude
+    it: Accedi a Jira e Confluence da Claude
+    ja: Claude から Jira と Confluence にアクセス
+    ko: Claude에서 Jira와 Confluence에 접근합니다
+    pl: Dostęp do Jira i Confluence z poziomu Claude
+    pt: Acesse o Jira e o Confluence pelo Claude
+    pt-br: Acesse o Jira e o Confluence pelo Claude
+    pt-pt: Aceder ao Jira e ao Confluence a partir do Claude
+    ro: Acces la Jira și Confluence din Claude
+    ru: Доступ к Jira и Confluence из Claude
+    th: เข้าถึง Jira และ Confluence จาก Claude
+    tr: Claude'dan Jira ve Confluence'a erişin
+    uk: Доступ до Jira та Confluence з Claude
+    vi: Truy cập Jira và Confluence từ Claude
   author: Atlassian
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -843,6 +1563,24 @@
   description:
     en: Company intelligence & workforce analytics
     cn: 公司情报和劳动力分析
+    cs: Informace o firmách a analytika pracovní síly
+    de: Unternehmensinformationen und Personalanalysen
+    es: Inteligencia empresarial y analítica de plantillas
+    fr: Veille sur les entreprises et analyse des effectifs
+    id: Intelijen perusahaan & analitik tenaga kerja
+    it: Intelligence aziendale e analisi della forza lavoro
+    ja: 企業インテリジェンスと人材分析
+    ko: 기업 인텔리전스 및 인력 분석
+    pl: Informacje o firmach i analityka zatrudnienia
+    pt: Inteligência sobre empresas e análise da força de trabalho
+    pt-br: Inteligência sobre empresas e análise da força de trabalho
+    pt-pt: Inteligência empresarial e análise da força de trabalho
+    ro: Informații despre companii și analiza forței de muncă
+    ru: Аналитика о компаниях и персонале
+    th: ข้อมูลเชิงลึกของบริษัทและการวิเคราะห์กำลังคน
+    tr: Şirket istihbaratı ve iş gücü analitiği
+    uk: Бізнес-аналітика про компанії та аналітика персоналу
+    vi: Thông tin doanh nghiệp và phân tích lực lượng lao động
   author: Aura
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -862,6 +1600,24 @@
   description:
     en: Search for and use scientific templates and icons
     cn: 搜索和使用科学模板和图标
+    cs: Vyhledávání a používání vědeckých šablon a ikon
+    de: Wissenschaftliche Vorlagen und Icons suchen und verwenden
+    es: Busca y usa plantillas e iconos científicos
+    fr: Recherchez et utilisez des modèles et icônes scientifiques
+    id: Cari dan gunakan templat serta ikon ilmiah
+    it: Cerca e usa template e icone scientifiche
+    ja: 科学向けのテンプレートとアイコンを検索して利用
+    ko: 과학 템플릿과 아이콘을 검색해 사용합니다
+    pl: Wyszukiwanie i używanie naukowych szablonów i ikon
+    pt: Busque e use templates e ícones científicos
+    pt-br: Busque e use templates e ícones científicos
+    pt-pt: Procurar e usar modelos e ícones científicos
+    ro: Căutați și folosiți șabloane și pictograme științifice
+    ru: Поиск и использование научных шаблонов и значков
+    th: ค้นหาและใช้เทมเพลตกับไอคอนทางวิทยาศาสตร์
+    tr: Bilimsel şablon ve simgeleri arayıp kullanın
+    uk: Шукайте та використовуйте наукові шаблони й іконки
+    vi: Tìm và sử dụng mẫu cùng biểu tượng khoa học
   author: BioRender
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -881,6 +1637,24 @@
   description:
     en: Shorten links, generate QR Codes, and track performance
     cn: 缩短链接、生成二维码并跟踪效果
+    cs: Zkracujte odkazy, generujte QR kódy a sledujte výkon
+    de: Links kürzen, QR-Codes erzeugen und die Performance verfolgen
+    es: Acorta enlaces, genera códigos QR y mide el rendimiento
+    fr: Raccourcissez des liens, générez des QR codes et suivez les performances
+    id: Persingkat tautan, buat kode QR, dan lacak performanya
+    it: Accorcia link, genera codici QR e monitora le prestazioni
+    ja: リンクの短縮、QR コードの生成、成果の追跡
+    ko: 링크를 단축하고, QR 코드를 생성하고, 성과를 추적합니다
+    pl: Skracanie linków, generowanie kodów QR i śledzenie wyników
+    pt: Encurte links, gere QR codes e acompanhe o desempenho
+    pt-br: Encurte links, gere QR codes e acompanhe o desempenho
+    pt-pt: Encurtar links, gerar códigos QR e acompanhar o desempenho
+    ro: Scurtați linkuri, generați coduri QR și urmăriți performanța
+    ru: Сокращение ссылок, генерация QR-кодов и отслеживание эффективности
+    th: ย่อลิงก์ สร้าง QR Code และติดตามผลลัพธ์
+    tr: Bağlantıları kısaltın, QR kod üretin ve performansı izleyin
+    uk: Скорочуйте посилання, генеруйте QR-коди та відстежуйте ефективність
+    vi: Rút gọn liên kết, tạo mã QR và theo dõi hiệu quả
   author: Bitly
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -900,6 +1674,24 @@
   description:
     en: Access and analyze blockchain data
     cn: 访问和分析区块链数据
+    cs: Přístup k blockchainovým datům a jejich analýza
+    de: Blockchain-Daten abrufen und analysieren
+    es: Accede y analiza datos de blockchain
+    fr: Consultez et analysez des données blockchain
+    id: Akses dan analisis data blockchain
+    it: Accedi ai dati blockchain e analizzali
+    ja: ブロックチェーンデータにアクセスして分析
+    ko: 블록체인 데이터에 접근하고 분석합니다
+    pl: Dostęp do danych blockchain i ich analiza
+    pt: Acesse e analise dados de blockchain
+    pt-br: Acesse e analise dados de blockchain
+    pt-pt: Aceder a dados de blockchain e analisá-los
+    ro: Accesați și analizați date blockchain
+    ru: Доступ к данным блокчейна и их анализ
+    th: เข้าถึงและวิเคราะห์ข้อมูลบล็อกเชน
+    tr: Blokzincir verilerine erişin ve analiz edin
+    uk: Доступ до блокчейн-даних та їх аналіз
+    vi: Truy cập và phân tích dữ liệu blockchain
   author: Blockscout
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -919,6 +1711,24 @@
   description:
     en: Search, access and get insights on your Box content
     cn: 搜索、访问和分析您的 Box 内容
+    cs: Vyhledávejte, zpřístupňujte a získávejte poznatky ze svého obsahu v Box
+    de: Box-Inhalte durchsuchen, abrufen und Erkenntnisse gewinnen
+    es: Busca, accede y obtén insights de tu contenido en Box
+    fr: Recherchez, consultez et analysez votre contenu Box
+    id: Cari, akses, dan dapatkan wawasan dari konten Box Anda
+    it: Cerca, consulta e ricava insight dai tuoi contenuti Box
+    ja: Box のコンテンツを検索、参照してインサイトを取得
+    ko: Box 콘텐츠를 검색하고, 접근하고, 인사이트를 얻습니다
+    pl: Wyszukiwanie, przeglądanie i analiza Twoich treści w Box
+    pt: Busque, acesse e obtenha insights do seu conteúdo no Box
+    pt-br: Busque, acesse e obtenha insights do seu conteúdo no Box
+    pt-pt: Pesquisar, aceder e obter insights sobre o teu conteúdo no Box
+    ro: Căutați, accesați și obțineți informații din conținutul Box
+    ru: Поиск, доступ и аналитика по вашему контенту в Box
+    th: ค้นหา เข้าถึง และรับข้อมูลเชิงลึกจากคอนเทนต์ใน Box ของคุณ
+    tr: Box içeriğinizde arama yapın, erişin ve içgörü edinin
+    uk: Шукайте, переглядайте та аналізуйте свій вміст у Box
+    vi: Tìm kiếm, truy cập và khai thác insight từ nội dung Box của bạn
   author: Box
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -938,6 +1748,24 @@
   description:
     en: Search, create, autofill, and export Canva designs
     cn: 搜索、创建、自动填充和导出 Canva 设计
+    cs: Vyhledávání, vytváření, automatické vyplňování a export designů v Canva
+    de: Canva-Designs suchen, erstellen, automatisch ausfüllen und exportieren
+    es: Busca, crea, autorrellena y exporta diseños de Canva
+    fr: Recherchez, créez, remplissez automatiquement et exportez des designs Canva
+    id: Cari, buat, isi otomatis, dan ekspor desain Canva
+    it: Cerca, crea, compila automaticamente ed esporta design Canva
+    ja: Canva のデザインを検索、作成、自動入力、エクスポート
+    ko: Canva 디자인을 검색, 생성, 자동 완성, 내보냅니다
+    pl: Wyszukiwanie, tworzenie, automatyczne wypełnianie i eksport projektów Canva
+    pt: Busque, crie, preencha automaticamente e exporte designs do Canva
+    pt-br: Busque, crie, preencha automaticamente e exporte designs do Canva
+    pt-pt: Pesquisar, criar, preencher automaticamente e exportar designs do Canva
+    ro: Căutați, creați, completați automat și exportați design-uri Canva
+    ru: Поиск, создание, автозаполнение и экспорт дизайнов Canva
+    th: ค้นหา สร้าง กรอกอัตโนมัติ และส่งออกดีไซน์ Canva
+    tr: Canva tasarımlarını arayın, oluşturun, otomatik doldurun ve dışa aktarın
+    uk: Шукайте, створюйте, автозаповнюйте та експортуйте дизайни Canva
+    vi: Tìm kiếm, tạo, tự động điền và xuất thiết kế Canva
   author: Canva
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -957,6 +1785,24 @@
   description:
     en: Managed MCP platform for 350 sources
     cn: 用于 350 个数据源的托管 MCP 平台
+    cs: Spravovaná MCP platforma pro 350 zdrojů
+    de: Verwaltete MCP-Plattform für 350 Quellen
+    es: Plataforma MCP gestionada para 350 fuentes
+    fr: Plateforme MCP gérée pour 350 sources
+    id: Platform MCP terkelola untuk 350 sumber data
+    it: Piattaforma MCP gestita per 350 fonti
+    ja: 350 のデータソースに対応するマネージド MCP プラットフォーム
+    ko: 350개 소스를 위한 관리형 MCP 플랫폼
+    pl: Zarządzana platforma MCP dla 350 źródeł
+    pt: Plataforma MCP gerenciada para 350 fontes
+    pt-br: Plataforma MCP gerenciada para 350 fontes
+    pt-pt: Plataforma MCP gerida para 350 fontes
+    ro: Platformă MCP administrată pentru 350 de surse
+    ru: Управляемая MCP-платформа для 350 источников
+    th: แพลตฟอร์ม MCP แบบ managed สำหรับ 350 แหล่งข้อมูล
+    tr: 350 kaynak için yönetilen MCP platformu
+    uk: Керована MCP-платформа для 350 джерел
+    vi: Nền tảng MCP được quản lý cho 350 nguồn dữ liệu
   author: CData
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -976,6 +1822,24 @@
   description:
     en: Search biomedical literature from PubMed
     cn: 从 PubMed 搜索生物医学文献
+    cs: Vyhledávání biomedicínské literatury v PubMed
+    de: Biomedizinische Literatur in PubMed durchsuchen
+    es: Busca literatura biomédica en PubMed
+    fr: Recherchez la littérature biomédicale sur PubMed
+    id: Cari literatur biomedis dari PubMed
+    it: Cerca letteratura biomedica su PubMed
+    ja: PubMed の生物医学文献を検索
+    ko: PubMed에서 생의학 문헌을 검색합니다
+    pl: Wyszukiwanie literatury biomedycznej w PubMed
+    pt: Busque literatura biomédica no PubMed
+    pt-br: Busque literatura biomédica no PubMed
+    pt-pt: Pesquisar literatura biomédica no PubMed
+    ro: Căutare în literatura biomedicală din PubMed
+    ru: Поиск биомедицинской литературы в PubMed
+    th: ค้นหาวรรณกรรมชีวการแพทย์จาก PubMed
+    tr: PubMed'den biyomedikal literatür arayın
+    uk: Пошук біомедичної літератури в PubMed
+    vi: Tìm tài liệu y sinh trên PubMed
   author: Claude
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -995,6 +1859,24 @@
   description:
     en: Find prospects. Research accounts. Personalize outreach
     cn: 寻找潜在客户。研究账户。个性化推广
+    cs: Hledejte potenciální zákazníky. Prověřujte firmy. Personalizujte oslovení
+    de: Potenzielle Kunden finden, Accounts recherchieren und Ansprache personalisieren
+    es: Encuentra clientes potenciales. Investiga cuentas. Personaliza el contacto
+    fr: Trouvez des prospects. Étudiez des comptes. Personnalisez votre prospection
+    id: Temukan prospek. Riset akun. Personalisasi penjangkauan
+    it: Trova potenziali clienti. Studia gli account. Personalizza i contatti
+    ja: 見込み客の発掘、アカウント調査、パーソナライズしたアプローチ
+    ko: 잠재 고객을 찾고, 거래처를 조사하고, 아웃리치를 개인화합니다
+    pl: Znajduj potencjalnych klientów. Analizuj konta. Personalizuj kontakt
+    pt: Encontre prospects. Pesquise contas. Personalize a abordagem
+    pt-br: Encontre prospects. Pesquise contas. Personalize a abordagem
+    pt-pt: Encontra potenciais clientes. Investiga contas. Personaliza a abordagem
+    ro: Găsiți potențiali clienți. Cercetați conturi. Personalizați abordarea
+    ru: Находите клиентов. Изучайте аккаунты. Персонализируйте обращения
+    th: หาลูกค้าเป้าหมาย ศึกษาบัญชีลูกค้า และปรับการติดต่อให้เฉพาะบุคคล
+    tr: Potansiyel müşteriler bulun. Hesapları araştırın. İletişimi kişiselleştirin
+    uk: Знаходьте потенційних клієнтів. Досліджуйте акаунти. Персоналізуйте звернення
+    vi: Tìm khách hàng tiềm năng. Nghiên cứu tài khoản. Cá nhân hóa tiếp cận
   author: Clay
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1014,6 +1896,24 @@
   description:
     en: Project management & collaboration for teams & agents
     cn: 团队和代理的项目管理和协作
+    cs: Řízení projektů a spolupráce pro týmy a agenty
+    de: Projektmanagement und Zusammenarbeit für Teams und Agenten
+    es: Gestión de proyectos y colaboración para equipos y agentes
+    fr: Gestion de projet et collaboration pour les équipes et les agents
+    id: Manajemen proyek & kolaborasi untuk tim & agent
+    it: Gestione dei progetti e collaborazione per team e agenti
+    ja: チームとエージェント向けのプロジェクト管理とコラボレーション
+    ko: 팀과 에이전트를 위한 프로젝트 관리 및 협업
+    pl: Zarządzanie projektami i współpraca dla zespołów i agentów
+    pt: Gestão de projetos e colaboração para equipes e agentes
+    pt-br: Gestão de projetos e colaboração para equipes e agentes
+    pt-pt: Gestão de projetos e colaboração para equipas e agentes
+    ro: Gestionare de proiecte și colaborare pentru echipe și agenți
+    ru: Управление проектами и совместная работа для команд и агентов
+    th: การจัดการโปรเจกต์และการทำงานร่วมกันสำหรับทีมและ agent
+    tr: Ekipler ve ajanlar için proje yönetimi ve iş birliği
+    uk: Керування проєктами та співпраця для команд і агентів
+    vi: Quản lý dự án và cộng tác cho nhóm và agent
   author: ClickUp
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1034,6 +1934,24 @@
   description:
     en: Build applications with compute, storage, and AI
     cn: 使用计算、存储和 AI 构建应用程序
+    cs: Tvorba aplikací s výpočetním výkonem, úložištěm a AI
+    de: Anwendungen mit Compute, Storage und KI bauen
+    es: Crea aplicaciones con cómputo, almacenamiento e IA
+    fr: Créez des applications avec du calcul, du stockage et de l'IA
+    id: Bangun aplikasi dengan komputasi, penyimpanan, dan AI
+    it: Crea applicazioni con calcolo, storage e IA
+    ja: コンピュート、ストレージ、AI を使ってアプリケーションを構築
+    ko: 컴퓨팅, 스토리지, AI로 애플리케이션을 구축합니다
+    pl: Buduj aplikacje z mocą obliczeniową, pamięcią masową i AI
+    pt: Crie aplicações com computação, armazenamento e IA
+    pt-br: Crie aplicações com computação, armazenamento e IA
+    pt-pt: Criar aplicações com computação, armazenamento e IA
+    ro: Construiți aplicații cu resurse de calcul, stocare și AI
+    ru: Создание приложений с вычислениями, хранилищем и ИИ
+    th: สร้างแอปพลิเคชันด้วย compute, storage และ AI
+    tr: İşlem gücü, depolama ve yapay zekâ ile uygulamalar geliştirin
+    uk: Створюйте застосунки з обчисленнями, сховищем і ШІ
+    vi: Xây dựng ứng dụng với tính toán, lưu trữ và AI
   author: Cloudflare
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1054,6 +1972,24 @@
   description:
     en: Manage, transform and deliver your images & videos
     cn: 管理、转换和交付您的图片和视频
+    cs: Správa, transformace a doručování vašich obrázků a videí
+    de: Bilder und Videos verwalten, transformieren und ausliefern
+    es: Gestiona, transforma y distribuye tus imágenes y vídeos
+    fr: Gérez, transformez et diffusez vos images et vidéos
+    id: Kelola, transformasikan, dan distribusikan gambar & video Anda
+    it: Gestisci, trasforma e distribuisci le tue immagini e i tuoi video
+    ja: 画像と動画の管理、変換、配信
+    ko: 이미지와 영상을 관리, 변환, 전송합니다
+    pl: Zarządzanie obrazami i filmami, ich przekształcanie i dostarczanie
+    pt: Gerencie, transforme e entregue suas imagens e vídeos
+    pt-br: Gerencie, transforme e entregue suas imagens e vídeos
+    pt-pt: Gere, transforma e distribui as tuas imagens e vídeos
+    ro: Gestionați, transformați și livrați imagini și videoclipuri
+    ru: Управление, преобразование и доставка изображений и видео
+    th: จัดการ แปลง และส่งมอบรูปภาพและวิดีโอของคุณ
+    tr: Görsel ve videolarınızı yönetin, dönüştürün ve sunun
+    uk: Керуйте, трансформуйте та доставляйте свої зображення й відео
+    vi: Quản lý, biến đổi và phân phối hình ảnh, video của bạn
   author: Cloudinary
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1073,6 +2009,24 @@
   description:
     en: Explore partner data and ecosystem insights in Claude
     cn: 在 Claude 中探索合作伙伴数据和生态见解
+    cs: Zkoumejte data partnerů a poznatky o ekosystému v Claude
+    de: Partnerdaten und Ökosystem-Erkenntnisse in Claude erkunden
+    es: Explora datos de socios e insights del ecosistema en Claude
+    fr: Explorez les données partenaires et l'écosystème dans Claude
+    id: Jelajahi data mitra dan wawasan ekosistem di Claude
+    it: Esplora in Claude i dati dei partner e gli insight sull'ecosistema
+    ja: Claude でパートナーデータとエコシステムのインサイトを探索
+    ko: Claude에서 파트너 데이터와 생태계 인사이트를 탐색합니다
+    pl: Eksploracja danych partnerów i wiedzy o ekosystemie w Claude
+    pt: Explore dados de parceiros e insights do ecossistema no Claude
+    pt-br: Explore dados de parceiros e insights do ecossistema no Claude
+    pt-pt: Explorar dados de parceiros e insights do ecossistema no Claude
+    ro: Explorați datele partenerilor și informațiile despre ecosistem în Claude
+    ru: Изучение данных партнёров и аналитики экосистемы в Claude
+    th: สำรวจข้อมูลพาร์ตเนอร์และข้อมูลเชิงลึกของระบบนิเวศใน Claude
+    tr: Claude'da iş ortağı verilerini ve ekosistem içgörülerini keşfedin
+    uk: Досліджуйте партнерські дані та інсайти екосистеми в Claude
+    vi: Khám phá dữ liệu đối tác và insight về hệ sinh thái ngay trong Claude
   author: Crossbeam
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1092,6 +2046,24 @@
   description:
     en: Real time prices, orders, charts, and more for crypto
     cn: 加密货币的实时价格、订单、图表等
+    cs: Ceny v reálném čase, objednávky, grafy a další pro kryptoměny
+    de: Echtzeitpreise, Orders, Charts und mehr für Kryptowährungen
+    es: Precios en tiempo real, órdenes, gráficos y más sobre criptomonedas
+    fr: Prix, ordres, graphiques et plus en temps réel pour les cryptomonnaies
+    id: Harga, order, grafik real-time, dan lainnya untuk kripto
+    it: Prezzi in tempo reale, ordini, grafici e altro per le criptovalute
+    ja: 暗号資産のリアルタイム価格、注文、チャートなど
+    ko: 암호화폐의 실시간 시세, 주문, 차트 등을 제공합니다
+    pl: Ceny w czasie rzeczywistym, zlecenia, wykresy i więcej dla kryptowalut
+    pt: Preços, ordens, gráficos e mais sobre criptomoedas em tempo real
+    pt-br: Preços, ordens, gráficos e mais sobre criptomoedas em tempo real
+    pt-pt: Preços, ordens, gráficos e muito mais sobre criptomoedas em tempo real
+    ro: Prețuri în timp real, ordine, grafice și altele pentru criptomonede
+    ru: Цены, ордера, графики и другое по криптовалютам в реальном времени
+    th: ราคา คำสั่งซื้อขาย กราฟ และข้อมูลอื่นๆ ของคริปโตแบบเรียลไทม์
+    tr: Kripto için gerçek zamanlı fiyatlar, emirler, grafikler ve daha fazlası
+    uk: Ціни, ордери, графіки та інше про криптовалюти в реальному часі
+    vi: Giá thời gian thực, lệnh, biểu đồ và nhiều hơn nữa cho tiền mã hóa
   author: Crypto.com
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1111,6 +2083,24 @@
   description:
     en: Securely access and analyze Egnyte content
     cn: 安全地访问和分析 Egnyte 内容
+    cs: Bezpečný přístup k obsahu v Egnyte a jeho analýza
+    de: Sicher auf Egnyte-Inhalte zugreifen und sie analysieren
+    es: Accede y analiza de forma segura el contenido de Egnyte
+    fr: Consultez et analysez en toute sécurité le contenu Egnyte
+    id: Akses dan analisis konten Egnyte dengan aman
+    it: Accedi in modo sicuro ai contenuti Egnyte e analizzali
+    ja: Egnyte のコンテンツに安全にアクセスして分析
+    ko: Egnyte 콘텐츠에 안전하게 접근하고 분석합니다
+    pl: Bezpieczny dostęp do treści Egnyte i ich analiza
+    pt: Acesse e analise com segurança o conteúdo do Egnyte
+    pt-br: Acesse e analise com segurança o conteúdo do Egnyte
+    pt-pt: Aceder a conteúdo do Egnyte e analisá-lo em segurança
+    ro: Accesați și analizați în siguranță conținutul Egnyte
+    ru: Безопасный доступ к контенту Egnyte и его анализ
+    th: เข้าถึงและวิเคราะห์คอนเทนต์ Egnyte อย่างปลอดภัย
+    tr: Egnyte içeriğine güvenli biçimde erişin ve analiz edin
+    uk: Безпечний доступ до вмісту Egnyte та його аналіз
+    vi: Truy cập và phân tích nội dung Egnyte một cách an toàn
   author: Egnyte
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1130,6 +2120,24 @@
   description:
     en: Generate diagrams and better code from Figma context
     cn: 从 Figma 上下文生成图表和更好的代码
+    cs: Generování diagramů a lepšího kódu z kontextu Figmy
+    de: Diagramme und besseren Code aus Figma-Kontext erzeugen
+    es: Genera diagramas y mejor código a partir del contexto de Figma
+    fr: Générez des diagrammes et un meilleur code à partir du contexte Figma
+    id: Hasilkan diagram dan kode yang lebih baik dari konteks Figma
+    it: Genera diagrammi e codice migliore dal contesto di Figma
+    ja: Figma のコンテキストから図とより良いコードを生成
+    ko: Figma 컨텍스트로 다이어그램과 더 나은 코드를 생성합니다
+    pl: Generowanie diagramów i lepszego kodu na podstawie kontekstu z Figma
+    pt: Gere diagramas e um código melhor a partir do contexto do Figma
+    pt-br: Gere diagramas e um código melhor a partir do contexto do Figma
+    pt-pt: Gerar diagramas e melhor código a partir do contexto do Figma
+    ro: Generați diagrame și cod mai bun din contextul Figma
+    ru: Генерация диаграмм и более качественного кода по контексту Figma
+    th: สร้างไดอะแกรมและโค้ดที่ดีขึ้นจาก context ของ Figma
+    tr: Figma bağlamından diyagramlar ve daha iyi kod üretin
+    uk: Генеруйте діаграми та кращий код на основі контексту Figma
+    vi: Tạo sơ đồ và mã tốt hơn từ ngữ cảnh Figma
   author: Figma
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1149,6 +2157,24 @@
   description:
     en: Advanced scheduling and time management for work
     cn: 高级工作调度和时间管理
+    cs: Pokročilé plánování a správa pracovního času
+    de: Fortschrittliche Terminplanung und Zeitmanagement für die Arbeit
+    es: Programación avanzada y gestión del tiempo en el trabajo
+    fr: Planification avancée et gestion du temps au travail
+    id: Penjadwalan dan manajemen waktu tingkat lanjut untuk pekerjaan
+    it: Pianificazione avanzata e gestione del tempo per il lavoro
+    ja: 仕事向けの高度なスケジューリングと時間管理
+    ko: 업무를 위한 고급 일정 및 시간 관리
+    pl: Zaawansowane planowanie i zarządzanie czasem w pracy
+    pt: Agendamento avançado e gestão do tempo para o trabalho
+    pt-br: Agendamento avançado e gestão do tempo para o trabalho
+    pt-pt: Agendamento avançado e gestão de tempo para o trabalho
+    ro: Programare avansată și gestionarea timpului la locul de muncă
+    ru: Продвинутое планирование и управление рабочим временем
+    th: การจัดตารางเวลาและบริหารเวลาขั้นสูงสำหรับการทำงาน
+    tr: İş için gelişmiş planlama ve zaman yönetimi
+    uk: Розширене планування та керування робочим часом
+    vi: Lập lịch nâng cao và quản lý thời gian cho công việc
   author: Clockwise
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1168,6 +2194,24 @@
   description:
     en: Search and interact with your company knowledge
     cn: 搜索和交互您的公司知识
+    cs: Vyhledávání ve firemních znalostech a práce s nimi
+    de: Unternehmenswissen durchsuchen und damit interagieren
+    es: Busca e interactúa con el conocimiento de tu empresa
+    fr: Recherchez et interrogez les connaissances de votre entreprise
+    id: Cari dan berinteraksi dengan pengetahuan perusahaan Anda
+    it: Cerca e interagisci con le conoscenze della tua azienda
+    ja: 社内ナレッジを検索して対話的に活用
+    ko: 회사 지식을 검색하고 활용합니다
+    pl: Przeszukiwanie firmowej wiedzy i praca z nią
+    pt: Busque e interaja com o conhecimento da sua empresa
+    pt-br: Busque e interaja com o conhecimento da sua empresa
+    pt-pt: Pesquisar o conhecimento da tua empresa e interagir com ele
+    ro: Căutați și interacționați cu baza de cunoștințe a companiei
+    ru: Поиск и работа со знаниями вашей компании
+    th: ค้นหาและโต้ตอบกับคลังความรู้ของบริษัทคุณ
+    tr: Şirket bilginizde arama yapın ve onunla etkileşin
+    uk: Шукайте знання своєї компанії та взаємодійте з ними
+    vi: Tìm kiếm và tương tác với kiến thức của công ty bạn
   author: Guru
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1187,6 +2231,24 @@
   description:
     en: Search domains and check availability
     cn: 搜索域名并检查可用性
+    cs: Vyhledávání domén a ověřování jejich dostupnosti
+    de: Domains suchen und ihre Verfügbarkeit prüfen
+    es: Busca dominios y comprueba su disponibilidad
+    fr: Recherchez des noms de domaine et vérifiez leur disponibilité
+    id: Cari domain dan periksa ketersediaannya
+    it: Cerca domini e verifica la disponibilità
+    ja: ドメインを検索して空き状況を確認
+    ko: 도메인을 검색하고 사용 가능 여부를 확인합니다
+    pl: Wyszukiwanie domen i sprawdzanie ich dostępności
+    pt: Pesquise domínios e verifique a disponibilidade
+    pt-br: Pesquise domínios e verifique a disponibilidade
+    pt-pt: Pesquisar domínios e verificar a disponibilidade
+    ro: Căutați domenii și verificați disponibilitatea
+    ru: Поиск доменов и проверка их доступности
+    th: ค้นหาโดเมนและตรวจสอบว่าว่างหรือไม่
+    tr: Alan adı arayın ve uygunluğunu kontrol edin
+    uk: Пошук доменів і перевірка доступності
+    vi: Tìm tên miền và kiểm tra tình trạng còn trống
   author: GoDaddy
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1205,7 +2267,25 @@
   name: medidata
   description:
     en: Clinical trial software and site ranking tools
-    cn: 临床试验软件和网站排名工具
+    cn: 临床试验软件和研究中心排名工具
+    cs: Software pro klinická hodnocení a nástroje pro hodnocení pracovišť
+    de: Software für klinische Studien und Tools zum Ranking von Prüfzentren
+    es: Software de ensayos clínicos y herramientas de clasificación de centros
+    fr: Outils de logiciels d'essais cliniques et de classement des centres
+    id: Tool perangkat lunak uji klinis dan pemeringkatan pusat uji klinis
+    it: Software per studi clinici e strumenti di classificazione dei centri di sperimentazione
+    ja: 臨床試験ソフトウェアと実施施設ランキングのツール
+    ko: 임상시험 소프트웨어 및 시험기관 순위 도구
+    pl: Narzędzia do badań klinicznych i rankingu ośrodków
+    pt: Software para ensaios clínicos e ferramentas de classificação de centros
+    pt-br: Software para ensaios clínicos e ferramentas de classificação de centros
+    pt-pt: Software de ensaios clínicos e ferramentas de classificação de centros
+    ro: Software pentru studii clinice și instrumente de clasare a centrelor
+    ru: ПО для клинических испытаний и инструменты ранжирования центров
+    th: ซอฟต์แวร์การทดลองทางคลินิกและเครื่องมือจัดอันดับศูนย์วิจัย
+    tr: Klinik araştırma yazılımı ve merkez sıralama araçları
+    uk: ПЗ для клінічних випробувань та інструменти ранжування дослідницьких центрів
+    vi: Phần mềm thử nghiệm lâm sàng và công cụ xếp hạng địa điểm nghiên cứu
   author: Medidata
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1225,6 +2305,24 @@
   description:
     en: Access to Intercom data for better customer insights
     cn: 访问 Intercom 数据以获得更好的客户洞察
+    cs: Přístup k datům z Intercom pro lepší poznání zákazníků
+    de: Zugriff auf Intercom-Daten für bessere Kundeneinblicke
+    es: Acceso a datos de Intercom para conocer mejor a tus clientes
+    fr: Accédez aux données Intercom pour mieux comprendre vos clients
+    id: Akses data Intercom untuk wawasan pelanggan yang lebih baik
+    it: Accesso ai dati Intercom per insight migliori sui clienti
+    ja: Intercom のデータにアクセスし、顧客理解を深める
+    ko: 더 나은 고객 인사이트를 위해 Intercom 데이터에 접근합니다
+    pl: Dostęp do danych Intercom dla lepszego poznania klientów
+    pt: Acesso aos dados do Intercom para entender melhor os clientes
+    pt-br: Acesso aos dados do Intercom para entender melhor os clientes
+    pt-pt: Acesso a dados do Intercom para conhecer melhor os clientes
+    ro: Acces la datele Intercom pentru o mai bună înțelegere a clienților
+    ru: Доступ к данным Intercom для лучшего понимания клиентов
+    th: เข้าถึงข้อมูล Intercom เพื่อเข้าใจลูกค้าได้ดีขึ้น
+    tr: Daha iyi müşteri içgörüleri için Intercom verilerine erişim
+    uk: Доступ до даних Intercom для глибшого розуміння клієнтів
+    vi: Truy cập dữ liệu Intercom để hiểu khách hàng rõ hơn
   author: Intercom
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1244,6 +2342,24 @@
   description:
     en: Create forms & analyze submissions inside Claude
     cn: 在 Claude 中创建表单和分析提交
+    cs: Vytvářejte formuláře a analyzujte odpovědi přímo v Claude
+    de: Formulare erstellen und Einsendungen in Claude analysieren
+    es: Crea formularios y analiza respuestas dentro de Claude
+    fr: Créez des formulaires et analysez les réponses dans Claude
+    id: Buat formulir & analisis kiriman di dalam Claude
+    it: Crea moduli e analizza le risposte in Claude
+    ja: Claude 内でフォームを作成し、回答を分析
+    ko: Claude 안에서 양식을 만들고 제출 내용을 분석합니다
+    pl: Tworzenie formularzy i analiza zgłoszeń w Claude
+    pt: Crie formulários e analise respostas dentro do Claude
+    pt-br: Crie formulários e analise respostas dentro do Claude
+    pt-pt: Criar formulários e analisar respostas dentro do Claude
+    ro: Creați formulare și analizați răspunsurile în Claude
+    ru: Создание форм и анализ ответов прямо в Claude
+    th: สร้างฟอร์มและวิเคราะห์คำตอบที่ส่งมาภายใน Claude
+    tr: Claude içinde form oluşturun ve gönderimleri analiz edin
+    uk: Створюйте форми та аналізуйте відповіді прямо в Claude
+    vi: Tạo biểu mẫu và phân tích lượt gửi ngay trong Claude
   author: Jotform
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1263,6 +2379,24 @@
   description:
     en: Connect and use PlayMCP servers in your toolbox
     cn: 在您的工具箱中连接和使用 PlayMCP 服务器
+    cs: Připojte a používejte PlayMCP servery ve své sadě nástrojů
+    de: PlayMCP-Server aus der eigenen Toolbox verbinden und nutzen
+    es: Conecta y usa servidores PlayMCP en tu caja de herramientas
+    fr: Connectez et utilisez les serveurs PlayMCP de votre boîte à outils
+    id: Hubungkan dan gunakan server PlayMCP di toolbox Anda
+    it: Collega e usa i server PlayMCP nella tua cassetta degli attrezzi
+    ja: ツールボックスの PlayMCP サーバーを接続して利用
+    ko: PlayMCP 서버를 도구함에 연결해 사용합니다
+    pl: Łączenie z serwerami PlayMCP i korzystanie z nich w swoim zestawie narzędzi
+    pt: Conecte e use servidores PlayMCP na sua caixa de ferramentas
+    pt-br: Conecte e use servidores PlayMCP na sua caixa de ferramentas
+    pt-pt: Ligar e usar servidores PlayMCP na tua caixa de ferramentas
+    ro: Conectați și folosiți servere PlayMCP din setul de instrumente
+    ru: Подключайте и используйте серверы PlayMCP в своём наборе инструментов
+    th: เชื่อมต่อและใช้เซิร์ฟเวอร์ PlayMCP ในกล่องเครื่องมือของคุณ
+    tr: Araç kutunuzda PlayMCP sunucularını bağlayıp kullanın
+    uk: Підключайте та використовуйте сервери PlayMCP у своєму наборі інструментів
+    vi: Kết nối và sử dụng máy chủ PlayMCP trong hộp công cụ của bạn
   author: Kakao
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1282,6 +2416,24 @@
   description:
     en: Report, strategize & create with real-time Klaviyo data
     cn: 使用实时 Klaviyo 数据进行报告、制定策略和创建
+    cs: Reportujte, plánujte strategii a tvořte s daty z Klaviyo v reálném čase
+    de: Berichte, Strategien und Inhalte mit Echtzeitdaten aus Klaviyo erstellen
+    es: Genera informes, define estrategias y crea con datos de Klaviyo en tiempo real
+    fr: Rapports, stratégie et création avec les données Klaviyo en temps réel
+    id: Buat laporan, susun strategi & berkreasi dengan data Klaviyo real-time
+    it: Crea report, strategie e contenuti con i dati Klaviyo in tempo reale
+    ja: Klaviyo のリアルタイムデータを使ったレポート、戦略立案、制作
+    ko: 실시간 Klaviyo 데이터로 보고, 전략 수립, 제작을 합니다
+    pl: Raportuj, planuj strategię i twórz na danych Klaviyo w czasie rzeczywistym
+    pt: Gere relatórios, planeje estratégias e crie com dados do Klaviyo em tempo real
+    pt-br: Gere relatórios, planeje estratégias e crie com dados do Klaviyo em tempo real
+    pt-pt: Cria relatórios, estratégias e conteúdos com dados do Klaviyo em tempo real
+    ro: Raportați, stabiliți strategii și creați cu date Klaviyo în timp real
+    ru: Отчёты, стратегии и контент на данных Klaviyo в реальном времени
+    th: รายงาน วางกลยุทธ์ และสร้างสรรค์ด้วยข้อมูล Klaviyo แบบเรียลไทม์
+    tr: Gerçek zamanlı Klaviyo verileriyle raporlayın, strateji kurun ve içerik oluşturun
+    uk: Звітуйте, плануйте стратегію та створюйте з даними Klaviyo в реальному часі
+    vi: Báo cáo, lên chiến lược và sáng tạo với dữ liệu Klaviyo thời gian thực
   author: Klaviyo
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1301,6 +2453,24 @@
   description:
     en: Search, compare and book flights across global airlines
     cn: 在全球航空公司搜索、比较和预订航班
+    cs: Vyhledávání, porovnávání a rezervace letů leteckých společností z celého světa
+    de: Flüge weltweiter Airlines suchen, vergleichen und buchen
+    es: Busca, compara y reserva vuelos en aerolíneas de todo el mundo
+    fr: Recherchez, comparez et réservez des vols auprès de compagnies du monde entier
+    id: Cari, bandingkan, dan pesan penerbangan dari maskapai di seluruh dunia
+    it: Cerca, confronta e prenota voli di compagnie aeree di tutto il mondo
+    ja: 世界の航空会社のフライトを検索、比較、予約
+    ko: 전 세계 항공사의 항공편을 검색, 비교, 예약합니다
+    pl: Wyszukiwanie, porównywanie i rezerwacja lotów linii z całego świata
+    pt: Busque, compare e reserve voos de companhias aéreas do mundo todo
+    pt-br: Busque, compare e reserve voos de companhias aéreas do mundo todo
+    pt-pt: Pesquisar, comparar e reservar voos em companhias aéreas de todo o mundo
+    ro: Căutați, comparați și rezervați zboruri la companii aeriene din toată lumea
+    ru: Поиск, сравнение и бронирование рейсов авиакомпаний по всему миру
+    th: ค้นหา เปรียบเทียบ และจองเที่ยวบินของสายการบินทั่วโลก
+    tr: Dünya genelindeki havayollarında uçuş arayın, karşılaştırın ve rezervasyon yapın
+    uk: Шукайте, порівнюйте та бронюйте авіаквитки компаній з усього світу
+    vi: Tìm, so sánh và đặt vé máy bay của các hãng trên toàn cầu
   author: lastminute.com
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1320,6 +2490,24 @@
   description:
     en: Browse music charts & your personalized music picks
     cn: 浏览音乐排行榜和您的个性化音乐推荐
+    cs: Procházejte hudební žebříčky a svá osobní hudební doporučení
+    de: Musikcharts und persönliche Musikempfehlungen durchstöbern
+    es: Explora las listas de éxitos y tus recomendaciones musicales personalizadas
+    fr: Parcourez les classements musicaux et vos sélections personnalisées
+    id: Jelajahi tangga lagu & pilihan musik yang dipersonalisasi untuk Anda
+    it: Sfoglia le classifiche musicali e i consigli personalizzati per te
+    ja: 音楽チャートと自分向けのおすすめ楽曲を閲覧
+    ko: 음악 차트와 개인 맞춤 음악 추천을 둘러봅니다
+    pl: Przeglądanie list przebojów i spersonalizowanych propozycji muzycznych
+    pt: Navegue por paradas musicais e suas recomendações personalizadas
+    pt-br: Navegue por paradas musicais e suas recomendações personalizadas
+    pt-pt: Explorar tabelas musicais e sugestões de música personalizadas para ti
+    ro: Răsfoiți topurile muzicale și recomandările personalizate
+    ru: Музыкальные чарты и персональные музыкальные подборки
+    th: ดูชาร์ตเพลงและเพลงแนะนำเฉพาะสำหรับคุณ
+    tr: Müzik listelerine ve size özel müzik önerilerine göz atın
+    uk: Переглядайте музичні чарти та персональні музичні добірки
+    vi: Xem bảng xếp hạng nhạc và gợi ý nhạc dành riêng cho bạn
   author: Melon
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1339,6 +2527,24 @@
   description:
     en: Search, analyze and understand your finances on Mercury
     cn: 在 Mercury 上搜索、分析和了解您的财务状况
+    cs: Vyhledávejte, analyzujte a pochopte své finance v Mercury
+    de: Die eigenen Finanzen auf Mercury durchsuchen, analysieren und verstehen
+    es: Busca, analiza y comprende tus finanzas en Mercury
+    fr: Recherchez, analysez et comprenez vos finances sur Mercury
+    id: Cari, analisis, dan pahami keuangan Anda di Mercury
+    it: Cerca, analizza e comprendi le tue finanze su Mercury
+    ja: Mercury の財務状況を検索、分析して把握
+    ko: Mercury의 재무 정보를 검색, 분석, 파악합니다
+    pl: Wyszukiwanie, analiza i zrozumienie Twoich finansów w Mercury
+    pt: Pesquise, analise e entenda suas finanças no Mercury
+    pt-br: Pesquise, analise e entenda suas finanças no Mercury
+    pt-pt: Pesquisar, analisar e compreender as tuas finanças no Mercury
+    ro: Căutați, analizați și înțelegeți finanțele din Mercury
+    ru: Поиск, анализ и понимание ваших финансов в Mercury
+    th: ค้นหา วิเคราะห์ และทำความเข้าใจการเงินของคุณบน Mercury
+    tr: Mercury'deki finansal durumunuzu arayın, analiz edin ve anlayın
+    uk: Шукайте, аналізуйте та розумійте свої фінанси в Mercury
+    vi: Tìm kiếm, phân tích và nắm rõ tài chính của bạn trên Mercury
   author: Mercury
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1358,6 +2564,24 @@
   description:
     en: Manage projects, boards, and workflows in monday.com
     cn: 在 monday.com 中管理项目、看板和工作流
+    cs: Správa projektů, nástěnek a workflow v monday.com
+    de: Projekte, Boards und Workflows in monday.com verwalten
+    es: Gestiona proyectos, tableros y flujos de trabajo en monday.com
+    fr: Gérez projets, tableaux et workflows dans monday.com
+    id: Kelola proyek, board, dan alur kerja di monday.com
+    it: Gestisci progetti, board e workflow in monday.com
+    ja: monday.com でプロジェクト、ボード、ワークフローを管理
+    ko: monday.com에서 프로젝트, 보드, 워크플로를 관리합니다
+    pl: Zarządzanie projektami, tablicami i workflow w monday.com
+    pt: Gerencie projetos, quadros e fluxos de trabalho no monday.com
+    pt-br: Gerencie projetos, quadros e fluxos de trabalho no monday.com
+    pt-pt: Gerir projetos, quadros e fluxos de trabalho no monday.com
+    ro: Gestionați proiecte, board-uri și fluxuri de lucru în monday.com
+    ru: Управление проектами, досками и процессами в monday.com
+    th: จัดการโปรเจกต์ บอร์ด และเวิร์กโฟลว์ใน monday.com
+    tr: monday.com'da projeleri, panoları ve iş akışlarını yönetin
+    uk: Керуйте проєктами, дошками та воркфлоу в monday.com
+    vi: Quản lý dự án, board và quy trình trong monday.com
   author: monday.com
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1377,6 +2601,24 @@
   description:
     en: Analyze your data with natural language
     cn: 使用自然语言分析您的数据
+    cs: Analyzujte svá data v přirozeném jazyce
+    de: Daten in natürlicher Sprache analysieren
+    es: Analiza tus datos con lenguaje natural
+    fr: Analysez vos données en langage naturel
+    id: Analisis data Anda dengan bahasa alami
+    it: Analizza i tuoi dati in linguaggio naturale
+    ja: 自然言語でデータを分析
+    ko: 자연어로 데이터를 분석합니다
+    pl: Analizuj dane w języku naturalnym
+    pt: Analise seus dados com linguagem natural
+    pt-br: Analise seus dados com linguagem natural
+    pt-pt: Analisa os teus dados em linguagem natural
+    ro: Analizați datele în limbaj natural
+    ru: Анализ данных на естественном языке
+    th: วิเคราะห์ข้อมูลของคุณด้วยภาษาธรรมชาติ
+    tr: Verilerinizi doğal dille analiz edin
+    uk: Аналізуйте свої дані природною мовою
+    vi: Phân tích dữ liệu của bạn bằng ngôn ngữ tự nhiên
   author: MotherDuck
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1396,6 +2638,24 @@
   description:
     en: Connect your Notion workspace to search, update, and power workflows across tools
     cn: 连接您的 Notion 工作区以跨工具搜索、更新和驱动工作流
+    cs: Připojte svůj pracovní prostor Notion a vyhledávejte, aktualizujte a pohánějte workflow napříč nástroji
+    de: Den Notion-Workspace verbinden, um toolübergreifend zu suchen, zu aktualisieren und Workflows zu unterstützen
+    es: Conecta tu espacio de trabajo de Notion para buscar, actualizar e impulsar flujos entre herramientas
+    fr: Connectez votre espace Notion pour rechercher, mettre à jour et alimenter des workflows entre outils
+    id: Hubungkan workspace Notion Anda untuk mencari, memperbarui, dan menggerakkan alur kerja lintas tool
+    it: Collega il tuo workspace Notion per cercare, aggiornare e alimentare workflow tra diversi strumenti
+    ja: Notion ワークスペースを接続し、検索、更新、ツール横断のワークフローを実現
+    ko: Notion 워크스페이스를 연결해 여러 도구에 걸쳐 검색, 업데이트하고 워크플로를 구동합니다
+    pl: Połącz workspace Notion, aby wyszukiwać, aktualizować i napędzać workflow między narzędziami
+    pt: Conecte seu workspace do Notion para buscar, atualizar e impulsionar fluxos de trabalho entre ferramentas
+    pt-br: Conecte seu workspace do Notion para buscar, atualizar e impulsionar fluxos de trabalho entre ferramentas
+    pt-pt: Liga o teu workspace do Notion para pesquisar, atualizar e potenciar fluxos de trabalho entre ferramentas
+    ro: Conectați spațiul de lucru Notion pentru a căuta, actualiza și alimenta fluxuri de lucru între instrumente
+    ru: Подключите рабочее пространство Notion для поиска, обновления и автоматизации процессов между инструментами
+    th: เชื่อมต่อ workspace ของ Notion เพื่อค้นหา อัปเดต และขับเคลื่อนเวิร์กโฟลว์ข้ามเครื่องมือ
+    tr: Araçlar arasında arama, güncelleme ve iş akışları için Notion çalışma alanınızı bağlayın
+    uk: Підключіть робочий простір Notion, щоб шукати, оновлювати та забезпечувати воркфлоу між інструментами
+    vi: Kết nối workspace Notion để tìm kiếm, cập nhật và vận hành quy trình trên nhiều công cụ
   author: Notion
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1415,6 +2675,24 @@
   description:
     en: Interact with AI agents built for biology
     cn: 与为生物学构建的 AI 代理交互
+    cs: Komunikace s AI agenty vytvořenými pro biologii
+    de: Mit für die Biologie entwickelten KI-Agenten interagieren
+    es: Interactúa con agentes de IA creados para la biología
+    fr: Interagissez avec des agents IA conçus pour la biologie
+    id: Berinteraksi dengan agent AI yang dibangun untuk biologi
+    it: Interagisci con agenti di IA creati per la biologia
+    ja: 生物学向けに構築された AI エージェントと対話
+    ko: 생물학 전용으로 만든 AI 에이전트와 상호작용합니다
+    pl: Interakcja z agentami AI stworzonymi dla biologii
+    pt: Interaja com agentes de IA criados para a biologia
+    pt-br: Interaja com agentes de IA criados para a biologia
+    pt-pt: Interagir com agentes de IA criados para a biologia
+    ro: Interacționați cu agenți AI creați pentru biologie
+    ru: Взаимодействие с ИИ-агентами, созданными для биологии
+    th: โต้ตอบกับ AI agent ที่สร้างมาเพื่อชีววิทยา
+    tr: Biyoloji için geliştirilmiş yapay zekâ ajanlarıyla etkileşin
+    uk: Взаємодійте з ШІ-агентами, створеними для біології
+    vi: Tương tác với các AI agent dành cho sinh học
   author: Owkin
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1434,6 +2712,24 @@
   description:
     en: Access PayPal payments platform
     cn: 访问 PayPal 支付平台
+    cs: Přístup k platební platformě PayPal
+    de: Zugriff auf die PayPal-Zahlungsplattform
+    es: Accede a la plataforma de pagos PayPal
+    fr: Accédez à la plateforme de paiement PayPal
+    id: Akses platform pembayaran PayPal
+    it: Accesso alla piattaforma di pagamenti PayPal
+    ja: PayPal の決済プラットフォームにアクセス
+    ko: PayPal 결제 플랫폼에 접근합니다
+    pl: Dostęp do platformy płatności PayPal
+    pt: Acesse a plataforma de pagamentos PayPal
+    pt-br: Acesse a plataforma de pagamentos PayPal
+    pt-pt: Aceder à plataforma de pagamentos PayPal
+    ro: Acces la platforma de plăți PayPal
+    ru: Доступ к платёжной платформе PayPal
+    th: เข้าถึงแพลตฟอร์มการชำระเงิน PayPal
+    tr: PayPal ödeme platformuna erişin
+    uk: Доступ до платіжної платформи PayPal
+    vi: Truy cập nền tảng thanh toán PayPal
   author: PayPal
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1453,6 +2749,24 @@
   description:
     en: Search, access, and analyze your Ramp financial data
     cn: 搜索、访问和分析您的 Ramp 财务数据
+    cs: Vyhledávejte, zpřístupňujte a analyzujte svá finanční data v Ramp
+    de: Ramp-Finanzdaten durchsuchen, abrufen und analysieren
+    es: Busca, accede y analiza tus datos financieros de Ramp
+    fr: Recherchez, consultez et analysez vos données financières Ramp
+    id: Cari, akses, dan analisis data keuangan Ramp Anda
+    it: Cerca, consulta e analizza i tuoi dati finanziari Ramp
+    ja: Ramp の財務データを検索、参照、分析
+    ko: Ramp 재무 데이터를 검색하고, 접근하고, 분석합니다
+    pl: Wyszukiwanie, przeglądanie i analiza danych finansowych z Ramp
+    pt: Busque, acesse e analise seus dados financeiros do Ramp
+    pt-br: Busque, acesse e analise seus dados financeiros do Ramp
+    pt-pt: Pesquisar, aceder e analisar os teus dados financeiros do Ramp
+    ro: Căutați, accesați și analizați datele financiare din Ramp
+    ru: Поиск, доступ и анализ ваших финансовых данных в Ramp
+    th: ค้นหา เข้าถึง และวิเคราะห์ข้อมูลการเงิน Ramp ของคุณ
+    tr: Ramp finansal verilerinizde arama yapın, erişin ve analiz edin
+    uk: Шукайте, переглядайте та аналізуйте свої фінансові дані Ramp
+    vi: Tìm kiếm, truy cập và phân tích dữ liệu tài chính Ramp của bạn
   author: Ramp
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1472,6 +2786,24 @@
   description:
     en: Real time web, mobile app, and market data
     cn: 实时网页、移动应用和市场数据
+    cs: Data o webu, mobilních aplikacích a trhu v reálném čase
+    de: Web-, Mobile-App- und Marktdaten in Echtzeit
+    es: Datos web, de apps móviles y de mercado en tiempo real
+    fr: Données web, applications mobiles et marché en temps réel
+    id: Data web, aplikasi seluler, dan pasar secara real-time
+    it: Dati in tempo reale su web, app mobile e mercato
+    ja: ウェブ、モバイルアプリ、市場のリアルタイムデータ
+    ko: 실시간 웹, 모바일 앱, 시장 데이터
+    pl: Dane o stronach, aplikacjach mobilnych i rynku w czasie rzeczywistym
+    pt: Dados de web, apps móveis e mercado em tempo real
+    pt-br: Dados de web, apps móveis e mercado em tempo real
+    pt-pt: Dados de web, aplicações móveis e mercado em tempo real
+    ro: Date în timp real despre web, aplicații mobile și piață
+    ru: Данные о вебе, мобильных приложениях и рынке в реальном времени
+    th: ข้อมูลเว็บ แอปมือถือ และตลาดแบบเรียลไทม์
+    tr: Gerçek zamanlı web, mobil uygulama ve pazar verileri
+    uk: Дані про веб, мобільні застосунки та ринок у реальному часі
+    vi: Dữ liệu web, ứng dụng di động và thị trường theo thời gian thực
   author: Similarweb
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1491,6 +2823,24 @@
   description:
     en: Send messages, create canvases, and fetch Slack data
     cn: 发送消息、创建画布并获取 Slack 数据
+    cs: Odesílání zpráv, vytváření canvasů a načítání dat ze Slack
+    de: Nachrichten senden, Canvases erstellen und Slack-Daten abrufen
+    es: Envía mensajes, crea canvas y obtén datos de Slack
+    fr: Envoyez des messages, créez des canvas et récupérez des données Slack
+    id: Kirim pesan, buat canvas, dan ambil data Slack
+    it: Invia messaggi, crea canvas e recupera dati da Slack
+    ja: Slack でメッセージの送信、canvas の作成、データの取得
+    ko: 메시지를 보내고, 캔버스를 만들고, Slack 데이터를 가져옵니다
+    pl: Wysyłanie wiadomości, tworzenie canvas i pobieranie danych ze Slack
+    pt: Envie mensagens, crie canvases e obtenha dados do Slack
+    pt-br: Envie mensagens, crie canvases e obtenha dados do Slack
+    pt-pt: Enviar mensagens, criar canvas e obter dados do Slack
+    ro: Trimiteți mesaje, creați canvas-uri și preluați date din Slack
+    ru: Отправка сообщений, создание canvas и получение данных Slack
+    th: ส่งข้อความ สร้าง canvas และดึงข้อมูลจาก Slack
+    tr: Mesaj gönderin, canvas oluşturun ve Slack verilerini getirin
+    uk: Надсилайте повідомлення, створюйте canvas і отримуйте дані Slack
+    vi: Gửi tin nhắn, tạo canvas và lấy dữ liệu Slack
   author: Slack
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1510,6 +2860,24 @@
   description:
     en: Search and manage transaction, merchant, and payment data
     cn: 搜索和管理交易、商户和支付数据
+    cs: Vyhledávání a správa dat o transakcích, obchodnících a platbách
+    de: Transaktions-, Händler- und Zahlungsdaten durchsuchen und verwalten
+    es: Busca y gestiona datos de transacciones, comercios y pagos
+    fr: Recherchez et gérez les données de transactions, de commerçants et de paiements
+    id: Cari dan kelola data transaksi, merchant, dan pembayaran
+    it: Cerca e gestisci dati su transazioni, esercenti e pagamenti
+    ja: 取引、加盟店、決済のデータを検索して管理
+    ko: 거래, 가맹점, 결제 데이터를 검색하고 관리합니다
+    pl: Wyszukiwanie i zarządzanie danymi o transakcjach, sprzedawcach i płatnościach
+    pt: Busque e gerencie dados de transações, comerciantes e pagamentos
+    pt-br: Busque e gerencie dados de transações, comerciantes e pagamentos
+    pt-pt: Pesquisar e gerir dados de transações, comerciantes e pagamentos
+    ro: Căutați și gestionați date despre tranzacții, comercianți și plăți
+    ru: Поиск и управление данными о транзакциях, продавцах и платежах
+    th: ค้นหาและจัดการข้อมูลธุรกรรม ร้านค้า และการชำระเงิน
+    tr: İşlem, satıcı ve ödeme verilerini arayın ve yönetin
+    uk: Шукайте дані про транзакції, продавців і платежі та керуйте ними
+    vi: Tìm kiếm và quản lý dữ liệu giao dịch, người bán và thanh toán
   author: Square
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1529,6 +2897,24 @@
   description:
     en: Payment processing and financial infrastructure tools
     cn: 支付处理和金融基础设施工具
+    cs: Nástroje pro zpracování plateb a finanční infrastrukturu
+    de: Tools für Zahlungsabwicklung und Finanzinfrastruktur
+    es: Herramientas de procesamiento de pagos e infraestructura financiera
+    fr: Outils de traitement des paiements et d'infrastructure financière
+    id: Tool pemrosesan pembayaran dan infrastruktur keuangan
+    it: Strumenti per l'elaborazione dei pagamenti e l'infrastruttura finanziaria
+    ja: 決済処理と金融インフラのツール
+    ko: 결제 처리 및 금융 인프라 도구
+    pl: Narzędzia do obsługi płatności i infrastruktury finansowej
+    pt: Ferramentas de processamento de pagamentos e infraestrutura financeira
+    pt-br: Ferramentas de processamento de pagamentos e infraestrutura financeira
+    pt-pt: Ferramentas de processamento de pagamentos e infraestrutura financeira
+    ro: Instrumente de procesare a plăților și infrastructură financiară
+    ru: Инструменты приёма платежей и финансовой инфраструктуры
+    th: เครื่องมือประมวลผลการชำระเงินและโครงสร้างพื้นฐานทางการเงิน
+    tr: Ödeme işleme ve finansal altyapı araçları
+    uk: Інструменти обробки платежів і фінансової інфраструктури
+    vi: Công cụ xử lý thanh toán và hạ tầng tài chính
   author: Stripe
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1548,6 +2934,24 @@
   description:
     en: Find your ideal hotel at the best price
     cn: 以最优价格找到您理想的酒店
+    cs: Najděte svůj ideální hotel za nejlepší cenu
+    de: Das ideale Hotel zum besten Preis finden
+    es: Encuentra tu hotel ideal al mejor precio
+    fr: Trouvez votre hôtel idéal au meilleur prix
+    id: Temukan hotel ideal Anda dengan harga terbaik
+    it: Trova il tuo hotel ideale al miglior prezzo
+    ja: 理想のホテルを最適な価格で検索
+    ko: 최적의 가격으로 원하는 호텔을 찾습니다
+    pl: Znajdź idealny hotel w najlepszej cenie
+    pt: Encontre o hotel ideal pelo melhor preço
+    pt-br: Encontre o hotel ideal pelo melhor preço
+    pt-pt: Encontra o teu hotel ideal ao melhor preço
+    ro: Găsiți hotelul ideal la cel mai bun preț
+    ru: Найдите идеальный отель по лучшей цене
+    th: ค้นหาโรงแรมในฝันของคุณในราคาที่ดีที่สุด
+    tr: İdeal otelinizi en iyi fiyata bulun
+    uk: Знайдіть ідеальний готель за найкращою ціною
+    vi: Tìm khách sạn lý tưởng với giá tốt nhất
   author: Trivago
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1567,6 +2971,24 @@
   description:
     en: Search and explore skill-building resources
     cn: 搜索和探索技能培养资源
+    cs: Vyhledávejte a objevujte zdroje pro rozvoj dovedností
+    de: Ressourcen zum Kompetenzaufbau suchen und erkunden
+    es: Busca y explora recursos para desarrollar competencias
+    fr: Recherchez et explorez des ressources de développement des compétences
+    id: Cari dan jelajahi sumber belajar untuk mengasah keterampilan
+    it: Cerca ed esplora risorse per sviluppare competenze
+    ja: スキル習得のための学習リソースを検索して探索
+    ko: 역량 강화 학습 자료를 검색하고 탐색합니다
+    pl: Wyszukiwanie i przeglądanie materiałów rozwijających umiejętności
+    pt: Busque e explore recursos de desenvolvimento de competências
+    pt-br: Busque e explore recursos de desenvolvimento de competências
+    pt-pt: Pesquisar e explorar recursos de desenvolvimento de competências
+    ro: Căutați și explorați resurse de dezvoltare a competențelor
+    ru: Поиск и изучение материалов для развития навыков
+    th: ค้นหาและสำรวจแหล่งเรียนรู้เพื่อเสริมทักษะ
+    tr: Beceri geliştirme kaynaklarını arayın ve keşfedin
+    uk: Шукайте та досліджуйте навчальні ресурси для розвитку навичок
+    vi: Tìm và khám phá tài nguyên nâng cao kỹ năng
   author: Udemy Business
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1586,6 +3008,24 @@
   description:
     en: Manage Webflow CMS, pages, assets and sites
     cn: 管理 Webflow CMS、页面、资产和网站
+    cs: Správa CMS, stránek, assetů a webů ve Webflow
+    de: Webflow-CMS, Seiten, Assets und Websites verwalten
+    es: Gestiona el CMS, las páginas, los recursos y los sitios de Webflow
+    fr: Gérez le CMS, les pages, les ressources et les sites Webflow
+    id: Kelola CMS, halaman, aset, dan situs Webflow
+    it: Gestisci CMS, pagine, asset e siti Webflow
+    ja: Webflow の CMS、ページ、アセット、サイトを管理
+    ko: Webflow CMS, 페이지, 에셋, 사이트를 관리합니다
+    pl: Zarządzanie CMS, stronami, zasobami i witrynami Webflow
+    pt: Gerencie o CMS, as páginas, os assets e os sites do Webflow
+    pt-br: Gerencie o CMS, as páginas, os assets e os sites do Webflow
+    pt-pt: Gerir o CMS, páginas, recursos e sites do Webflow
+    ro: Gestionați CMS-ul, paginile, resursele și site-urile Webflow
+    ru: Управление CMS, страницами, ассетами и сайтами Webflow
+    th: จัดการ CMS, หน้าเว็บ, asset และเว็บไซต์ของ Webflow
+    tr: Webflow CMS, sayfa, varlık ve sitelerini yönetin
+    uk: Керуйте Webflow CMS, сторінками, ресурсами та сайтами
+    vi: Quản lý CMS, trang, tài nguyên và website Webflow
   author: Webflow
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1605,6 +3045,24 @@
   description:
     en: Manage and build sites and apps on Wix
     cn: 在 Wix 上管理和构建网站和应用
+    cs: Správa a tvorba webů a aplikací na Wix
+    de: Websites und Apps auf Wix verwalten und bauen
+    es: Gestiona y crea sitios y apps en Wix
+    fr: Gérez et créez des sites et des applications sur Wix
+    id: Kelola dan bangun situs serta aplikasi di Wix
+    it: Gestisci e crea siti e app su Wix
+    ja: Wix のサイトとアプリを管理・構築
+    ko: Wix에서 사이트와 앱을 관리하고 구축합니다
+    pl: Zarządzanie stronami i aplikacjami w Wix oraz ich tworzenie
+    pt: Gerencie e crie sites e apps no Wix
+    pt-br: Gerencie e crie sites e apps no Wix
+    pt-pt: Gerir e criar sites e aplicações no Wix
+    ro: Gestionați și construiți site-uri și aplicații pe Wix
+    ru: Управление и создание сайтов и приложений на Wix
+    th: จัดการและสร้างเว็บไซต์และแอปบน Wix
+    tr: Wix'te siteler ve uygulamalar yönetin ve geliştirin
+    uk: Керуйте сайтами й застосунками на Wix та створюйте їх
+    vi: Quản lý và xây dựng website, ứng dụng trên Wix
   author: Wix
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1624,6 +3082,24 @@
   description:
     en: Secure AI access to manage your WordPress.com sites
     cn: 安全 AI 访问以管理您的 WordPress.com 网站
+    cs: Zabezpečený přístup AI ke správě vašich webů na WordPress.com
+    de: Sicherer KI-Zugriff zur Verwaltung der eigenen WordPress.com-Websites
+    es: Acceso seguro con IA para gestionar tus sitios de WordPress.com
+    fr: Accès IA sécurisé pour gérer vos sites WordPress.com
+    id: Akses AI yang aman untuk mengelola situs WordPress.com Anda
+    it: Accesso sicuro dell'IA per gestire i tuoi siti WordPress.com
+    ja: WordPress.com サイトを管理するための安全な AI アクセス
+    ko: WordPress.com 사이트를 관리할 수 있는 안전한 AI 액세스
+    pl: Bezpieczny dostęp AI do zarządzania Twoimi stronami WordPress.com
+    pt: Acesso seguro por IA para gerenciar seus sites no WordPress.com
+    pt-br: Acesso seguro por IA para gerenciar seus sites no WordPress.com
+    pt-pt: Acesso seguro com IA para gerir os teus sites WordPress.com
+    ro: Acces securizat cu AI pentru gestionarea site-urilor WordPress.com
+    ru: Безопасный доступ ИИ к управлению вашими сайтами WordPress.com
+    th: การเข้าถึงด้วย AI อย่างปลอดภัยเพื่อจัดการเว็บไซต์ WordPress.com ของคุณ
+    tr: WordPress.com sitelerinizi yönetmek için güvenli yapay zekâ erişimi
+    uk: Безпечний доступ ШІ для керування вашими сайтами WordPress.com
+    vi: Cho AI truy cập an toàn để quản lý website WordPress.com của bạn
   author: WordPress.com
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1643,6 +3119,24 @@
   description:
     en: Enrich contacts & accounts with GTM intelligence
     cn: 通过 GTM 情报丰富联系人和账户
+    cs: Obohacujte kontakty a účty o GTM poznatky
+    de: Kontakte und Accounts mit GTM-Informationen anreichern
+    es: Enriquece contactos y cuentas con inteligencia GTM
+    fr: Enrichissez contacts et comptes avec l'intelligence GTM
+    id: Perkaya data kontak & akun dengan intelijen GTM
+    it: Arricchisci contatti e account con l'intelligence GTM
+    ja: GTM インテリジェンスで連絡先とアカウントの情報を拡充
+    ko: GTM 인텔리전스로 연락처와 거래처 정보를 보강합니다
+    pl: Wzbogacanie kontaktów i kont o dane GTM
+    pt: Enriqueça contatos e contas com inteligência de GTM
+    pt-br: Enriqueça contatos e contas com inteligência de GTM
+    pt-pt: Enriquecer contactos e contas com inteligência GTM
+    ro: Îmbogățiți contactele și conturile cu informații GTM
+    ru: Обогащение контактов и аккаунтов данными GTM-аналитики
+    th: เสริมข้อมูลผู้ติดต่อและบัญชีลูกค้าด้วยข้อมูลเชิงลึกด้าน GTM
+    tr: GTM istihbaratıyla kişi ve hesap bilgilerini zenginleştirin
+    uk: Збагачуйте контакти та акаунти GTM-аналітикою
+    vi: Làm giàu dữ liệu liên hệ và tài khoản bằng thông tin GTM
   author: ZoomInfo
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1662,6 +3156,24 @@
   description:
     en: Record screen and collect automatic context for issues
     cn: 录制屏幕并自动收集问题上下文
+    cs: Nahrávejte obrazovku a automaticky sbírejte kontext k issues
+    de: Bildschirm aufzeichnen und automatisch Kontext zu Issues erfassen
+    es: Graba la pantalla y recopila contexto automático para las incidencias
+    fr: Enregistrez l'écran et collectez automatiquement le contexte des problèmes
+    id: Rekam layar dan kumpulkan konteks otomatis untuk issue
+    it: Registra lo schermo e raccogli automaticamente il contesto per le issue
+    ja: 画面を録画し、issue 用のコンテキストを自動収集
+    ko: 화면을 녹화하고 이슈용 컨텍스트를 자동으로 수집합니다
+    pl: Nagrywanie ekranu i automatyczne zbieranie kontekstu do zgłoszeń
+    pt: Grave a tela e colete contexto automático para issues
+    pt-br: Grave a tela e colete contexto automático para issues
+    pt-pt: Gravar o ecrã e recolher automaticamente contexto para issues
+    ro: Înregistrați ecranul și colectați automat context pentru issue-uri
+    ru: Запись экрана и автоматический сбор контекста по проблемам
+    th: บันทึกหน้าจอและเก็บ context ของปัญหาโดยอัตโนมัติ
+    tr: Ekranı kaydedin ve sorunlar için bağlamı otomatik toplayın
+    uk: Записуйте екран і автоматично збирайте контекст для звітів про проблеми
+    vi: Quay màn hình và tự động thu thập ngữ cảnh cho issue
   author: Jam
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1681,6 +3193,24 @@
   description:
     en: Search, query, and debug errors intelligently
     cn: 智能搜索、查询和调试错误
+    cs: Inteligentní vyhledávání, dotazování a ladění chyb
+    de: Fehler intelligent durchsuchen, abfragen und debuggen
+    es: Busca, consulta y depura errores de forma inteligente
+    fr: Recherchez, interrogez et déboguez les erreurs intelligemment
+    id: Cari, kueri, dan debug error secara cerdas
+    it: Cerca, interroga ed esegui il debug degli errori in modo intelligente
+    ja: エラーをインテリジェントに検索、照会、デバッグ
+    ko: 오류를 지능적으로 검색, 조회, 디버깅합니다
+    pl: Inteligentne wyszukiwanie, odpytywanie i debugowanie błędów
+    pt: Busque, consulte e depure erros de forma inteligente
+    pt-br: Busque, consulte e depure erros de forma inteligente
+    pt-pt: Pesquisar, consultar e depurar erros de forma inteligente
+    ro: Căutați, interogați și depanați erorile în mod inteligent
+    ru: Умный поиск, запросы и отладка ошибок
+    th: ค้นหา query และดีบักข้อผิดพลาดอย่างชาญฉลาด
+    tr: Hataları akıllıca arayın, sorgulayın ve ayıklayın
+    uk: Розумний пошук, запити та налагодження помилок
+    vi: Tìm kiếm, truy vấn và gỡ lỗi một cách thông minh
   author: Sentry
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1700,6 +3230,24 @@
   description:
     en: Access business data from hundreds of sources
     cn: 从数百个来源访问业务数据
+    cs: Přístup k obchodním datům ze stovek zdrojů
+    de: Auf Geschäftsdaten aus Hunderten von Quellen zugreifen
+    es: Accede a datos empresariales de cientos de fuentes
+    fr: Accédez à des données métier issues de centaines de sources
+    id: Akses data bisnis dari ratusan sumber
+    it: Accedi a dati aziendali da centinaia di fonti
+    ja: 数百のソースから業務データにアクセス
+    ko: 수백 개 소스의 비즈니스 데이터에 접근합니다
+    pl: Dostęp do danych biznesowych z setek źródeł
+    pt: Acesse dados de negócios de centenas de fontes
+    pt-br: Acesse dados de negócios de centenas de fontes
+    pt-pt: Aceder a dados empresariais de centenas de fontes
+    ro: Accesați date de business din sute de surse
+    ru: Доступ к бизнес-данным из сотен источников
+    th: เข้าถึงข้อมูลธุรกิจจากแหล่งข้อมูลหลายร้อยแหล่ง
+    tr: Yüzlerce kaynaktan iş verilerine erişin
+    uk: Доступ до бізнес-даних із сотень джерел
+    vi: Truy cập dữ liệu kinh doanh từ hàng trăm nguồn
   author: Coupler.io
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1719,6 +3267,24 @@
   description:
     en: Find active tech jobs on Dice
     cn: 在 Dice 上查找活跃的技术职位
+    cs: Najděte aktuální pracovní nabídky v IT na Dice
+    de: Aktive Tech-Jobs auf Dice finden
+    es: Encuentra empleos tecnológicos activos en Dice
+    fr: Trouvez des offres d'emploi tech actives sur Dice
+    id: Temukan lowongan teknologi yang aktif di Dice
+    it: Trova offerte di lavoro attive nel settore tech su Dice
+    ja: Dice で募集中の IT 求人を検索
+    ko: Dice에서 채용 중인 기술직을 찾습니다
+    pl: Znajdź aktualne oferty pracy w IT na Dice
+    pt: Encontre vagas de tecnologia ativas no Dice
+    pt-br: Encontre vagas de tecnologia ativas no Dice
+    pt-pt: Encontrar empregos ativos na área tecnológica no Dice
+    ro: Găsiți joburi active în tehnologie pe Dice
+    ru: Поиск активных IT-вакансий на Dice
+    th: ค้นหางานสายเทคที่เปิดรับอยู่บน Dice
+    tr: Dice'ta güncel teknoloji iş ilanlarını bulun
+    uk: Знаходьте актуальні вакансії в IT на Dice
+    vi: Tìm việc làm công nghệ đang tuyển trên Dice
   author: Dice
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1738,6 +3304,24 @@
   description:
     en: Query and explore observability data and SLOs
     cn: 查询和探索可观测性数据和 SLO
+    cs: Dotazování a zkoumání dat observability a SLO
+    de: Observability-Daten und SLOs abfragen und erkunden
+    es: Consulta y explora datos de observabilidad y SLO
+    fr: Interrogez et explorez les données d'observabilité et les SLO
+    id: Kueri dan jelajahi data observabilitas serta SLO
+    it: Interroga ed esplora dati di osservabilità e SLO
+    ja: オブザーバビリティデータと SLO を照会して探索
+    ko: 관측성 데이터와 SLO를 조회하고 탐색합니다
+    pl: Odpytywanie i eksploracja danych observability i SLO
+    pt: Consulte e explore dados de observabilidade e SLOs
+    pt-br: Consulte e explore dados de observabilidade e SLOs
+    pt-pt: Consultar e explorar dados de observabilidade e SLO
+    ro: Interogați și explorați date de observabilitate și SLO-uri
+    ru: Запросы и изучение данных наблюдаемости и SLO
+    th: query และสำรวจข้อมูล observability และ SLO
+    tr: Gözlemlenebilirlik verilerini ve SLO'ları sorgulayıp keşfedin
+    uk: Запитуйте та досліджуйте дані спостережуваності й SLO
+    vi: Truy vấn và khám phá dữ liệu quan sát hệ thống và SLO
   author: Honeycomb
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1757,6 +3341,24 @@
   description:
     en: Search your context lake and safely run actions
     cn: 搜索您的上下文湖并安全运行操作
+    cs: Prohledávejte svůj context lake a bezpečně spouštějte akce
+    de: Den Context Lake durchsuchen und Aktionen sicher ausführen
+    es: Busca en tu lago de contexto y ejecuta acciones de forma segura
+    fr: Interrogez votre context lake et exécutez des actions en toute sécurité
+    id: Cari di context lake Anda dan jalankan aksi dengan aman
+    it: Cerca nel tuo context lake ed esegui azioni in sicurezza
+    ja: コンテキストレイクを検索し、安全にアクションを実行
+    ko: 컨텍스트 레이크를 검색하고 작업을 안전하게 실행합니다
+    pl: Przeszukuj swoje jezioro kontekstu i bezpiecznie uruchamiaj akcje
+    pt: Pesquise seu context lake e execute ações com segurança
+    pt-br: Pesquise seu context lake e execute ações com segurança
+    pt-pt: Pesquisar o teu context lake e executar ações em segurança
+    ro: Căutați în context lake și executați acțiuni în siguranță
+    ru: Поиск по озеру контекста и безопасный запуск действий
+    th: ค้นหา context lake ของคุณและรัน action อย่างปลอดภัย
+    tr: Bağlam gölünüzde arama yapın ve eylemleri güvenle çalıştırın
+    uk: Шукайте у своєму context lake та безпечно виконуйте дії
+    vi: Tìm kiếm trong context lake của bạn và chạy hành động một cách an toàn
   author: Port IO
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1776,6 +3378,24 @@
   description:
     en: Research nonprofits and funders using Candid's data
     cn: 使用 Candid 数据研究非营利组织和资助者
+    cs: Prověřujte neziskové organizace a dárce pomocí dat Candid
+    de: Mit Candid-Daten zu gemeinnützigen Organisationen und Förderern recherchieren
+    es: Investiga organizaciones sin ánimo de lucro y financiadores con los datos de Candid
+    fr: Étudiez les organisations à but non lucratif et les bailleurs de fonds avec les données de Candid
+    id: Riset organisasi nirlaba dan pemberi dana menggunakan data Candid
+    it: Fai ricerche su organizzazioni non profit e finanziatori con i dati di Candid
+    ja: Candid のデータで非営利団体と資金提供者を調査
+    ko: Candid 데이터로 비영리단체와 자금 제공자를 조사합니다
+    pl: Badanie organizacji non-profit i grantodawców na danych Candid
+    pt: Pesquise organizações sem fins lucrativos e financiadores com os dados da Candid
+    pt-br: Pesquise organizações sem fins lucrativos e financiadores com os dados da Candid
+    pt-pt: Investigar organizações sem fins lucrativos e financiadores com dados da Candid
+    ro: Cercetați organizații nonprofit și finanțatori cu datele Candid
+    ru: Изучение НКО и грантодателей по данным Candid
+    th: ค้นคว้าองค์กรไม่แสวงกำไรและผู้ให้ทุนด้วยข้อมูลของ Candid
+    tr: Candid verileriyle kâr amacı gütmeyen kuruluşları ve fon sağlayıcıları araştırın
+    uk: Досліджуйте неприбуткові організації та донорів за даними Candid
+    vi: Nghiên cứu tổ chức phi lợi nhuận và nhà tài trợ bằng dữ liệu của Candid
   author: Candid
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1795,6 +3415,24 @@
   description:
     en: Drug target discovery and prioritisation platform
     cn: 药物靶点发现和优先级排序平台
+    cs: Platforma pro objevování a prioritizaci lékových cílů
+    de: Plattform zur Entdeckung und Priorisierung von Wirkstoff-Targets
+    es: Plataforma de descubrimiento y priorización de dianas farmacológicas
+    fr: Plateforme de découverte et de priorisation de cibles médicamenteuses
+    id: Platform penemuan dan prioritisasi target obat
+    it: Piattaforma per la scoperta e la prioritizzazione di target farmacologici
+    ja: 創薬標的の探索と優先順位付けのプラットフォーム
+    ko: 신약 표적 발굴 및 우선순위 지정 플랫폼
+    pl: Platforma do odkrywania i priorytetyzacji celów dla leków
+    pt: Plataforma de descoberta e priorização de alvos de fármacos
+    pt-br: Plataforma de descoberta e priorização de alvos de fármacos
+    pt-pt: Plataforma de descoberta e priorização de alvos de fármacos
+    ro: Platformă de descoperire și prioritizare a țintelor terapeutice
+    ru: Платформа поиска и приоритизации лекарственных мишеней
+    th: แพลตฟอร์มค้นพบและจัดลำดับความสำคัญของเป้าหมายยา
+    tr: İlaç hedefi keşfi ve önceliklendirme platformu
+    uk: Платформа пошуку та пріоритизації лікарських мішеней
+    vi: Nền tảng khám phá và xếp ưu tiên đích thuốc
   author: Open Targets
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1814,6 +3452,24 @@
   description:
     en: Search and metadata tools for Synapse scientific data
     cn: Synapse 科学数据的搜索和元数据工具
+    cs: Nástroje pro vyhledávání a metadata vědeckých dat v Synapse
+    de: Such- und Metadaten-Tools für wissenschaftliche Daten in Synapse
+    es: Herramientas de búsqueda y metadatos para datos científicos de Synapse
+    fr: Outils de recherche et de métadonnées pour les données scientifiques Synapse
+    id: Tool pencarian dan metadata untuk data ilmiah Synapse
+    it: Strumenti di ricerca e metadati per i dati scientifici di Synapse
+    ja: Synapse の科学データ向けの検索・メタデータツール
+    ko: Synapse 과학 데이터를 위한 검색 및 메타데이터 도구
+    pl: Narzędzia wyszukiwania i metadanych dla danych naukowych Synapse
+    pt: Ferramentas de busca e metadados para dados científicos do Synapse
+    pt-br: Ferramentas de busca e metadados para dados científicos do Synapse
+    pt-pt: Ferramentas de pesquisa e metadados para dados científicos do Synapse
+    ro: Instrumente de căutare și metadate pentru datele științifice Synapse
+    ru: Инструменты поиска и метаданных для научных данных Synapse
+    th: เครื่องมือค้นหาและเมทาดาทาสำหรับข้อมูลวิทยาศาสตร์ของ Synapse
+    tr: Synapse bilimsel verileri için arama ve meta veri araçları
+    uk: Інструменти пошуку та метаданих для наукових даних Synapse
+    vi: Công cụ tìm kiếm và metadata cho dữ liệu khoa học Synapse
   author: Synapse.org
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1833,6 +3489,24 @@
   description:
     en: Interact with your Chronograph data directly in Claude
     cn: 在 Claude 中直接与您的 Chronograph 数据交互
+    cs: Pracujte se svými daty z Chronograph přímo v Claude
+    de: Direkt in Claude mit den eigenen Chronograph-Daten arbeiten
+    es: Interactúa con tus datos de Chronograph directamente en Claude
+    fr: Interagissez avec vos données Chronograph directement dans Claude
+    id: Berinteraksi dengan data Chronograph Anda langsung di Claude
+    it: Interagisci con i tuoi dati Chronograph direttamente in Claude
+    ja: Claude 内で Chronograph のデータを直接操作
+    ko: Claude에서 바로 Chronograph 데이터를 다룹니다
+    pl: Praca z danymi Chronograph bezpośrednio w Claude
+    pt: Interaja com seus dados do Chronograph diretamente no Claude
+    pt-br: Interaja com seus dados do Chronograph diretamente no Claude
+    pt-pt: Interage com os teus dados do Chronograph diretamente no Claude
+    ro: Interacționați cu datele Chronograph direct în Claude
+    ru: Работа с вашими данными Chronograph прямо в Claude
+    th: โต้ตอบกับข้อมูล Chronograph ของคุณได้โดยตรงใน Claude
+    tr: Chronograph verilerinizle doğrudan Claude'da etkileşin
+    uk: Взаємодійте зі своїми даними Chronograph прямо в Claude
+    vi: Tương tác với dữ liệu Chronograph của bạn ngay trong Claude
   author: Chronograph
   avatar: https://avatars.githubusercontent.com/u/123000460
   installation:
@@ -1853,6 +3527,24 @@
   description:
     en: Image Understanding & Web Search MCP provided by MiniMax — Web search and image understanding for developers
     cn: MiniMax 提供的图像理解和网络搜索 MCP — 为开发者提供的网络搜索和图像理解
+    cs: MCP pro porozumění obrázkům a webové vyhledávání od MiniMax — webové vyhledávání a porozumění obrázkům pro vývojáře
+    de: MCP für Bildverständnis und Websuche von MiniMax – Websuche und Bildverständnis für Entwickler
+    es: "MCP de comprensión de imágenes y búsqueda web de MiniMax: búsqueda web y comprensión de imágenes para desarrolladores"
+    fr: MCP de compréhension d'images et de recherche web fourni par MiniMax — recherche web et compréhension d'images pour les développeurs
+    id: MCP Image Understanding & Web Search dari MiniMax — Pencarian web dan pemahaman gambar untuk developer
+    it: "MCP di comprensione delle immagini e ricerca web fornito da MiniMax: ricerca web e comprensione delle immagini per sviluppatori"
+    ja: MiniMax が提供する画像理解と Web 検索の MCP。開発者向けの Web 検索と画像理解
+    ko: MiniMax가 제공하는 이미지 이해 및 웹 검색 MCP — 개발자를 위한 웹 검색과 이미지 이해
+    pl: MCP do rozumienia obrazów i wyszukiwania w sieci od MiniMax — wyszukiwanie i analiza obrazów dla deweloperów
+    pt: "MCP de compreensão de imagens e busca na web fornecido pela MiniMax: busca na web e compreensão de imagens para desenvolvedores"
+    pt-br: "MCP de compreensão de imagens e busca na web fornecido pela MiniMax: busca na web e compreensão de imagens para desenvolvedores"
+    pt-pt: MCP de compreensão de imagens e pesquisa web fornecido pela MiniMax — pesquisa web e compreensão de imagens para programadores
+    ro: MCP pentru înțelegerea imaginilor și căutare web oferit de MiniMax — căutare web și înțelegerea imaginilor pentru dezvoltatori
+    ru: MCP для понимания изображений и веб-поиска от MiniMax — веб-поиск и анализ изображений для разработчиков
+    th: MCP สำหรับทำความเข้าใจภาพและค้นเว็บจาก MiniMax — การค้นเว็บและการเข้าใจภาพสำหรับนักพัฒนา
+    tr: "MiniMax tarafından sunulan Görüntü Anlama ve Web Arama MCP'si: geliştiriciler için web araması ve görüntü anlama"
+    uk: MCP для розуміння зображень і вебпошуку від MiniMax — вебпошук і розуміння зображень для розробників
+    vi: MCP hiểu hình ảnh và tìm kiếm web do MiniMax cung cấp — Tìm kiếm web và phân tích ảnh cho lập trình viên
   author: MiniMax
   avatar: https://mintcdn.com/minimax-zh/5Q2zihEIHZrfAlAY/logo/light.svg?fit=max&auto=format&n=5Q2zihEIHZrfAlAY&q=85&s=dd237feebaeeadf61295efcd239ef00a
   path: /
@@ -1880,6 +3572,24 @@
   description:
     en: Vision Understanding MCP provided by z.ai — Image analysis and video understanding capabilities
     cn: z.ai 提供的视觉理解 MCP — 图像分析和视频理解能力
+    cs: MCP pro porozumění obrazu od z.ai — analýza obrázků a porozumění videu
+    de: MCP für visuelles Verständnis von z.ai – Funktionen zur Bildanalyse und zum Videoverständnis
+    es: "MCP de comprensión visual de z.ai: análisis de imágenes y comprensión de vídeo"
+    fr: MCP de compréhension visuelle fourni par z.ai — analyse d'images et compréhension de vidéos
+    id: MCP Vision Understanding dari z.ai — Kemampuan analisis gambar dan pemahaman video
+    it: "MCP di comprensione visiva fornito da z.ai: funzionalità di analisi delle immagini e comprensione dei video"
+    ja: z.ai が提供する視覚理解 MCP。画像解析と動画理解の機能
+    ko: z.ai가 제공하는 비전 이해 MCP — 이미지 분석 및 영상 이해 기능
+    pl: MCP do rozumienia obrazu od z.ai — analiza obrazów i rozumienie wideo
+    pt: "MCP de compreensão visual fornecido pela z.ai: recursos de análise de imagens e compreensão de vídeos"
+    pt-br: "MCP de compreensão visual fornecido pela z.ai: recursos de análise de imagens e compreensão de vídeos"
+    pt-pt: MCP de compreensão visual fornecido pela z.ai — capacidades de análise de imagens e compreensão de vídeo
+    ro: MCP pentru înțelegere vizuală oferit de z.ai — capabilități de analiză a imaginilor și înțelegere video
+    ru: MCP визуального понимания от z.ai — анализ изображений и понимание видео
+    th: MCP สำหรับความเข้าใจด้านภาพจาก z.ai — ความสามารถวิเคราะห์รูปภาพและเข้าใจวิดีโอ
+    tr: "z.ai tarafından sunulan Görsel Anlama MCP'si: görüntü analizi ve video anlama yetenekleri"
+    uk: MCP для візуального розуміння від z.ai — можливості аналізу зображень і розуміння відео
+    vi: MCP hiểu hình ảnh do z.ai cung cấp — Khả năng phân tích ảnh và hiểu video
   author: z.ai
   avatar: https://cdn.bigmodel.cn/static/logo/dark.svg
   path: /
@@ -1907,6 +3617,24 @@
   description:
     en: Web Search MCP provided by z.ai — Real-time web search for news, stock prices, weather, and more
     cn: z.ai 提供的网络搜索 MCP — 用于新闻、股票价格、天气的实时网络搜索等
+    cs: MCP pro webové vyhledávání od z.ai — webové vyhledávání zpráv, cen akcií, počasí a dalšího v reálném čase
+    de: Websuche-MCP von z.ai – Echtzeit-Websuche für Nachrichten, Aktienkurse, Wetter und mehr
+    es: "MCP de búsqueda web de z.ai: búsqueda en tiempo real de noticias, cotizaciones, el tiempo y más"
+    fr: MCP de recherche web fourni par z.ai — recherche web en temps réel pour l'actualité, les cours boursiers, la météo et plus
+    id: MCP Web Search dari z.ai — Pencarian web real-time untuk berita, harga saham, cuaca, dan lainnya
+    it: "MCP di ricerca web fornito da z.ai: ricerca web in tempo reale per notizie, quotazioni azionarie, meteo e altro"
+    ja: z.ai が提供する Web 検索 MCP。ニュース、株価、天気などのリアルタイム Web 検索
+    ko: z.ai가 제공하는 웹 검색 MCP — 뉴스, 주가, 날씨 등을 위한 실시간 웹 검색
+    pl: MCP do wyszukiwania w sieci od z.ai — wiadomości, kursy akcji, pogoda i więcej w czasie rzeczywistym
+    pt: "MCP de busca na web fornecido pela z.ai: busca em tempo real de notícias, cotações de ações, clima e mais"
+    pt-br: "MCP de busca na web fornecido pela z.ai: busca em tempo real de notícias, cotações de ações, clima e mais"
+    pt-pt: MCP de pesquisa web fornecido pela z.ai — pesquisa web em tempo real de notícias, cotações de ações, meteorologia e muito mais
+    ro: MCP de căutare web oferit de z.ai — căutare web în timp real pentru știri, cotații bursiere, vreme și altele
+    ru: "MCP веб-поиска от z.ai — поиск в реальном времени: новости, котировки акций, погода и другое"
+    th: MCP ค้นเว็บจาก z.ai — ค้นเว็บแบบเรียลไทม์สำหรับข่าว ราคาหุ้น สภาพอากาศ และอื่นๆ
+    tr: "z.ai tarafından sunulan Web Arama MCP'si: haberler, hisse fiyatları, hava durumu ve daha fazlası için gerçek zamanlı web araması"
+    uk: MCP вебпошуку від z.ai — пошук новин, котирувань акцій, погоди тощо в реальному часі
+    vi: MCP tìm kiếm web do z.ai cung cấp — Tìm kiếm web thời gian thực cho tin tức, giá cổ phiếu, thời tiết và hơn thế
   author: z.ai
   avatar: https://cdn.bigmodel.cn/static/logo/dark.svg
   path: /
@@ -1930,6 +3658,24 @@
   description:
     en: Webpage Reading MCP provided by z.ai — Used to extract complete webpage content and structured data
     cn: z.ai 提供的网页阅读 MCP — 用于提取完整的网页内容和结构化数据
+    cs: MCP pro čtení webových stránek od z.ai — slouží k extrakci kompletního obsahu stránek a strukturovaných dat
+    de: MCP zum Lesen von Webseiten von z.ai – extrahiert vollständige Webseiteninhalte und strukturierte Daten
+    es: "MCP de lectura de páginas web de z.ai: extrae el contenido completo de las páginas y datos estructurados"
+    fr: MCP de lecture de pages web fourni par z.ai — sert à extraire le contenu complet des pages et des données structurées
+    id: MCP Webpage Reading dari z.ai — Digunakan untuk mengekstrak konten halaman web lengkap dan data terstruktur
+    it: "MCP di lettura di pagine web fornito da z.ai: serve a estrarre il contenuto completo delle pagine e dati strutturati"
+    ja: z.ai が提供する Web ページ読み取り MCP。Web ページの全内容と構造化データの抽出に使用します
+    ko: z.ai가 제공하는 웹페이지 읽기 MCP — 웹페이지 전체 콘텐츠와 구조화된 데이터 추출에 사용
+    pl: MCP do czytania stron od z.ai — wyodrębnia pełną treść stron i dane strukturalne
+    pt: "MCP de leitura de páginas web fornecido pela z.ai: usado para extrair o conteúdo completo de páginas e dados estruturados"
+    pt-br: "MCP de leitura de páginas web fornecido pela z.ai: usado para extrair o conteúdo completo de páginas e dados estruturados"
+    pt-pt: MCP de leitura de páginas web fornecido pela z.ai — usado para extrair o conteúdo completo de páginas web e dados estruturados
+    ro: MCP de citire a paginilor web oferit de z.ai — folosit pentru extragerea conținutului complet și a datelor structurate din pagini web
+    ru: MCP чтения веб-страниц от z.ai — извлечение полного содержимого страницы и структурированных данных
+    th: MCP อ่านหน้าเว็บจาก z.ai — ใช้ดึงเนื้อหาหน้าเว็บแบบครบถ้วนและข้อมูลมีโครงสร้าง
+    tr: "z.ai tarafından sunulan Web Sayfası Okuma MCP'si: web sayfası içeriğinin tamamını ve yapılandırılmış verileri çıkarmak için kullanılır"
+    uk: MCP читання вебсторінок від z.ai — видобування повного вмісту сторінок і структурованих даних
+    vi: MCP đọc trang web do z.ai cung cấp — Dùng để trích xuất toàn bộ nội dung trang web và dữ liệu có cấu trúc
   author: z.ai
   avatar: https://cdn.bigmodel.cn/static/logo/dark.svg
   path: /
@@ -1953,6 +3699,24 @@
   description:
     en: Open-source MCP provided by z.ai - Search GitHub repositories for code, docs, and comments
     cn: z.ai 提供的开源 MCP — 搜索 GitHub 仓库以查找代码、文档和评论
+    cs: Open-source MCP od z.ai - prohledávání kódu, dokumentace a komentářů v repozitářích na GitHubu
+    de: Open-Source-MCP von z.ai – GitHub-Repositorys nach Code, Dokumentation und Kommentaren durchsuchen
+    es: "MCP de código abierto de z.ai: busca código, documentación y comentarios en repositorios de GitHub"
+    fr: MCP open source fourni par z.ai - recherchez du code, de la documentation et des commentaires dans les dépôts GitHub
+    id: MCP open source dari z.ai - Cari kode, dokumen, dan komentar di repositori GitHub
+    it: "MCP open source fornito da z.ai: cerca codice, documentazione e commenti nei repository GitHub"
+    ja: z.ai が提供するオープンソースの MCP。GitHub リポジトリのコード、ドキュメント、コメントを検索
+    ko: z.ai가 제공하는 오픈소스 MCP - GitHub 저장소에서 코드, 문서, 댓글 검색
+    pl: "MCP open source od z.ai - przeszukiwanie repozytoriów GitHub: kod, dokumentacja i komentarze"
+    pt: "MCP open source fornecido pela z.ai: busque código, documentação e comentários em repositórios do GitHub"
+    pt-br: "MCP open source fornecido pela z.ai: busque código, documentação e comentários em repositórios do GitHub"
+    pt-pt: MCP open source fornecido pela z.ai - pesquisar código, documentação e comentários em repositórios GitHub
+    ro: MCP open-source oferit de z.ai - căutare de cod, documentație și comentarii în depozite GitHub
+    ru: Открытый MCP от z.ai — поиск кода, документации и комментариев в репозиториях GitHub
+    th: MCP โอเพนซอร์สจาก z.ai - ค้นหาโค้ด เอกสาร และความคิดเห็นใน GitHub repository
+    tr: "z.ai tarafından sunulan açık kaynaklı MCP: kod, belge ve yorumlar için GitHub depolarında arama yapın"
+    uk: Open-source MCP від z.ai — пошук коду, документації та коментарів у репозиторіях GitHub
+    vi: MCP mã nguồn mở do z.ai cung cấp - Tìm mã, tài liệu và bình luận trong repository GitHub
   author: z.ai
   avatar: https://cdn.bigmodel.cn/static/logo/dark.svg
   path: /
