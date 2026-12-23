@@ -11,6 +11,23 @@
   description:
     en: Build, scaffold, refactor, and troubleshoot ChatGPT Apps SDK applications
     cn: 构建、搭建、重构和排查 ChatGPT Apps SDK 应用程序
+    cs: Tvorba, scaffolding, refaktoring a řešení problémů aplikací nad ChatGPT Apps SDK
+    de: ChatGPT Apps SDK-Anwendungen bauen, scaffolden, refaktorieren und Fehler darin beheben
+    es: Crea, genera la estructura, refactoriza y depura aplicaciones de ChatGPT Apps SDK
+    fr: Créez, initialisez, refactorisez et dépannez des applications ChatGPT Apps SDK
+    id: Bangun, buat kerangka, refactor, dan atasi masalah aplikasi ChatGPT Apps SDK
+    it: Crea, genera lo scaffolding, fa refactoring e risolve problemi di applicazioni ChatGPT Apps SDK
+    ja: ChatGPT Apps SDK アプリケーションの構築、雛形作成、リファクタリング、トラブルシューティング
+    ko: ChatGPT Apps SDK 애플리케이션을 구축, 스캐폴딩, 리팩터링, 문제 해결합니다
+    pl: Buduje, tworzy szkielety, refaktoryzuje i rozwiązuje problemy aplikacji ChatGPT Apps SDK
+    pt-br: Crie, estruture, refatore e solucione problemas de aplicações do ChatGPT Apps SDK
+    pt-pt: Criar, estruturar, refatorar e resolver problemas em aplicações ChatGPT Apps SDK
+    ro: Construiește, generează scheletul, refactorizează și depanează aplicații ChatGPT Apps SDK
+    ru: Создание, каркас, рефакторинг и отладка приложений на ChatGPT Apps SDK
+    th: สร้าง วางโครง refactor และแก้ปัญหาแอปพลิเคชัน ChatGPT Apps SDK
+    tr: ChatGPT Apps SDK uygulamaları geliştirin, iskeletini oluşturun, yeniden düzenleyin ve sorunlarını giderin
+    uk: Створюйте, генеруйте каркас, рефакторте та налагоджуйте застосунки на ChatGPT Apps SDK
+    vi: Xây dựng, dựng khung, refactor và khắc phục sự cố ứng dụng ChatGPT Apps SDK
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/chatgpt-apps
@@ -31,6 +48,23 @@
   description:
     en: Deploy applications and infrastructure to Cloudflare using Workers, Pages
     cn: 使用 Workers、Pages 将应用程序和基础设施部署到 Cloudflare
+    cs: Nasazování aplikací a infrastruktury na Cloudflare pomocí Workers a Pages
+    de: Anwendungen und Infrastruktur mit Workers und Pages auf Cloudflare deployen
+    es: Despliega aplicaciones e infraestructura en Cloudflare con Workers y Pages
+    fr: Déployez des applications et de l'infrastructure sur Cloudflare avec Workers, Pages
+    id: Deploy aplikasi dan infrastruktur ke Cloudflare menggunakan Workers, Pages
+    it: Distribuisce applicazioni e infrastruttura su Cloudflare usando Workers e Pages
+    ja: Workers や Pages を使ってアプリケーションとインフラを Cloudflare にデプロイします
+    ko: Workers, Pages를 사용해 애플리케이션과 인프라를 Cloudflare에 배포합니다
+    pl: Wdraża aplikacje i infrastrukturę w Cloudflare z użyciem Workers i Pages
+    pt-br: Implante aplicações e infraestrutura na Cloudflare usando Workers e Pages
+    pt-pt: Fazer deploy de aplicações e infraestrutura na Cloudflare com Workers e Pages
+    ro: Implementează aplicații și infrastructură pe Cloudflare folosind Workers, Pages
+    ru: Развёртывание приложений и инфраструктуры в Cloudflare с помощью Workers и Pages
+    th: deploy แอปพลิเคชันและโครงสร้างพื้นฐานไปยัง Cloudflare ด้วย Workers และ Pages
+    tr: Workers ve Pages ile uygulamaları ve altyapıyı Cloudflare'e dağıtın
+    uk: Розгортайте застосунки та інфраструктуру в Cloudflare за допомогою Workers і Pages
+    vi: Triển khai ứng dụng và hạ tầng lên Cloudflare bằng Workers, Pages
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/cloudflare-deploy
@@ -51,6 +85,23 @@
   description:
     en: Build or iterate on a web game with Playwright testing
     cn: 使用 Playwright 测试构建或迭代网页游戏
+    cs: Tvorba a iterativní vývoj webové hry s testováním v Playwright
+    de: Ein Webspiel mit Playwright-Tests bauen oder iterativ verbessern
+    es: Crea o itera un juego web con pruebas en Playwright
+    fr: Créez un jeu web ou itérez dessus avec des tests Playwright
+    id: Bangun atau kembangkan secara iteratif game web dengan pengujian Playwright
+    it: Crea un gioco web o lo migliora iterativamente con test Playwright
+    ja: Playwright でテストしながら Web ゲームを構築・改良します
+    ko: Playwright 테스트와 함께 웹 게임을 만들거나 반복 개선합니다
+    pl: Tworzy i iteracyjnie rozwija gry webowe z testami w Playwright
+    pt-br: Crie ou itere um jogo web com testes em Playwright
+    pt-pt: Criar ou iterar um jogo web com testes Playwright
+    ro: Construiește sau iterează un joc web cu testare Playwright
+    ru: Создание и доработка веб-игр с тестированием в Playwright
+    th: สร้างหรือพัฒนาเกมบนเว็บแบบวนรอบ พร้อมทดสอบด้วย Playwright
+    tr: Playwright testleriyle bir web oyunu geliştirin veya yineleyerek iyileştirin
+    uk: Створюйте чи доопрацьовуйте вебігри з тестуванням у Playwright
+    vi: Xây dựng hoặc cải tiến game web với kiểm thử Playwright
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/develop-web-game
@@ -70,6 +121,23 @@
   description:
     en: Read, create, or edit .docx documents
     cn: 读取、创建或编辑 .docx 文档
+    cs: Čtení, vytváření a úpravy dokumentů .docx
+    de: .docx-Dokumente lesen, erstellen oder bearbeiten
+    es: Lee, crea o edita documentos .docx
+    fr: Lisez, créez ou modifiez des documents .docx
+    id: Baca, buat, atau edit dokumen .docx
+    it: Legge, crea o modifica documenti .docx
+    ja: .docx 文書の読み取り、作成、編集
+    ko: .docx 문서를 읽고, 생성하고, 편집합니다
+    pl: Odczytuje, tworzy i edytuje dokumenty .docx
+    pt-br: Leia, crie ou edite documentos .docx
+    pt-pt: Ler, criar ou editar documentos .docx
+    ro: Citește, creează sau editează documente .docx
+    ru: Чтение, создание и редактирование документов .docx
+    th: อ่าน สร้าง หรือแก้ไขเอกสาร .docx
+    tr: .docx belgelerini okuyun, oluşturun veya düzenleyin
+    uk: Читайте, створюйте чи редагуйте документи .docx
+    vi: Đọc, tạo hoặc sửa tài liệu .docx
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/doc
@@ -90,6 +158,23 @@
   description:
     en: Use Figma MCP server for design context, screenshots, assets
     cn: 使用 Figma MCP 服务器获取设计上下文、截图、资产
+    cs: Použití Figma MCP serveru pro designový kontext, snímky obrazovky a assety
+    de: Figma MCP-Server für Designkontext, Screenshots und Assets nutzen
+    es: Usa el servidor MCP de Figma para obtener contexto de diseño, capturas y recursos
+    fr: Utilisez le serveur MCP Figma pour le contexte de design, les screenshots, les ressources
+    id: Gunakan server MCP Figma untuk konteks desain, screenshot, aset
+    it: Usa il server Figma MCP per contesto di design, screenshot e asset
+    ja: Figma MCP サーバーでデザインコンテキスト、スクリーンショット、アセットを利用します
+    ko: 디자인 컨텍스트, 스크린샷, 에셋에 Figma MCP 서버를 사용합니다
+    pl: Używa serwera Figma MCP do pobierania kontekstu projektu, zrzutów ekranu i zasobów
+    pt-br: Use o servidor Figma MCP para contexto de design, capturas de tela e assets
+    pt-pt: Usar o servidor MCP do Figma para contexto de design, screenshots e recursos
+    ro: Folosește serverul MCP Figma pentru context de design, capturi de ecran, resurse
+    ru: Сервер Figma MCP для контекста дизайна, снимков экрана и ассетов
+    th: ใช้เซิร์ฟเวอร์ Figma MCP เพื่อดึง context ของดีไซน์ ภาพหน้าจอ และ asset
+    tr: Tasarım bağlamı, ekran görüntüleri ve varlıklar için Figma MCP sunucusunu kullanın
+    uk: Отримуйте через Figma MCP-сервер контекст дизайну, знімки екрана та ресурси
+    vi: Dùng máy chủ Figma MCP để lấy ngữ cảnh thiết kế, ảnh chụp màn hình, tài nguyên
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/figma
@@ -110,6 +195,23 @@
   description:
     en: Translate Figma nodes into production-ready code
     cn: 将 Figma 节点转换为生产级代码
+    cs: Převádí uzly z Figmy na kód připravený pro produkci
+    de: Figma-Nodes in produktionsreifen Code übersetzen
+    es: Convierte nodos de Figma en código listo para producción
+    fr: Traduisez des nœuds Figma en code prêt pour la production
+    id: Terjemahkan node Figma menjadi kode siap produksi
+    it: Traduce i nodi Figma in codice pronto per la produzione
+    ja: Figma のノードを本番対応のコードに変換します
+    ko: Figma 노드를 프로덕션에 바로 쓸 수 있는 코드로 변환합니다
+    pl: Przekłada węzły Figma na kod gotowy do produkcji
+    pt-br: Transforme nós do Figma em código pronto para produção
+    pt-pt: Converter nós do Figma em código pronto para produção
+    ro: Transformă nodurile Figma în cod gata de producție
+    ru: Превращает узлы Figma в код, готовый к продакшну
+    th: แปลง node ของ Figma เป็นโค้ดพร้อมใช้บน production
+    tr: Figma düğümlerini üretime hazır koda dönüştürün
+    uk: Перетворюйте вузли Figma на готовий до продакшну код
+    vi: Chuyển node Figma thành mã sẵn sàng cho production
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/figma-implement-design
@@ -130,6 +232,23 @@
   description:
     en: Address comments in a GitHub PR review
     cn: 处理 GitHub PR 审查中的评论
+    cs: Vyřizování komentářů z review pull requestu na GitHubu
+    de: Kommentare in einem GitHub-PR-Review bearbeiten
+    es: Atiende los comentarios de una revisión de PR en GitHub
+    fr: Traitez les commentaires d'une revue de PR GitHub
+    id: Tangani komentar dalam review PR GitHub
+    it: Risponde ai commenti di una review di PR su GitHub
+    ja: GitHub PR レビューのコメントに対応します
+    ko: GitHub PR 리뷰의 코멘트를 처리합니다
+    pl: Odpowiada na komentarze z przeglądu PR na GitHubie
+    pt-br: Responda aos comentários de revisão de um PR no GitHub
+    pt-pt: Responder a comentários numa revisão de PR no GitHub
+    ro: Rezolvă comentariile dintr-o revizuire de PR pe GitHub
+    ru: Отработка комментариев из ревью pull request на GitHub
+    th: จัดการความคิดเห็นในการรีวิว GitHub PR
+    tr: GitHub PR incelemesindeki yorumları ele alın
+    uk: Опрацьовуйте коментарі з рев'ю pull request на GitHub
+    vi: Xử lý nhận xét trong review pull request trên GitHub
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/gh-address-comments
@@ -148,8 +267,25 @@
   license: Apache-2.0
   name: gh-fix-ci
   description:
-    en: Fix failing Github CI actions
-    cn: 修复失败的 Github CI 操作
+    en: Fix failing GitHub CI actions
+    cn: 修复失败的 GitHub CI 操作
+    cs: Oprava selhávajících CI akcí na GitHub
+    de: Fehlschlagende GitHub-CI-Actions reparieren
+    es: Corrige acciones de CI de GitHub que fallan
+    fr: Corrigez les actions de CI GitHub en échec
+    id: Perbaiki CI GitHub Actions yang gagal
+    it: Corregge le GitHub CI actions che falliscono
+    ja: 失敗している GitHub CI アクションを修正します
+    ko: 실패하는 GitHub CI 액션을 수정합니다
+    pl: Naprawia nieudane akcje CI w GitHub
+    pt-br: Corrija actions de CI com falha no GitHub
+    pt-pt: Corrigir ações de CI do GitHub que estão a falhar
+    ro: Repară acțiunile CI GitHub care eșuează
+    ru: Исправление падающих CI-действий GitHub
+    th: แก้ GitHub CI actions ที่ล้มเหลว
+    tr: Başarısız olan GitHub CI action'larını düzeltin
+    uk: Виправляйте збої в GitHub CI actions
+    vi: Sửa GitHub Actions CI bị lỗi
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/gh-fix-ci
@@ -170,6 +306,23 @@
   description:
     en: Generate or edit images via OpenAI Image API
     cn: 通过 OpenAI Image API 生成或编辑图像
+    cs: Generování a úpravy obrázků přes OpenAI Image API
+    de: Bilder über die OpenAI Image API erzeugen oder bearbeiten
+    es: Genera o edita imágenes con OpenAI Image API
+    fr: Générez ou modifiez des images via l'API OpenAI Image
+    id: Buat atau edit gambar melalui OpenAI Image API
+    it: Genera o modifica immagini tramite OpenAI Image API
+    ja: OpenAI Image API で画像を生成・編集します
+    ko: OpenAI Image API로 이미지를 생성하거나 편집합니다
+    pl: Generuje i edytuje obrazy przez OpenAI Image API
+    pt-br: Gere ou edite imagens via OpenAI Image API
+    pt-pt: Gerar ou editar imagens através da OpenAI Image API
+    ro: Generează sau editează imagini prin OpenAI Image API
+    ru: Генерация и редактирование изображений через OpenAI Image API
+    th: สร้างหรือแก้ไขรูปภาพผ่าน OpenAI Image API
+    tr: OpenAI Image API ile görsel üretin veya düzenleyin
+    uk: Генеруйте чи редагуйте зображення через OpenAI Image API
+    vi: Tạo hoặc chỉnh sửa ảnh qua OpenAI Image API
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/imagegen
@@ -190,6 +343,23 @@
   description:
     en: Create, scaffold, or edit Jupyter notebooks
     cn: 创建、搭建或编辑 Jupyter notebooks
+    cs: Vytváření, scaffolding a úpravy Jupyter notebooků
+    de: Jupyter-Notebooks erstellen, scaffolden oder bearbeiten
+    es: Crea, genera la estructura o edita notebooks de Jupyter
+    fr: Créez, initialisez ou modifiez des notebooks Jupyter
+    id: Buat, susun kerangka, atau edit Jupyter notebook
+    it: Crea, genera lo scaffolding o modifica notebook Jupyter
+    ja: Jupyter notebook の作成、雛形生成、編集
+    ko: Jupyter 노트북을 생성, 스캐폴딩, 편집합니다
+    pl: Tworzy, przygotowuje szkielety i edytuje notebooki Jupyter
+    pt-br: Crie, estruture ou edite notebooks Jupyter
+    pt-pt: Criar, estruturar ou editar notebooks Jupyter
+    ro: Creează, generează scheletul sau editează notebook-uri Jupyter
+    ru: Создание, каркас и редактирование Jupyter-ноутбуков
+    th: สร้าง วางโครง หรือแก้ไข Jupyter notebook
+    tr: Jupyter notebook'ları oluşturun, iskeletini kurun veya düzenleyin
+    uk: Створюйте, генеруйте каркас чи редагуйте блокноти Jupyter
+    vi: Tạo, dựng khung hoặc sửa Jupyter notebook
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/jupyter-notebook
@@ -210,6 +380,23 @@
   description:
     en: Manage issues, projects & team workflows in Linear
     cn: 在 Linear 中管理问题、项目和团队工作流
+    cs: Správa issues, projektů a týmových workflow v Linear
+    de: Issues, Projekte und Team-Workflows in Linear verwalten
+    es: Gestiona incidencias, proyectos y flujos de equipo en Linear
+    fr: Gérez les issues, projets et workflows d'équipe dans Linear
+    id: Kelola issue, proyek & alur kerja tim di Linear
+    it: Gestisce issue, progetti e workflow del team in Linear
+    ja: Linear で issue、プロジェクト、チームのワークフローを管理します
+    ko: Linear에서 이슈, 프로젝트, 팀 워크플로를 관리합니다
+    pl: Zarządza zgłoszeniami, projektami i workflow zespołu w Linear
+    pt-br: Gerencie issues, projetos e fluxos de equipe no Linear
+    pt-pt: Gerir issues, projetos e fluxos de equipa no Linear
+    ro: Gestionează issue-uri, proiecte și fluxuri de echipă în Linear
+    ru: Управление задачами, проектами и командными процессами в Linear
+    th: จัดการ issue, โปรเจกต์ และเวิร์กโฟลว์ของทีมใน Linear
+    tr: Linear'da issue'ları, projeleri ve ekip iş akışlarını yönetin
+    uk: Керуйте задачами, проєктами та командними воркфлоу в Linear
+    vi: Quản lý issue, dự án và quy trình nhóm trong Linear
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/linear
@@ -229,6 +416,23 @@
   description:
     en: Deploy web projects to Netlify
     cn: 将 Web 项目部署到 Netlify
+    cs: Nasazování webových projektů na Netlify
+    de: Webprojekte auf Netlify deployen
+    es: Despliega proyectos web en Netlify
+    fr: Déployez des projets web sur Netlify
+    id: Deploy proyek web ke Netlify
+    it: Distribuisce progetti web su Netlify
+    ja: Web プロジェクトを Netlify にデプロイします
+    ko: 웹 프로젝트를 Netlify에 배포합니다
+    pl: Wdraża projekty webowe w Netlify
+    pt-br: Implante projetos web na Netlify
+    pt-pt: Fazer deploy de projetos web na Netlify
+    ro: Implementează proiecte web pe Netlify
+    ru: Развёртывание веб-проектов в Netlify
+    th: deploy โปรเจกต์เว็บไปยัง Netlify
+    tr: Web projelerini Netlify'a dağıtın
+    uk: Розгортайте вебпроєкти на Netlify
+    vi: Triển khai dự án web lên Netlify
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/netlify-deploy
@@ -249,6 +453,23 @@
   description:
     en: Capture conversations into structured Notion pages
     cn: 将对话捕获到结构化的 Notion 页面中
+    cs: Zachycování konverzací do strukturovaných stránek v Notion
+    de: Unterhaltungen in strukturierten Notion-Seiten festhalten
+    es: Convierte conversaciones en páginas estructuradas de Notion
+    fr: Capturez des conversations dans des pages Notion structurées
+    id: Rekam percakapan menjadi halaman Notion yang terstruktur
+    it: Trasforma le conversazioni in pagine Notion strutturate
+    ja: 会話を構造化された Notion ページにまとめます
+    ko: 대화를 구조화된 Notion 페이지로 기록합니다
+    pl: Zapisuje rozmowy jako ustrukturyzowane strony Notion
+    pt-br: Registre conversas em páginas estruturadas do Notion
+    pt-pt: Registar conversas em páginas estruturadas do Notion
+    ro: Capturează conversațiile în pagini Notion structurate
+    ru: Сохранение обсуждений в структурированные страницы Notion
+    th: บันทึกบทสนทนาเป็นหน้า Notion ที่มีโครงสร้าง
+    tr: Konuşmaları yapılandırılmış Notion sayfalarına kaydedin
+    uk: Фіксуйте розмови у структурованих сторінках Notion
+    vi: Ghi lại cuộc trò chuyện thành trang Notion có cấu trúc
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/notion-knowledge-capture
@@ -269,6 +490,23 @@
   description:
     en: Prep meetings with Notion context and tailored agendas
     cn: 使用 Notion 上下文和定制议程准备会议
+    cs: Příprava na schůzky s kontextem z Notion a programem na míru
+    de: Meetings mit Notion-Kontext und passenden Agenden vorbereiten
+    es: Prepara reuniones con contexto de Notion y agendas a medida
+    fr: Préparez vos réunions avec le contexte Notion et des ordres du jour sur mesure
+    id: Siapkan rapat dengan konteks Notion dan agenda yang disesuaikan
+    it: Prepara le riunioni con il contesto di Notion e agende su misura
+    ja: Notion のコンテキストと会議に合わせたアジェンダで会議を準備します
+    ko: Notion 컨텍스트와 맞춤 안건으로 회의를 준비합니다
+    pl: Przygotowuje spotkania z kontekstem z Notion i dopasowaną agendą
+    pt-br: Prepare reuniões com contexto do Notion e pautas sob medida
+    pt-pt: Preparar reuniões com contexto do Notion e agendas à medida
+    ro: Pregătește întâlniri cu context din Notion și agende adaptate
+    ru: Подготовка встреч с контекстом из Notion и адаптированными повестками
+    th: เตรียมการประชุมด้วย context จาก Notion และวาระที่ปรับให้เหมาะ
+    tr: Notion bağlamı ve özel gündemlerle toplantılara hazırlanın
+    uk: Готуйтеся до зустрічей із контекстом із Notion і адаптованими порядками денними
+    vi: Chuẩn bị cuộc họp với ngữ cảnh từ Notion và chương trình họp phù hợp
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/notion-meeting-intelligence
@@ -289,6 +527,23 @@
   description:
     en: Research Notion content and produce briefs/reports
     cn: 研究 Notion 内容并制作简报/报告
+    cs: Rešerše obsahu v Notion a tvorba podkladů a reportů
+    de: Notion-Inhalte recherchieren und Briefings/Berichte erstellen
+    es: Investiga contenido de Notion y genera resúmenes o informes
+    fr: Explorez le contenu Notion et produisez des notes de synthèse et des rapports
+    id: Riset konten Notion dan hasilkan ringkasan/laporan
+    it: Fa ricerche nei contenuti di Notion e produce brief e report
+    ja: Notion のコンテンツを調査し、要約やレポートを作成します
+    ko: Notion 콘텐츠를 조사하고 브리프/보고서를 작성합니다
+    pl: Przeszukuje treści w Notion i tworzy briefy oraz raporty
+    pt-br: Pesquise conteúdo no Notion e produza resumos/relatórios
+    pt-pt: Pesquisar conteúdos do Notion e produzir resumos/relatórios
+    ro: Cercetează conținut Notion și produce sinteze/rapoarte
+    ru: Изучение материалов Notion и подготовка сводок и отчётов
+    th: ค้นคว้าเนื้อหาใน Notion และจัดทำบรีฟ/รายงาน
+    tr: Notion içeriğini araştırın ve brifing/rapor hazırlayın
+    uk: Досліджуйте вміст Notion і створюйте стислі огляди та звіти
+    vi: Nghiên cứu nội dung Notion và soạn bản tóm lược/báo cáo
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/notion-research-documentation
@@ -309,6 +564,23 @@
   description:
     en: Turn Notion specs into implementation plans
     cn: 将 Notion 规范转换为实施计划
+    cs: Převádí specifikace z Notion na implementační plány
+    de: Notion-Spezifikationen in Implementierungspläne umwandeln
+    es: Convierte especificaciones de Notion en planes de implementación
+    fr: Transformez des spécifications Notion en plans d'implémentation
+    id: Ubah spesifikasi Notion menjadi rencana implementasi
+    it: Trasforma le specifiche di Notion in piani di implementazione
+    ja: Notion の仕様を実装計画に落とし込みます
+    ko: Notion 명세를 구현 계획으로 전환합니다
+    pl: Przekształca specyfikacje z Notion w plany implementacji
+    pt-br: Transforme especificações do Notion em planos de implementação
+    pt-pt: Transformar especificações do Notion em planos de implementação
+    ro: Transformă specificațiile Notion în planuri de implementare
+    ru: Превращает спецификации из Notion в планы реализации
+    th: แปลงสเปกใน Notion เป็นแผนการพัฒนา
+    tr: Notion şartnamelerini uygulama planlarına dönüştürün
+    uk: Перетворюйте специфікації з Notion на плани реалізації
+    vi: Chuyển đặc tả trên Notion thành kế hoạch triển khai
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/notion-spec-to-implementation
@@ -329,6 +601,23 @@
   description:
     en: Access up-to-date OpenAI official documentation
     cn: 访问最新的 OpenAI 官方文档
+    cs: Přístup k aktuální oficiální dokumentaci OpenAI
+    de: Auf die aktuelle offizielle OpenAI-Dokumentation zugreifen
+    es: Accede a la documentación oficial actualizada de OpenAI
+    fr: Accédez à la documentation officielle OpenAI à jour
+    id: Akses dokumentasi resmi OpenAI terbaru
+    it: Accede alla documentazione ufficiale aggiornata di OpenAI
+    ja: 最新の OpenAI 公式ドキュメントを参照します
+    ko: 최신 OpenAI 공식 문서에 접근합니다
+    pl: Dostęp do aktualnej oficjalnej dokumentacji OpenAI
+    pt-br: Acesse a documentação oficial atualizada da OpenAI
+    pt-pt: Aceder à documentação oficial atualizada da OpenAI
+    ro: Accesează documentația oficială OpenAI la zi
+    ru: Доступ к актуальной официальной документации OpenAI
+    th: เข้าถึงเอกสารทางการล่าสุดของ OpenAI
+    tr: Güncel resmi OpenAI belgelerine erişin
+    uk: Доступ до актуальної офіційної документації OpenAI
+    vi: Truy cập tài liệu chính thức mới nhất của OpenAI
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/openai-docs
@@ -348,6 +637,23 @@
   description:
     en: Read, create, or review PDF files
     cn: 读取、创建或审阅 PDF 文件
+    cs: Čtení, vytváření a revize souborů PDF
+    de: PDF-Dateien lesen, erstellen oder prüfen
+    es: Lee, crea o revisa archivos PDF
+    fr: Lisez, créez ou relisez des fichiers PDF
+    id: Baca, buat, atau tinjau file PDF
+    it: Legge, crea o revisiona file PDF
+    ja: PDF ファイルの読み取り、作成、レビュー
+    ko: PDF 파일을 읽고, 생성하고, 검토합니다
+    pl: Odczytuje, tworzy i przegląda pliki PDF
+    pt-br: Leia, crie ou revise arquivos PDF
+    pt-pt: Ler, criar ou rever ficheiros PDF
+    ro: Citește, creează sau revizuiește fișiere PDF
+    ru: Чтение, создание и проверка файлов PDF
+    th: อ่าน สร้าง หรือรีวิวไฟล์ PDF
+    tr: PDF dosyalarını okuyun, oluşturun veya inceleyin
+    uk: Читайте, створюйте чи рецензуйте файли PDF
+    vi: Đọc, tạo hoặc review tệp PDF
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/pdf
@@ -368,6 +674,23 @@
   description:
     en: Automate a real browser from the terminal
     cn: 从终端自动化真实浏览器
+    cs: Automatizace skutečného prohlížeče z terminálu
+    de: Einen echten Browser vom Terminal aus automatisieren
+    es: Automatiza un navegador real desde la terminal
+    fr: Automatisez un vrai navigateur depuis le terminal
+    id: Otomatiskan browser sungguhan dari terminal
+    it: Automatizza un browser reale dal terminale
+    ja: ターミナルから実際のブラウザを自動操作します
+    ko: 터미널에서 실제 브라우저를 자동화합니다
+    pl: Automatyzuje prawdziwą przeglądarkę z poziomu terminala
+    pt-br: Automatize um navegador real pelo terminal
+    pt-pt: Automatizar um browser real a partir do terminal
+    ro: Automatizează un browser real din terminal
+    ru: Автоматизация настоящего браузера из терминала
+    th: ควบคุมเบราว์เซอร์จริงแบบอัตโนมัติจากเทอร์มินัล
+    tr: Gerçek bir tarayıcıyı terminalden otomatikleştirin
+    uk: Автоматизуйте справжній браузер із термінала
+    vi: Tự động hóa trình duyệt thật từ terminal
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/playwright
@@ -388,6 +711,23 @@
   description:
     en: Deploy applications to Render
     cn: 将应用程序部署到 Render
+    cs: Nasazování aplikací na Render
+    de: Anwendungen auf Render deployen
+    es: Despliega aplicaciones en Render
+    fr: Déployez des applications sur Render
+    id: Deploy aplikasi ke Render
+    it: Distribuisce applicazioni su Render
+    ja: アプリケーションを Render にデプロイします
+    ko: 애플리케이션을 Render에 배포합니다
+    pl: Wdraża aplikacje w Render
+    pt-br: Implante aplicações no Render
+    pt-pt: Fazer deploy de aplicações no Render
+    ro: Implementează aplicații pe Render
+    ru: Развёртывание приложений в Render
+    th: deploy แอปพลิเคชันไปยัง Render
+    tr: Uygulamaları Render'a dağıtın
+    uk: Розгортайте застосунки на Render
+    vi: Triển khai ứng dụng lên Render
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/render-deploy
@@ -408,6 +748,23 @@
   description:
     en: Capture desktop or system screenshots
     cn: 捕获桌面或系统截图
+    cs: Pořizování snímků plochy nebo celého systému
+    de: Screenshots vom Desktop oder System aufnehmen
+    es: Haz capturas del escritorio o del sistema
+    fr: Capturez des screenshots du bureau ou du système
+    id: Ambil screenshot desktop atau sistem
+    it: Cattura screenshot del desktop o del sistema
+    ja: デスクトップやシステムのスクリーンショットを撮影します
+    ko: 데스크톱 또는 시스템 스크린샷을 캡처합니다
+    pl: Wykonuje zrzuty ekranu pulpitu lub systemu
+    pt-br: Faça capturas de tela da área de trabalho ou do sistema
+    pt-pt: Capturar screenshots do ambiente de trabalho ou do sistema
+    ro: Capturează capturi de ecran ale desktopului sau sistemului
+    ru: Снимки экрана рабочего стола или системы
+    th: จับภาพหน้าจอเดสก์ท็อปหรือระบบ
+    tr: Masaüstü veya sistem ekran görüntüleri alın
+    uk: Робіть знімки екрана робочого столу чи системи
+    vi: Chụp ảnh màn hình desktop hoặc hệ thống
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/screenshot
@@ -428,6 +785,23 @@
   description:
     en: Security best-practice reviews
     cn: 安全最佳实践审查
+    cs: Bezpečnostní revize podle osvědčených postupů
+    de: Reviews zu Security Best Practices
+    es: Revisiones de buenas prácticas de seguridad
+    fr: Revues des bonnes pratiques de sécurité
+    id: Tinjauan praktik terbaik keamanan
+    it: Revisioni basate sulle best practice di sicurezza
+    ja: セキュリティのベストプラクティスに基づくレビュー
+    ko: 보안 모범 사례 리뷰를 수행합니다
+    pl: Przeglądy zgodności z dobrymi praktykami bezpieczeństwa
+    pt-br: Revisões de boas práticas de segurança
+    pt-pt: Revisões de boas práticas de segurança
+    ro: Revizuiri privind bunele practici de securitate
+    ru: Ревью по лучшим практикам безопасности
+    th: รีวิวความปลอดภัยตามแนวปฏิบัติที่ดี
+    tr: Güvenlik en iyi uygulamaları incelemeleri
+    uk: Перевірки на відповідність найкращим практикам безпеки
+    vi: Review theo thực hành bảo mật tốt nhất
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/security-best-practices
@@ -448,6 +822,23 @@
   description:
     en: Build security ownership topology from git
     cn: 从 git 构建安全所有权拓扑
+    cs: Sestavení topologie vlastnictví bezpečnosti z gitu
+    de: Eine Topologie der Sicherheitsverantwortlichkeiten aus git aufbauen
+    es: Genera una topología de responsabilidad de seguridad a partir de git
+    fr: Construisez à partir de git la topologie des responsabilités en matière de sécurité
+    id: Bangun topologi kepemilikan keamanan dari git
+    it: Costruisce da git la topologia delle responsabilità di sicurezza
+    ja: git からセキュリティ担当の所有関係トポロジーを構築します
+    ko: git에서 보안 소유권 토폴로지를 구축합니다
+    pl: Buduje na podstawie git mapę odpowiedzialności za bezpieczeństwo
+    pt-br: Construa uma topologia de responsabilidade de segurança a partir do git
+    pt-pt: Construir a topologia de responsabilidade pela segurança a partir do git
+    ro: Construiește topologia responsabilităților de securitate din git
+    ru: Построение топологии ответственности за безопасность по данным git
+    th: สร้างแผนผังโทโพโลยีความเป็นเจ้าของด้านความปลอดภัยจาก git
+    tr: git'ten güvenlik sahipliği topolojisi oluşturun
+    uk: Побудова топології відповідальності за безпеку з git
+    vi: Xây dựng sơ đồ sở hữu bảo mật từ git
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/security-ownership-map
@@ -468,6 +859,23 @@
   description:
     en: Repository-grounded threat modeling
     cn: 基于存储库的威胁建模
+    cs: Modelování hrozeb vycházející z repozitáře
+    de: Repository-basiertes Threat Modeling
+    es: Modelado de amenazas basado en el repositorio
+    fr: Modélisation des menaces fondée sur le dépôt
+    id: Pemodelan ancaman berdasarkan repositori
+    it: Threat modeling basato sul repository
+    ja: リポジトリの内容に基づく脅威モデリング
+    ko: 저장소에 기반한 위협 모델링을 수행합니다
+    pl: Modelowanie zagrożeń oparte na repozytorium
+    pt-br: Modelagem de ameaças baseada no repositório
+    pt-pt: Modelação de ameaças baseada no repositório
+    ro: Modelare a amenințărilor bazată pe depozit
+    ru: Моделирование угроз на основе репозитория
+    th: สร้างแบบจำลองภัยคุกคามโดยอิงจาก repository
+    tr: Depoya dayalı tehdit modelleme
+    uk: Моделювання загроз на основі репозиторію
+    vi: Mô hình hóa mối đe dọa dựa trên mã trong repository
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/security-threat-model
@@ -488,6 +896,23 @@
   description:
     en: Inspect Sentry issues and events
     cn: 检查 Sentry 问题和事件
+    cs: Prohlížení issues a událostí v Sentry
+    de: Sentry-Issues und -Events untersuchen
+    es: Inspecciona incidencias y eventos de Sentry
+    fr: Inspectez les issues et événements Sentry
+    id: Periksa issue dan event Sentry
+    it: Esamina issue ed eventi di Sentry
+    ja: Sentry の issue とイベントを調査します
+    ko: Sentry 이슈와 이벤트를 살펴봅니다
+    pl: Sprawdza issues i zdarzenia w Sentry
+    pt-br: Inspecione issues e eventos do Sentry
+    pt-pt: Inspecionar issues e eventos do Sentry
+    ro: Inspectează issue-urile și evenimentele Sentry
+    ru: Просмотр проблем и событий Sentry
+    th: ตรวจดู issue และ event ใน Sentry
+    tr: Sentry issue'larını ve event'lerini inceleyin
+    uk: Переглядайте проблеми та події Sentry
+    vi: Kiểm tra issue và sự kiện trên Sentry
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/sentry
@@ -507,7 +932,24 @@
   name: sora
   description:
     en: Generate, remix, poll, download Sora videos
-    cn: 生成、混音、投票、下载 Sora 视频
+    cn: 生成、改编、轮询、下载 Sora 视频
+    cs: Generování, remixování, průběžné dotazování na stav a stahování videí Sora
+    de: Sora-Videos erzeugen, remixen, abfragen und herunterladen
+    es: Genera, remezcla, consulta el estado y descarga vídeos de Sora
+    fr: Générez, remixez, suivez (polling) et téléchargez des vidéos Sora
+    id: Buat, remix, polling, unduh video Sora
+    it: Genera, remixa, controlla con polling e scarica video Sora
+    ja: Sora の動画を生成、リミックス、ポーリング、ダウンロードします
+    ko: Sora 영상을 생성, 리믹스, 폴링, 다운로드합니다
+    pl: Generuje, remiksuje, sprawdza status i pobiera filmy Sora
+    pt-br: Gere, faça remix, consulte o status e baixe vídeos do Sora
+    pt-pt: Gerar, remisturar, consultar o estado e descarregar vídeos do Sora
+    ro: Generează, remixează, interoghează periodic și descarcă videoclipuri Sora
+    ru: Генерация, ремикс, опрос статуса и скачивание видео Sora
+    th: สร้าง รีมิกซ์ poll และดาวน์โหลดวิดีโอ Sora
+    tr: Sora videoları üretin, remix'leyin, durumunu sorgulayın ve indirin
+    uk: Генеруйте, реміксуйте, відстежуйте та завантажуйте відео Sora
+    vi: Tạo, remix, thăm dò, tải video Sora
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/sora
@@ -528,6 +970,23 @@
   description:
     en: Text-to-speech narration via OpenAI Audio API
     cn: 通过 OpenAI Audio API 进行文字转语音解说
+    cs: Namlouvání textu na řeč přes OpenAI Audio API
+    de: Text-to-Speech-Vertonung über die OpenAI Audio API
+    es: Narración de texto a voz con OpenAI Audio API
+    fr: Narration par synthèse vocale via l'API OpenAI Audio
+    id: Narasi text-to-speech melalui OpenAI Audio API
+    it: Narrazione con sintesi vocale tramite OpenAI Audio API
+    ja: OpenAI Audio API によるテキスト読み上げナレーション
+    ko: OpenAI Audio API를 통한 텍스트 음성 변환 내레이션입니다
+    pl: Narracja text-to-speech przez OpenAI Audio API
+    pt-br: Narração de texto para fala via OpenAI Audio API
+    pt-pt: Narração de texto para fala através da OpenAI Audio API
+    ro: Narațiune text în vorbire prin OpenAI Audio API
+    ru: Озвучивание текста через OpenAI Audio API
+    th: บรรยายด้วยเสียงแบบ text-to-speech ผ่าน OpenAI Audio API
+    tr: OpenAI Audio API ile metinden konuşmaya seslendirme
+    uk: Озвучення тексту (text-to-speech) через OpenAI Audio API
+    vi: Thuyết minh chuyển văn bản thành giọng nói qua OpenAI Audio API
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/speech
@@ -548,6 +1007,23 @@
   description:
     en: Create, edit, analyze spreadsheets (.xlsx, .csv)
     cn: 创建、编辑、分析电子表格 (.xlsx, .csv)
+    cs: Vytváření, úpravy a analýza tabulek (.xlsx, .csv)
+    de: Tabellen (.xlsx, .csv) erstellen, bearbeiten und analysieren
+    es: Crea, edita y analiza hojas de cálculo (.xlsx, .csv)
+    fr: Créez, modifiez et analysez des feuilles de calcul (.xlsx, .csv)
+    id: Buat, edit, analisis spreadsheet (.xlsx, .csv)
+    it: Crea, modifica e analizza fogli di calcolo (.xlsx, .csv)
+    ja: スプレッドシート（.xlsx、.csv）の作成、編集、分析
+    ko: 스프레드시트(.xlsx, .csv)를 생성, 편집, 분석합니다
+    pl: Tworzy, edytuje i analizuje arkusze kalkulacyjne (.xlsx, .csv)
+    pt-br: Crie, edite e analise planilhas (.xlsx, .csv)
+    pt-pt: Criar, editar e analisar folhas de cálculo (.xlsx, .csv)
+    ro: Creează, editează, analizează foi de calcul (.xlsx, .csv)
+    ru: Создание, редактирование и анализ таблиц (.xlsx, .csv)
+    th: สร้าง แก้ไข และวิเคราะห์สเปรดชีต (.xlsx, .csv)
+    tr: Elektronik tablolar (.xlsx, .csv) oluşturun, düzenleyin, analiz edin
+    uk: Створюйте, редагуйте та аналізуйте електронні таблиці (.xlsx, .csv)
+    vi: Tạo, sửa, phân tích bảng tính (.xlsx, .csv)
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/spreadsheet
@@ -568,6 +1044,23 @@
   description:
     en: Transcribe audio files to text
     cn: 将音频文件转录为文本
+    cs: Přepis zvukových souborů na text
+    de: Audiodateien in Text transkribieren
+    es: Transcribe archivos de audio a texto
+    fr: Transcrivez des fichiers audio en texte
+    id: Transkripsikan file audio menjadi teks
+    it: Trascrive file audio in testo
+    ja: 音声ファイルをテキストに文字起こしします
+    ko: 오디오 파일을 텍스트로 전사합니다
+    pl: Transkrybuje pliki audio na tekst
+    pt-br: Transcreva arquivos de áudio para texto
+    pt-pt: Transcrever ficheiros de áudio para texto
+    ro: Transcrie fișiere audio în text
+    ru: Расшифровка аудиофайлов в текст
+    th: ถอดความไฟล์เสียงเป็นข้อความ
+    tr: Ses dosyalarını metne dökün
+    uk: Транскрибуйте аудіофайли в текст
+    vi: Chép lời tệp âm thanh thành văn bản
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/transcribe
@@ -588,6 +1081,23 @@
   description:
     en: Deploy applications and websites to Vercel
     cn: 将应用程序和网站部署到 Vercel
+    cs: Nasazování aplikací a webů na Vercel
+    de: Anwendungen und Websites auf Vercel deployen
+    es: Despliega aplicaciones y sitios web en Vercel
+    fr: Déployez des applications et des sites web sur Vercel
+    id: Deploy aplikasi dan situs web ke Vercel
+    it: Distribuisce applicazioni e siti web su Vercel
+    ja: アプリケーションやウェブサイトを Vercel にデプロイします
+    ko: 애플리케이션과 웹사이트를 Vercel에 배포합니다
+    pl: Wdraża aplikacje i strony w Vercel
+    pt-br: Implante aplicações e sites na Vercel
+    pt-pt: Fazer deploy de aplicações e sites na Vercel
+    ro: Implementează aplicații și site-uri web pe Vercel
+    ru: Развёртывание приложений и сайтов в Vercel
+    th: deploy แอปพลิเคชันและเว็บไซต์ไปยัง Vercel
+    tr: Uygulamaları ve web sitelerini Vercel'e dağıtın
+    uk: Розгортайте застосунки та вебсайти на Vercel
+    vi: Triển khai ứng dụng và website lên Vercel
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/vercel-deploy
@@ -608,6 +1118,23 @@
   description:
     en: Stage, commit, push, and open a GitHub PR
     cn: 暂存、提交、推送并打开 GitHub PR
+    cs: Stage, commit, push a otevření pull requestu na GitHubu
+    de: Änderungen stagen, committen, pushen und einen GitHub-PR öffnen
+    es: Prepara cambios, haz commit y push y abre un PR en GitHub
+    fr: Indexez, committez, poussez et ouvrez une PR GitHub
+    id: Stage, commit, push, dan buka PR GitHub
+    it: Esegue stage, commit, push e apre una PR su GitHub
+    ja: ステージ、commit、push を行い、GitHub PR を作成します
+    ko: 스테이징, 커밋, 푸시 후 GitHub PR을 엽니다
+    pl: Dodaje do stage, commituje, pushuje i otwiera PR na GitHubie
+    pt-br: Faça stage, commit, push e abra um PR no GitHub
+    pt-pt: Fazer stage, commit, push e abrir um PR no GitHub
+    ro: Pune în staging, face commit, push și deschide un PR pe GitHub
+    ru: Индексация, commit, push и открытие pull request на GitHub
+    th: stage, commit, push และเปิด GitHub PR
+    tr: Stage, commit, push yapın ve bir GitHub PR'ı açın
+    uk: Stage, commit, push і відкриття pull request на GitHub
+    vi: Stage, commit, push và mở pull request trên GitHub
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.curated/yeet
@@ -627,6 +1154,23 @@
   description:
     en: Install Codex skills from curated list or GitHub repo
     cn: 从精选列表或 GitHub 仓库安装 Codex 技能
+    cs: Instalace skillů pro Codex z vybraného seznamu nebo z repozitáře na GitHubu
+    de: Codex-Skills aus einer kuratierten Liste oder einem GitHub-Repo installieren
+    es: Instala skills de Codex desde una lista seleccionada o un repositorio de GitHub
+    fr: Installez des compétences Codex depuis une liste sélectionnée ou un dépôt GitHub
+    id: Pasang skill Codex dari daftar terkurasi atau repo GitHub
+    it: Installa skill di Codex da un elenco curato o da un repository GitHub
+    ja: 厳選リストや GitHub リポジトリから Codex スキルをインストールします
+    ko: 큐레이션 목록이나 GitHub 저장소에서 Codex 스킬을 설치합니다
+    pl: Instaluje skille Codex z wyselekcjonowanej listy lub repozytorium GitHub
+    pt-br: Instale skills do Codex a partir de uma lista selecionada ou de um repositório do GitHub
+    pt-pt: Instalar skills do Codex a partir de uma lista selecionada ou de um repositório GitHub
+    ro: Instalează skill-uri Codex din lista curată sau dintr-un depozit GitHub
+    ru: Установка навыков Codex из курируемого списка или репозитория GitHub
+    th: ติดตั้ง skill ของ Codex จากรายการคัดสรรหรือ GitHub repo
+    tr: Codex becerilerini seçilmiş listeden veya GitHub deposundan kurun
+    uk: Встановлюйте навички Codex із курованого списку чи репозиторію GitHub
+    vi: Cài đặt skill Codex từ danh sách tuyển chọn hoặc repo GitHub
   author: OpenAI
   avatar: https://avatars.githubusercontent.com/u/14957082
   path: /openai/.system/skill-installer
