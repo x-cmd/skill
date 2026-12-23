@@ -20,7 +20,6 @@
     ja: ChatGPT Apps SDK アプリケーションの構築、雛形作成、リファクタリング、トラブルシューティング
     ko: ChatGPT Apps SDK 애플리케이션을 구축, 스캐폴딩, 리팩터링, 문제 해결합니다
     pl: Buduje, tworzy szkielety, refaktoryzuje i rozwiązuje problemy aplikacji ChatGPT Apps SDK
-    pt: Crie, estruture, refatore e solucione problemas de aplicações do ChatGPT Apps SDK
     pt-br: Crie, estruture, refatore e solucione problemas de aplicações do ChatGPT Apps SDK
     pt-pt: Criar, estruturar, refatorar e resolver problemas em aplicações ChatGPT Apps SDK
     ro: Construiește, generează scheletul, refactorizează și depanează aplicații ChatGPT Apps SDK
@@ -58,7 +57,6 @@
     ja: Workers や Pages を使ってアプリケーションとインフラを Cloudflare にデプロイします
     ko: Workers, Pages를 사용해 애플리케이션과 인프라를 Cloudflare에 배포합니다
     pl: Wdraża aplikacje i infrastrukturę w Cloudflare z użyciem Workers i Pages
-    pt: Implante aplicações e infraestrutura na Cloudflare usando Workers e Pages
     pt-br: Implante aplicações e infraestrutura na Cloudflare usando Workers e Pages
     pt-pt: Fazer deploy de aplicações e infraestrutura na Cloudflare com Workers e Pages
     ro: Implementează aplicații și infrastructură pe Cloudflare folosind Workers, Pages
@@ -96,7 +94,6 @@
     ja: Playwright でテストしながら Web ゲームを構築・改良します
     ko: Playwright 테스트와 함께 웹 게임을 만들거나 반복 개선합니다
     pl: Tworzy i iteracyjnie rozwija gry webowe z testami w Playwright
-    pt: Crie ou itere um jogo web com testes em Playwright
     pt-br: Crie ou itere um jogo web com testes em Playwright
     pt-pt: Criar ou iterar um jogo web com testes Playwright
     ro: Construiește sau iterează un joc web cu testare Playwright
@@ -133,7 +130,6 @@
     ja: .docx 文書の読み取り、作成、編集
     ko: .docx 문서를 읽고, 생성하고, 편집합니다
     pl: Odczytuje, tworzy i edytuje dokumenty .docx
-    pt: Leia, crie ou edite documentos .docx
     pt-br: Leia, crie ou edite documentos .docx
     pt-pt: Ler, criar ou editar documentos .docx
     ro: Citește, creează sau editează documente .docx
@@ -171,7 +167,6 @@
     ja: Figma MCP サーバーでデザインコンテキスト、スクリーンショット、アセットを利用します
     ko: 디자인 컨텍스트, 스크린샷, 에셋에 Figma MCP 서버를 사용합니다
     pl: Używa serwera Figma MCP do pobierania kontekstu projektu, zrzutów ekranu i zasobów
-    pt: Use o servidor Figma MCP para contexto de design, capturas de tela e assets
     pt-br: Use o servidor Figma MCP para contexto de design, capturas de tela e assets
     pt-pt: Usar o servidor MCP do Figma para contexto de design, screenshots e recursos
     ro: Folosește serverul MCP Figma pentru context de design, capturi de ecran, resurse
@@ -209,7 +204,6 @@
     ja: Figma のノードを本番対応のコードに変換します
     ko: Figma 노드를 프로덕션에 바로 쓸 수 있는 코드로 변환합니다
     pl: Przekłada węzły Figma na kod gotowy do produkcji
-    pt: Transforme nós do Figma em código pronto para produção
     pt-br: Transforme nós do Figma em código pronto para produção
     pt-pt: Converter nós do Figma em código pronto para produção
     ro: Transformă nodurile Figma în cod gata de producție
@@ -247,7 +241,6 @@
     ja: GitHub PR レビューのコメントに対応します
     ko: GitHub PR 리뷰의 코멘트를 처리합니다
     pl: Odpowiada na komentarze z przeglądu PR na GitHubie
-    pt: Responda aos comentários de revisão de um PR no GitHub
     pt-br: Responda aos comentários de revisão de um PR no GitHub
     pt-pt: Responder a comentários numa revisão de PR no GitHub
     ro: Rezolvă comentariile dintr-o revizuire de PR pe GitHub
@@ -285,7 +278,6 @@
     ja: 失敗している GitHub CI アクションを修正します
     ko: 실패하는 GitHub CI 액션을 수정합니다
     pl: Naprawia nieudane akcje CI w GitHub
-    pt: Corrija actions de CI com falha no GitHub
     pt-br: Corrija actions de CI com falha no GitHub
     pt-pt: Corrigir ações de CI do GitHub que estão a falhar
     ro: Repară acțiunile CI GitHub care eșuează
@@ -323,7 +315,6 @@
     ja: OpenAI Image API で画像を生成・編集します
     ko: OpenAI Image API로 이미지를 생성하거나 편집합니다
     pl: Generuje i edytuje obrazy przez OpenAI Image API
-    pt: Gere ou edite imagens via OpenAI Image API
     pt-br: Gere ou edite imagens via OpenAI Image API
     pt-pt: Gerar ou editar imagens através da OpenAI Image API
     ro: Generează sau editează imagini prin OpenAI Image API
@@ -361,7 +352,6 @@
     ja: Jupyter notebook の作成、雛形生成、編集
     ko: Jupyter 노트북을 생성, 스캐폴딩, 편집합니다
     pl: Tworzy, przygotowuje szkielety i edytuje notebooki Jupyter
-    pt: Crie, estruture ou edite notebooks Jupyter
     pt-br: Crie, estruture ou edite notebooks Jupyter
     pt-pt: Criar, estruturar ou editar notebooks Jupyter
     ro: Creează, generează scheletul sau editează notebook-uri Jupyter
@@ -399,7 +389,6 @@
     ja: Linear で issue、プロジェクト、チームのワークフローを管理します
     ko: Linear에서 이슈, 프로젝트, 팀 워크플로를 관리합니다
     pl: Zarządza zgłoszeniami, projektami i workflow zespołu w Linear
-    pt: Gerencie issues, projetos e fluxos de equipe no Linear
     pt-br: Gerencie issues, projetos e fluxos de equipe no Linear
     pt-pt: Gerir issues, projetos e fluxos de equipa no Linear
     ro: Gestionează issue-uri, proiecte și fluxuri de echipă în Linear
@@ -436,7 +425,6 @@
     ja: Web プロジェクトを Netlify にデプロイします
     ko: 웹 프로젝트를 Netlify에 배포합니다
     pl: Wdraża projekty webowe w Netlify
-    pt: Implante projetos web na Netlify
     pt-br: Implante projetos web na Netlify
     pt-pt: Fazer deploy de projetos web na Netlify
     ro: Implementează proiecte web pe Netlify
@@ -474,7 +462,6 @@
     ja: 会話を構造化された Notion ページにまとめます
     ko: 대화를 구조화된 Notion 페이지로 기록합니다
     pl: Zapisuje rozmowy jako ustrukturyzowane strony Notion
-    pt: Registre conversas em páginas estruturadas do Notion
     pt-br: Registre conversas em páginas estruturadas do Notion
     pt-pt: Registar conversas em páginas estruturadas do Notion
     ro: Capturează conversațiile în pagini Notion structurate
@@ -512,7 +499,6 @@
     ja: Notion のコンテキストと会議に合わせたアジェンダで会議を準備します
     ko: Notion 컨텍스트와 맞춤 안건으로 회의를 준비합니다
     pl: Przygotowuje spotkania z kontekstem z Notion i dopasowaną agendą
-    pt: Prepare reuniões com contexto do Notion e pautas sob medida
     pt-br: Prepare reuniões com contexto do Notion e pautas sob medida
     pt-pt: Preparar reuniões com contexto do Notion e agendas à medida
     ro: Pregătește întâlniri cu context din Notion și agende adaptate
@@ -550,7 +536,6 @@
     ja: Notion のコンテンツを調査し、要約やレポートを作成します
     ko: Notion 콘텐츠를 조사하고 브리프/보고서를 작성합니다
     pl: Przeszukuje treści w Notion i tworzy briefy oraz raporty
-    pt: Pesquise conteúdo no Notion e produza resumos/relatórios
     pt-br: Pesquise conteúdo no Notion e produza resumos/relatórios
     pt-pt: Pesquisar conteúdos do Notion e produzir resumos/relatórios
     ro: Cercetează conținut Notion și produce sinteze/rapoarte
@@ -588,7 +573,6 @@
     ja: Notion の仕様を実装計画に落とし込みます
     ko: Notion 명세를 구현 계획으로 전환합니다
     pl: Przekształca specyfikacje z Notion w plany implementacji
-    pt: Transforme especificações do Notion em planos de implementação
     pt-br: Transforme especificações do Notion em planos de implementação
     pt-pt: Transformar especificações do Notion em planos de implementação
     ro: Transformă specificațiile Notion în planuri de implementare
@@ -626,7 +610,6 @@
     ja: 最新の OpenAI 公式ドキュメントを参照します
     ko: 최신 OpenAI 공식 문서에 접근합니다
     pl: Dostęp do aktualnej oficjalnej dokumentacji OpenAI
-    pt: Acesse a documentação oficial atualizada da OpenAI
     pt-br: Acesse a documentação oficial atualizada da OpenAI
     pt-pt: Aceder à documentação oficial atualizada da OpenAI
     ro: Accesează documentația oficială OpenAI la zi
@@ -663,7 +646,6 @@
     ja: PDF ファイルの読み取り、作成、レビュー
     ko: PDF 파일을 읽고, 생성하고, 검토합니다
     pl: Odczytuje, tworzy i przegląda pliki PDF
-    pt: Leia, crie ou revise arquivos PDF
     pt-br: Leia, crie ou revise arquivos PDF
     pt-pt: Ler, criar ou rever ficheiros PDF
     ro: Citește, creează sau revizuiește fișiere PDF
@@ -701,7 +683,6 @@
     ja: ターミナルから実際のブラウザを自動操作します
     ko: 터미널에서 실제 브라우저를 자동화합니다
     pl: Automatyzuje prawdziwą przeglądarkę z poziomu terminala
-    pt: Automatize um navegador real pelo terminal
     pt-br: Automatize um navegador real pelo terminal
     pt-pt: Automatizar um browser real a partir do terminal
     ro: Automatizează un browser real din terminal
@@ -739,7 +720,6 @@
     ja: アプリケーションを Render にデプロイします
     ko: 애플리케이션을 Render에 배포합니다
     pl: Wdraża aplikacje w Render
-    pt: Implante aplicações no Render
     pt-br: Implante aplicações no Render
     pt-pt: Fazer deploy de aplicações no Render
     ro: Implementează aplicații pe Render
@@ -777,7 +757,6 @@
     ja: デスクトップやシステムのスクリーンショットを撮影します
     ko: 데스크톱 또는 시스템 스크린샷을 캡처합니다
     pl: Wykonuje zrzuty ekranu pulpitu lub systemu
-    pt: Faça capturas de tela da área de trabalho ou do sistema
     pt-br: Faça capturas de tela da área de trabalho ou do sistema
     pt-pt: Capturar screenshots do ambiente de trabalho ou do sistema
     ro: Capturează capturi de ecran ale desktopului sau sistemului
@@ -815,7 +794,6 @@
     ja: セキュリティのベストプラクティスに基づくレビュー
     ko: 보안 모범 사례 리뷰를 수행합니다
     pl: Przeglądy zgodności z dobrymi praktykami bezpieczeństwa
-    pt: Revisões de boas práticas de segurança
     pt-br: Revisões de boas práticas de segurança
     pt-pt: Revisões de boas práticas de segurança
     ro: Revizuiri privind bunele practici de securitate
@@ -853,7 +831,6 @@
     ja: git からセキュリティ担当の所有関係トポロジーを構築します
     ko: git에서 보안 소유권 토폴로지를 구축합니다
     pl: Buduje na podstawie git mapę odpowiedzialności za bezpieczeństwo
-    pt: Construa uma topologia de responsabilidade de segurança a partir do git
     pt-br: Construa uma topologia de responsabilidade de segurança a partir do git
     pt-pt: Construir a topologia de responsabilidade pela segurança a partir do git
     ro: Construiește topologia responsabilităților de securitate din git
@@ -891,7 +868,6 @@
     ja: リポジトリの内容に基づく脅威モデリング
     ko: 저장소에 기반한 위협 모델링을 수행합니다
     pl: Modelowanie zagrożeń oparte na repozytorium
-    pt: Modelagem de ameaças baseada no repositório
     pt-br: Modelagem de ameaças baseada no repositório
     pt-pt: Modelação de ameaças baseada no repositório
     ro: Modelare a amenințărilor bazată pe depozit
@@ -929,7 +905,6 @@
     ja: Sentry の issue とイベントを調査します
     ko: Sentry 이슈와 이벤트를 살펴봅니다
     pl: Sprawdza issues i zdarzenia w Sentry
-    pt: Inspecione issues e eventos do Sentry
     pt-br: Inspecione issues e eventos do Sentry
     pt-pt: Inspecionar issues e eventos do Sentry
     ro: Inspectează issue-urile și evenimentele Sentry
@@ -967,7 +942,6 @@
     ja: Sora の動画を生成、リミックス、ポーリング、ダウンロードします
     ko: Sora 영상을 생성, 리믹스, 폴링, 다운로드합니다
     pl: Generuje, remiksuje, sprawdza status i pobiera filmy Sora
-    pt: Gere, faça remix, consulte o status e baixe vídeos do Sora
     pt-br: Gere, faça remix, consulte o status e baixe vídeos do Sora
     pt-pt: Gerar, remisturar, consultar o estado e descarregar vídeos do Sora
     ro: Generează, remixează, interoghează periodic și descarcă videoclipuri Sora
@@ -1005,7 +979,6 @@
     ja: OpenAI Audio API によるテキスト読み上げナレーション
     ko: OpenAI Audio API를 통한 텍스트 음성 변환 내레이션입니다
     pl: Narracja text-to-speech przez OpenAI Audio API
-    pt: Narração de texto para fala via OpenAI Audio API
     pt-br: Narração de texto para fala via OpenAI Audio API
     pt-pt: Narração de texto para fala através da OpenAI Audio API
     ro: Narațiune text în vorbire prin OpenAI Audio API
@@ -1043,7 +1016,6 @@
     ja: スプレッドシート（.xlsx、.csv）の作成、編集、分析
     ko: 스프레드시트(.xlsx, .csv)를 생성, 편집, 분석합니다
     pl: Tworzy, edytuje i analizuje arkusze kalkulacyjne (.xlsx, .csv)
-    pt: Crie, edite e analise planilhas (.xlsx, .csv)
     pt-br: Crie, edite e analise planilhas (.xlsx, .csv)
     pt-pt: Criar, editar e analisar folhas de cálculo (.xlsx, .csv)
     ro: Creează, editează, analizează foi de calcul (.xlsx, .csv)
@@ -1081,7 +1053,6 @@
     ja: 音声ファイルをテキストに文字起こしします
     ko: 오디오 파일을 텍스트로 전사합니다
     pl: Transkrybuje pliki audio na tekst
-    pt: Transcreva arquivos de áudio para texto
     pt-br: Transcreva arquivos de áudio para texto
     pt-pt: Transcrever ficheiros de áudio para texto
     ro: Transcrie fișiere audio în text
@@ -1119,7 +1090,6 @@
     ja: アプリケーションやウェブサイトを Vercel にデプロイします
     ko: 애플리케이션과 웹사이트를 Vercel에 배포합니다
     pl: Wdraża aplikacje i strony w Vercel
-    pt: Implante aplicações e sites na Vercel
     pt-br: Implante aplicações e sites na Vercel
     pt-pt: Fazer deploy de aplicações e sites na Vercel
     ro: Implementează aplicații și site-uri web pe Vercel
@@ -1157,7 +1127,6 @@
     ja: ステージ、commit、push を行い、GitHub PR を作成します
     ko: 스테이징, 커밋, 푸시 후 GitHub PR을 엽니다
     pl: Dodaje do stage, commituje, pushuje i otwiera PR na GitHubie
-    pt: Faça stage, commit, push e abra um PR no GitHub
     pt-br: Faça stage, commit, push e abra um PR no GitHub
     pt-pt: Fazer stage, commit, push e abrir um PR no GitHub
     ro: Pune în staging, face commit, push și deschide un PR pe GitHub
@@ -1194,7 +1163,6 @@
     ja: 厳選リストや GitHub リポジトリから Codex スキルをインストールします
     ko: 큐레이션 목록이나 GitHub 저장소에서 Codex 스킬을 설치합니다
     pl: Instaluje skille Codex z wyselekcjonowanej listy lub repozytorium GitHub
-    pt: Instale skills do Codex a partir de uma lista selecionada ou de um repositório do GitHub
     pt-br: Instale skills do Codex a partir de uma lista selecionada ou de um repositório do GitHub
     pt-pt: Instalar skills do Codex a partir de uma lista selecionada ou de um repositório GitHub
     ro: Instalează skill-uri Codex din lista curată sau dintr-un depozit GitHub

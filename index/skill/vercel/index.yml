@@ -21,7 +21,6 @@
     ja: AI エージェント向けのブラウザ自動化 CLI。ウェブサイトの操作、フォーム入力、ボタンのクリック、スクリーンショット撮影、データ抽出、Web アプリのテスト、ブラウザ作業の自動化が必要な場合に使用します。
     ko: AI 에이전트를 위한 브라우저 자동화 CLI입니다. 사용자가 웹사이트와 상호작용하거나, 양식을 작성하거나, 버튼을 클릭하거나, 스크린샷을 찍거나, 데이터를 추출하거나, 웹 앱을 테스트하거나, 브라우저 작업을 자동화해야 할 때 사용합니다.
     pl: CLI do automatyzacji przeglądarki dla agentów AI. Używaj, gdy użytkownik musi wchodzić w interakcję ze stronami, wypełniać formularze, klikać przyciski, robić zrzuty ekranu, wyodrębniać dane, testować aplikacje webowe lub automatyzować zadania w przeglądarce.
-    pt: CLI de automação de navegador para agentes de IA. Use quando o usuário precisar interagir com sites, preencher formulários, clicar em botões, fazer capturas de tela, extrair dados, testar apps web ou automatizar tarefas no navegador.
     pt-br: CLI de automação de navegador para agentes de IA. Use quando o usuário precisar interagir com sites, preencher formulários, clicar em botões, fazer capturas de tela, extrair dados, testar apps web ou automatizar tarefas no navegador.
     pt-pt: CLI de automação de browser para agentes de IA. Usa quando o utilizador precisar de interagir com sites, preencher formulários, clicar em botões, tirar screenshots, extrair dados, testar aplicações web ou automatizar tarefas no browser.
     ro: CLI de automatizare a browserului pentru agenți AI. Se folosește când utilizatorul trebuie să interacționeze cu site-uri, să completeze formulare, să apese butoane, să facă capturi de ecran, să extragă date, să testeze aplicații web sau să automatizeze sarcini în browser.

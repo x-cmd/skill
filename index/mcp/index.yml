@@ -22,7 +22,6 @@
     ja: LLM と AI コードエディター向けの最新のコードドキュメント
     ko: LLM과 AI 코드 편집기를 위한 최신 코드 문서입니다
     pl: Aktualna dokumentacja kodu dla LLM i edytorów kodu AI
-    pt: Documentação de código atualizada para LLMs e editores de código com IA
     pt-br: Documentação de código atualizada para LLMs e editores de código com IA
     pt-pt: Documentação de código atualizada para LLM e editores de código com IA
     ro: Documentație de cod la zi pentru LLM-uri și editoare de cod cu AI
@@ -66,7 +65,6 @@
     ja: GitHub の操作（PR、issue、リポジトリ）
     ko: GitHub 작업 - PR, 이슈, 저장소
     pl: Operacje na GitHubie - PR, issues, repozytoria
-    pt: "Operações no GitHub: PRs, issues, repositórios"
     pt-br: "Operações no GitHub: PRs, issues, repositórios"
     pt-pt: Operações do GitHub - PR, issues, repositórios
     ro: Operațiuni GitHub - PR-uri, issue-uri, depozite
@@ -110,7 +108,6 @@
     ja: Web のスクレイピングとクロール
     ko: 웹 스크레이핑 및 크롤링
     pl: Scraping i crawling stron internetowych
-    pt: Web scraping e crawling
     pt-br: Web scraping e crawling
     pt-pt: Web scraping e crawling
     ro: Web scraping și crawling
@@ -154,7 +151,6 @@
     ja: Supabase のデータベース操作
     ko: Supabase 데이터베이스 작업
     pl: Operacje na bazie danych Supabase
-    pt: Operações de banco de dados no Supabase
     pt-br: Operações de banco de dados no Supabase
     pt-pt: Operações de base de dados Supabase
     ro: Operațiuni cu baze de date Supabase
@@ -197,7 +193,6 @@
     ja: セッションをまたぐ永続メモリ
     ko: 세션 간에 유지되는 메모리
     pl: Trwała pamięć między sesjami
-    pt: Memória persistente entre sessões
     pt-br: Memória persistente entre sessões
     pt-pt: Memória persistente entre sessões
     ro: Memorie persistentă între sesiuni
@@ -239,7 +234,6 @@
     ja: 思考の連鎖（Chain-of-thought）による推論
     ko: 단계적 사고(chain-of-thought) 추론
     pl: Rozumowanie krok po kroku (chain-of-thought)
-    pt: Raciocínio em cadeia (chain-of-thought)
     pt-br: Raciocínio em cadeia (chain-of-thought)
     pt-pt: Raciocínio em cadeia (chain-of-thought)
     ro: Raționament de tip chain-of-thought
@@ -281,7 +275,6 @@
     ja: Vercel のデプロイとプロジェクト
     ko: Vercel 배포 및 프로젝트
     pl: Wdrożenia i projekty Vercel
-    pt: Implantações e projetos na Vercel
     pt-br: Implantações e projetos na Vercel
     pt-pt: Deployments e projetos Vercel
     ro: Deployment-uri și proiecte Vercel
@@ -320,7 +313,6 @@
     ja: Railway のデプロイ
     ko: Railway 배포
     pl: Wdrożenia w Railway
-    pt: Implantações no Railway
     pt-br: Implantações no Railway
     pt-pt: Deployments no Railway
     ro: Deployment-uri Railway
@@ -362,7 +354,6 @@
     ja: Cloudflare のドキュメント検索
     ko: Cloudflare 문서 검색
     pl: Wyszukiwanie w dokumentacji Cloudflare
-    pt: Busca na documentação da Cloudflare
     pt-br: Busca na documentação da Cloudflare
     pt-pt: Pesquisa na documentação da Cloudflare
     ro: Căutare în documentația Cloudflare
@@ -401,7 +392,6 @@
     ja: Cloudflare Workers のビルド
     ko: Cloudflare Workers 빌드
     pl: Buildy Cloudflare Workers
-    pt: Builds do Cloudflare Workers
     pt-br: Builds do Cloudflare Workers
     pt-pt: Builds do Cloudflare Workers
     ro: Build-uri Cloudflare Workers
@@ -440,7 +430,6 @@
     ja: Cloudflare Workers のバインディング
     ko: Cloudflare Workers 바인딩
     pl: Bindingi Cloudflare Workers
-    pt: Bindings do Cloudflare Workers
     pt-br: Bindings do Cloudflare Workers
     pt-pt: Bindings do Cloudflare Workers
     ro: Binding-uri Cloudflare Workers
@@ -480,7 +469,6 @@
     ja: Cloudflare のオブザーバビリティ/ログ
     ko: Cloudflare 관측성/로그
     pl: Observability i logi Cloudflare
-    pt: Observabilidade e logs da Cloudflare
     pt-br: Observabilidade e logs da Cloudflare
     pt-pt: Observabilidade/logs da Cloudflare
     ro: Observabilitate/jurnale Cloudflare
@@ -519,7 +507,6 @@
     ja: ClickHouse の分析クエリ
     ko: ClickHouse 분석 쿼리
     pl: Zapytania analityczne w ClickHouse
-    pt: Consultas analíticas no ClickHouse
     pt-br: Consultas analíticas no ClickHouse
     pt-pt: Consultas analíticas no ClickHouse
     ro: Interogări analitice ClickHouse
@@ -558,7 +545,6 @@
     ja: Magic UI コンポーネント
     ko: Magic UI 컴포넌트
     pl: Komponenty Magic UI
-    pt: Componentes Magic UI
     pt-br: Componentes Magic UI
     pt-pt: Componentes Magic UI
     ro: Componente Magic UI
@@ -600,7 +586,6 @@
     ja: ファイルシステム操作（パスを設定してください）
     ko: 파일 시스템 작업(경로를 설정하세요)
     pl: Operacje na systemie plików (ustaw swoją ścieżkę)
-    pt: Operações no sistema de arquivos (defina seu caminho)
     pt-br: Operações no sistema de arquivos (defina seu caminho)
     pt-pt: Operações no sistema de ficheiros (define o teu caminho)
     ro: Operațiuni cu sistemul de fișiere (setați calea dvs.)
@@ -644,7 +629,6 @@
     ja: 会議のコンテキストを検索して参照
     ko: 회의 컨텍스트를 검색하고 접근합니다
     pl: Wyszukiwanie i dostęp do kontekstu ze spotkań
-    pt: Busque e acesse o contexto de reuniões
     pt-br: Busque e acesse o contexto de reuniões
     pt-pt: Pesquisar e aceder ao contexto de reuniões
     ro: Căutare și acces la contextul din întâlniri
@@ -683,7 +667,6 @@
     ja: AI でプレゼンテーション、ドキュメント、SNS 投稿、サイトを作成
     ko: AI로 프레젠테이션, 문서, 소셜 콘텐츠, 사이트를 만듭니다
     pl: Tworzenie z AI prezentacji, dokumentów, treści społecznościowych i stron
-    pt: Crie apresentações, documentos, posts sociais e sites com IA
     pt-br: Crie apresentações, documentos, posts sociais e sites com IA
     pt-pt: Criar apresentações, documentos, publicações sociais e sites com IA
     ro: Creați prezentări, documente, postări sociale și site-uri cu AI
@@ -721,7 +704,6 @@
     ja: CRM レコードの分析と更新
     ko: CRM 레코드를 분석하고 업데이트합니다
     pl: Analiza i aktualizacja rekordów CRM
-    pt: Analise e atualize registros de CRM
     pt-br: Analise e atualize registros de CRM
     pt-pt: Analisar e atualizar registos de CRM
     ro: Analiza și actualizarea înregistrărilor CRM
@@ -758,7 +740,6 @@
     ja: bioRxiv と medRxiv のプレプリントデータにアクセス
     ko: bioRxiv 및 medRxiv 프리프린트 데이터에 접근합니다
     pl: Dostęp do danych o preprintach bioRxiv i medRxiv
-    pt: Acesse dados de preprints do bioRxiv e medRxiv
     pt-br: Acesse dados de preprints do bioRxiv e medRxiv
     pt-pt: Aceder a dados de preprints do bioRxiv e do medRxiv
     ro: Acces la datele preprinturilor bioRxiv și medRxiv
@@ -795,7 +776,6 @@
     ja: ChEMBL Database にアクセス
     ko: ChEMBL 데이터베이스에 접근합니다
     pl: Dostęp do bazy ChEMBL
-    pt: Acesse o banco de dados ChEMBL
     pt-br: Acesse o banco de dados ChEMBL
     pt-pt: Aceder à base de dados ChEMBL
     ro: Acces la baza de date ChEMBL
@@ -832,7 +812,6 @@
     ja: ClinicalTrials.gov のデータにアクセス
     ko: ClinicalTrials.gov 데이터에 접근합니다
     pl: Dostęp do danych ClinicalTrials.gov
-    pt: Acesse dados do ClinicalTrials.gov
     pt-br: Acesse dados do ClinicalTrials.gov
     pt-pt: Aceder a dados do ClinicalTrials.gov
     ro: Acces la datele ClinicalTrials.gov
@@ -869,7 +848,6 @@
     ja: CMS Coverage Database にアクセス
     ko: CMS Coverage Database에 접근합니다
     pl: Dostęp do bazy CMS Coverage
-    pt: Acesse o CMS Coverage Database
     pt-br: Acesse o CMS Coverage Database
     pt-pt: Aceder à base de dados de cobertura da CMS
     ro: Acces la baza de date CMS Coverage
@@ -906,7 +884,6 @@
     ja: ICD-10-CM と ICD-10-PCS のコードセットにアクセス
     ko: ICD-10-CM 및 ICD-10-PCS 코드 세트에 접근합니다
     pl: Dostęp do zestawów kodów ICD-10-CM i ICD-10-PCS
-    pt: Acesse os conjuntos de códigos ICD-10-CM e ICD-10-PCS
     pt-br: Acesse os conjuntos de códigos ICD-10-CM e ICD-10-PCS
     pt-pt: Aceder aos conjuntos de códigos ICD-10-CM e ICD-10-PCS
     ro: Acces la seturile de coduri ICD-10-CM și ICD-10-PCS
@@ -943,7 +920,6 @@
     ja: 米国の National Provider Identifier（NPI）Registry にアクセス
     ko: 미국 National Provider Identifier(NPI) Registry에 접근합니다
     pl: Dostęp do amerykańskiego rejestru National Provider Identifier (NPI)
-    pt: Acesse o registro US National Provider Identifier (NPI)
     pt-br: Acesse o registro US National Provider Identifier (NPI)
     pt-pt: Aceder ao registo National Provider Identifier (NPI) dos EUA
     ro: Acces la registrul US National Provider Identifier (NPI)
@@ -980,7 +956,6 @@
     ja: 会社のナレッジグラフを検索・更新
     ko: 회사의 지식 그래프를 검색하고 업데이트합니다
     pl: Wyszukiwanie i aktualizowanie grafu wiedzy Twojej firmy
-    pt: Busque e atualize o grafo de conhecimento da sua empresa
     pt-br: Busque e atualize o grafo de conhecimento da sua empresa
     pt-pt: Pesquisar e atualizar o grafo de conhecimento da tua empresa
     ro: Căutare și actualizare în graful de cunoștințe al companiei
@@ -1017,7 +992,6 @@
     ja: 企業と人物の発見、調査、情報の拡充
     ko: 기업과 인물을 발굴, 조사하고 정보를 보강합니다
     pl: Odkrywanie, badanie i wzbogacanie danych o firmach i osobach
-    pt: Descubra, pesquise e enriqueça dados de empresas e pessoas
     pt-br: Descubra, pesquise e enriqueça dados de empresas e pessoas
     pt-pt: Descobrir, investigar e enriquecer dados de empresas e pessoas
     ro: Descoperiți, cercetați și îmbogățiți date despre companii și persoane
@@ -1054,7 +1028,6 @@
     ja: 検索にリアルタイムのソーシャルメディアデータを追加
     ko: 검색에 실시간 소셜 미디어 데이터를 더합니다
     pl: Dodaj do wyszukiwań dane z mediów społecznościowych w czasie rzeczywistym
-    pt: Adicione dados de redes sociais em tempo real às suas buscas
     pt-br: Adicione dados de redes sociais em tempo real às suas buscas
     pt-pt: Adiciona dados de redes sociais em tempo real às tuas pesquisas
     ro: Adăugați date din rețelele sociale în timp real la căutări
@@ -1091,7 +1064,6 @@
     ja: 学術研究と引用で回答を強化
     ko: 학술 연구와 인용으로 응답을 강화합니다
     pl: Wzbogacanie odpowiedzi o badania naukowe i cytowania
-    pt: Aprimore respostas com pesquisas acadêmicas e citações
     pt-br: Aprimore respostas com pesquisas acadêmicas e citações
     pt-pt: Melhorar respostas com investigação académica e citações
     ro: Îmbogățiți răspunsurile cu cercetare academică și citări
@@ -1128,7 +1100,6 @@
     ja: チケットや注文などを管理するイベントプラットフォーム
     ko: 티켓, 주문 등을 관리하는 이벤트 플랫폼
     pl: Platforma eventowa do zarządzania biletami, zamówieniami i nie tylko
-    pt: Plataforma de eventos para gerenciar ingressos, pedidos e muito mais
     pt-br: Plataforma de eventos para gerenciar ingressos, pedidos e muito mais
     pt-pt: Plataforma de eventos para gerir bilhetes, encomendas e muito mais
     ro: Platformă de evenimente pentru gestionarea biletelor, comenzilor și altele
@@ -1165,7 +1136,6 @@
     ja: 企業と連絡先のデータを検索
     ko: 기업 및 연락처 데이터를 찾습니다
     pl: Wyszukiwanie danych firm i kontaktów
-    pt: Encontre dados de empresas e contatos
     pt-br: Encontre dados de empresas e contatos
     pt-pt: Encontrar dados de empresas e contactos
     ro: Găsiți date despre companii și contacte
@@ -1202,7 +1172,6 @@
     ja: 325 以上のマーケティング、分析、CRM データソースを接続
     ko: 325개 이상의 마케팅, 분석, CRM 데이터 소스를 연결합니다
     pl: Połączenie z ponad 325 źródłami danych marketingowych, analitycznych i CRM
-    pt: Conecte mais de 325 fontes de dados de marketing, analytics e CRM
     pt-br: Conecte mais de 325 fontes de dados de marketing, analytics e CRM
     pt-pt: Ligar mais de 325 fontes de dados de marketing, análise e CRM
     ro: Conectați peste 325 de surse de date de marketing, analiză și CRM
@@ -1239,7 +1208,6 @@
     ja: Linear で issue、プロジェクト、チームのワークフローを管理します
     ko: Linear에서 이슈, 프로젝트, 팀 워크플로를 관리합니다
     pl: Zarządza zgłoszeniami, projektami i workflow zespołu w Linear
-    pt: Gerencie issues, projetos e fluxos de equipe no Linear
     pt-br: Gerencie issues, projetos e fluxos de equipe no Linear
     pt-pt: Gerir issues, projetos e fluxos de equipa no Linear
     ro: Gestionează issue-uri, proiecte și fluxuri de echipă în Linear
@@ -1276,7 +1244,6 @@
     ja: Netlify でウェブサイトを作成、デプロイ、管理、保護
     ko: Netlify에서 웹사이트를 생성, 배포, 관리, 보호합니다
     pl: Tworzenie, wdrażanie, zabezpieczanie stron w Netlify i zarządzanie nimi
-    pt: Crie, implante, gerencie e proteja sites na Netlify
     pt-br: Crie, implante, gerencie e proteja sites na Netlify
     pt-pt: Criar, fazer deploy, gerir e proteger sites na Netlify
     ro: Creați, implementați, gestionați și securizați site-uri pe Netlify
@@ -1313,7 +1280,6 @@
     ja: クラウド向けソリューションの発見、評価、購入
     ko: 클라우드용 솔루션을 탐색, 평가, 구매합니다
     pl: Odkrywaj, oceniaj i kupuj rozwiązania dla chmury
-    pt: Descubra, avalie e compre soluções para a nuvem
     pt-br: Descubra, avalie e compre soluções para a nuvem
     pt-pt: Descobrir, avaliar e comprar soluções para a cloud
     ro: Descoperiți, evaluați și cumpărați soluții pentru cloud
@@ -1350,7 +1316,6 @@
     ja: Hugging Face Hub と数千の Gradio Apps にアクセス
     ko: Hugging Face Hub와 수천 개의 Gradio 앱에 접근합니다
     pl: Dostęp do Hugging Face Hub i tysięcy aplikacji Gradio
-    pt: Acesse o Hugging Face Hub e milhares de apps Gradio
     pt-br: Acesse o Hugging Face Hub e milhares de apps Gradio
     pt-pt: Aceder ao Hugging Face Hub e a milhares de aplicações Gradio
     ro: Acces la Hugging Face Hub și la mii de aplicații Gradio
@@ -1387,7 +1352,6 @@
     ja: SEO と AI 検索の分析
     ko: SEO 및 AI 검색 분석
     pl: Analityka SEO i wyszukiwania AI
-    pt: Análise de SEO e de buscas com IA
     pt-br: Análise de SEO e de buscas com IA
     pt-pt: SEO e análise de pesquisa com IA
     ro: Analiză SEO și căutare AI
@@ -1424,7 +1388,6 @@
     ja: AI 検索で選ばれるコンテンツを作成
     ko: AI 검색에서 앞서는 콘텐츠를 제작합니다
     pl: Twórz treści, które wygrywają w wyszukiwaniu AI
-    pt: Crie conteúdo que se destaca nas buscas com IA
     pt-br: Crie conteúdo que se destaca nas buscas com IA
     pt-pt: Cria conteúdo que se destaca na pesquisa com IA
     ro: Creați conținut care câștigă în căutarea AI
@@ -1461,7 +1424,6 @@
     ja: Amplitude のデータを検索、参照してインサイトを取得
     ko: Amplitude 데이터를 검색하고, 접근하고, 인사이트를 얻습니다
     pl: Wyszukiwanie, przeglądanie i analiza danych z Amplitude
-    pt: Busque, acesse e obtenha insights dos seus dados do Amplitude
     pt-br: Busque, acesse e obtenha insights dos seus dados do Amplitude
     pt-pt: Pesquisar, aceder e obter insights sobre os teus dados do Amplitude
     ro: Căutați, accesați și obțineți informații din datele Amplitude
@@ -1498,7 +1460,6 @@
     ja: Asana に接続してタスク、プロジェクト、目標を調整
     ko: Asana에 연결해 작업, 프로젝트, 목표를 조율합니다
     pl: Połączenie z Asana do koordynowania zadań, projektów i celów
-    pt: Conecte-se ao Asana para coordenar tarefas, projetos e metas
     pt-br: Conecte-se ao Asana para coordenar tarefas, projetos e metas
     pt-pt: Ligar ao Asana para coordenar tarefas, projetos e objetivos
     ro: Conectați-vă la Asana pentru a coordona sarcini, proiecte și obiective
@@ -1535,7 +1496,6 @@
     ja: Claude から Jira と Confluence にアクセス
     ko: Claude에서 Jira와 Confluence에 접근합니다
     pl: Dostęp do Jira i Confluence z poziomu Claude
-    pt: Acesse o Jira e o Confluence pelo Claude
     pt-br: Acesse o Jira e o Confluence pelo Claude
     pt-pt: Aceder ao Jira e ao Confluence a partir do Claude
     ro: Acces la Jira și Confluence din Claude
@@ -1572,7 +1532,6 @@
     ja: 企業インテリジェンスと人材分析
     ko: 기업 인텔리전스 및 인력 분석
     pl: Informacje o firmach i analityka zatrudnienia
-    pt: Inteligência sobre empresas e análise da força de trabalho
     pt-br: Inteligência sobre empresas e análise da força de trabalho
     pt-pt: Inteligência empresarial e análise da força de trabalho
     ro: Informații despre companii și analiza forței de muncă
@@ -1609,7 +1568,6 @@
     ja: 科学向けのテンプレートとアイコンを検索して利用
     ko: 과학 템플릿과 아이콘을 검색해 사용합니다
     pl: Wyszukiwanie i używanie naukowych szablonów i ikon
-    pt: Busque e use templates e ícones científicos
     pt-br: Busque e use templates e ícones científicos
     pt-pt: Procurar e usar modelos e ícones científicos
     ro: Căutați și folosiți șabloane și pictograme științifice
@@ -1646,7 +1604,6 @@
     ja: リンクの短縮、QR コードの生成、成果の追跡
     ko: 링크를 단축하고, QR 코드를 생성하고, 성과를 추적합니다
     pl: Skracanie linków, generowanie kodów QR i śledzenie wyników
-    pt: Encurte links, gere QR codes e acompanhe o desempenho
     pt-br: Encurte links, gere QR codes e acompanhe o desempenho
     pt-pt: Encurtar links, gerar códigos QR e acompanhar o desempenho
     ro: Scurtați linkuri, generați coduri QR și urmăriți performanța
@@ -1683,7 +1640,6 @@
     ja: ブロックチェーンデータにアクセスして分析
     ko: 블록체인 데이터에 접근하고 분석합니다
     pl: Dostęp do danych blockchain i ich analiza
-    pt: Acesse e analise dados de blockchain
     pt-br: Acesse e analise dados de blockchain
     pt-pt: Aceder a dados de blockchain e analisá-los
     ro: Accesați și analizați date blockchain
@@ -1720,7 +1676,6 @@
     ja: Box のコンテンツを検索、参照してインサイトを取得
     ko: Box 콘텐츠를 검색하고, 접근하고, 인사이트를 얻습니다
     pl: Wyszukiwanie, przeglądanie i analiza Twoich treści w Box
-    pt: Busque, acesse e obtenha insights do seu conteúdo no Box
     pt-br: Busque, acesse e obtenha insights do seu conteúdo no Box
     pt-pt: Pesquisar, aceder e obter insights sobre o teu conteúdo no Box
     ro: Căutați, accesați și obțineți informații din conținutul Box
@@ -1757,7 +1712,6 @@
     ja: Canva のデザインを検索、作成、自動入力、エクスポート
     ko: Canva 디자인을 검색, 생성, 자동 완성, 내보냅니다
     pl: Wyszukiwanie, tworzenie, automatyczne wypełnianie i eksport projektów Canva
-    pt: Busque, crie, preencha automaticamente e exporte designs do Canva
     pt-br: Busque, crie, preencha automaticamente e exporte designs do Canva
     pt-pt: Pesquisar, criar, preencher automaticamente e exportar designs do Canva
     ro: Căutați, creați, completați automat și exportați design-uri Canva
@@ -1794,7 +1748,6 @@
     ja: 350 のデータソースに対応するマネージド MCP プラットフォーム
     ko: 350개 소스를 위한 관리형 MCP 플랫폼
     pl: Zarządzana platforma MCP dla 350 źródeł
-    pt: Plataforma MCP gerenciada para 350 fontes
     pt-br: Plataforma MCP gerenciada para 350 fontes
     pt-pt: Plataforma MCP gerida para 350 fontes
     ro: Platformă MCP administrată pentru 350 de surse
@@ -1831,7 +1784,6 @@
     ja: PubMed の生物医学文献を検索
     ko: PubMed에서 생의학 문헌을 검색합니다
     pl: Wyszukiwanie literatury biomedycznej w PubMed
-    pt: Busque literatura biomédica no PubMed
     pt-br: Busque literatura biomédica no PubMed
     pt-pt: Pesquisar literatura biomédica no PubMed
     ro: Căutare în literatura biomedicală din PubMed
@@ -1868,7 +1820,6 @@
     ja: 見込み客の発掘、アカウント調査、パーソナライズしたアプローチ
     ko: 잠재 고객을 찾고, 거래처를 조사하고, 아웃리치를 개인화합니다
     pl: Znajduj potencjalnych klientów. Analizuj konta. Personalizuj kontakt
-    pt: Encontre prospects. Pesquise contas. Personalize a abordagem
     pt-br: Encontre prospects. Pesquise contas. Personalize a abordagem
     pt-pt: Encontra potenciais clientes. Investiga contas. Personaliza a abordagem
     ro: Găsiți potențiali clienți. Cercetați conturi. Personalizați abordarea
@@ -1905,7 +1856,6 @@
     ja: チームとエージェント向けのプロジェクト管理とコラボレーション
     ko: 팀과 에이전트를 위한 프로젝트 관리 및 협업
     pl: Zarządzanie projektami i współpraca dla zespołów i agentów
-    pt: Gestão de projetos e colaboração para equipes e agentes
     pt-br: Gestão de projetos e colaboração para equipes e agentes
     pt-pt: Gestão de projetos e colaboração para equipas e agentes
     ro: Gestionare de proiecte și colaborare pentru echipe și agenți
@@ -1943,7 +1893,6 @@
     ja: コンピュート、ストレージ、AI を使ってアプリケーションを構築
     ko: 컴퓨팅, 스토리지, AI로 애플리케이션을 구축합니다
     pl: Buduj aplikacje z mocą obliczeniową, pamięcią masową i AI
-    pt: Crie aplicações com computação, armazenamento e IA
     pt-br: Crie aplicações com computação, armazenamento e IA
     pt-pt: Criar aplicações com computação, armazenamento e IA
     ro: Construiți aplicații cu resurse de calcul, stocare și AI
@@ -1981,7 +1930,6 @@
     ja: 画像と動画の管理、変換、配信
     ko: 이미지와 영상을 관리, 변환, 전송합니다
     pl: Zarządzanie obrazami i filmami, ich przekształcanie i dostarczanie
-    pt: Gerencie, transforme e entregue suas imagens e vídeos
     pt-br: Gerencie, transforme e entregue suas imagens e vídeos
     pt-pt: Gere, transforma e distribui as tuas imagens e vídeos
     ro: Gestionați, transformați și livrați imagini și videoclipuri
@@ -2018,7 +1966,6 @@
     ja: Claude でパートナーデータとエコシステムのインサイトを探索
     ko: Claude에서 파트너 데이터와 생태계 인사이트를 탐색합니다
     pl: Eksploracja danych partnerów i wiedzy o ekosystemie w Claude
-    pt: Explore dados de parceiros e insights do ecossistema no Claude
     pt-br: Explore dados de parceiros e insights do ecossistema no Claude
     pt-pt: Explorar dados de parceiros e insights do ecossistema no Claude
     ro: Explorați datele partenerilor și informațiile despre ecosistem în Claude
@@ -2055,7 +2002,6 @@
     ja: 暗号資産のリアルタイム価格、注文、チャートなど
     ko: 암호화폐의 실시간 시세, 주문, 차트 등을 제공합니다
     pl: Ceny w czasie rzeczywistym, zlecenia, wykresy i więcej dla kryptowalut
-    pt: Preços, ordens, gráficos e mais sobre criptomoedas em tempo real
     pt-br: Preços, ordens, gráficos e mais sobre criptomoedas em tempo real
     pt-pt: Preços, ordens, gráficos e muito mais sobre criptomoedas em tempo real
     ro: Prețuri în timp real, ordine, grafice și altele pentru criptomonede
@@ -2092,7 +2038,6 @@
     ja: Egnyte のコンテンツに安全にアクセスして分析
     ko: Egnyte 콘텐츠에 안전하게 접근하고 분석합니다
     pl: Bezpieczny dostęp do treści Egnyte i ich analiza
-    pt: Acesse e analise com segurança o conteúdo do Egnyte
     pt-br: Acesse e analise com segurança o conteúdo do Egnyte
     pt-pt: Aceder a conteúdo do Egnyte e analisá-lo em segurança
     ro: Accesați și analizați în siguranță conținutul Egnyte
@@ -2129,7 +2074,6 @@
     ja: Figma のコンテキストから図とより良いコードを生成
     ko: Figma 컨텍스트로 다이어그램과 더 나은 코드를 생성합니다
     pl: Generowanie diagramów i lepszego kodu na podstawie kontekstu z Figma
-    pt: Gere diagramas e um código melhor a partir do contexto do Figma
     pt-br: Gere diagramas e um código melhor a partir do contexto do Figma
     pt-pt: Gerar diagramas e melhor código a partir do contexto do Figma
     ro: Generați diagrame și cod mai bun din contextul Figma
@@ -2166,7 +2110,6 @@
     ja: 仕事向けの高度なスケジューリングと時間管理
     ko: 업무를 위한 고급 일정 및 시간 관리
     pl: Zaawansowane planowanie i zarządzanie czasem w pracy
-    pt: Agendamento avançado e gestão do tempo para o trabalho
     pt-br: Agendamento avançado e gestão do tempo para o trabalho
     pt-pt: Agendamento avançado e gestão de tempo para o trabalho
     ro: Programare avansată și gestionarea timpului la locul de muncă
@@ -2203,7 +2146,6 @@
     ja: 社内ナレッジを検索して対話的に活用
     ko: 회사 지식을 검색하고 활용합니다
     pl: Przeszukiwanie firmowej wiedzy i praca z nią
-    pt: Busque e interaja com o conhecimento da sua empresa
     pt-br: Busque e interaja com o conhecimento da sua empresa
     pt-pt: Pesquisar o conhecimento da tua empresa e interagir com ele
     ro: Căutați și interacționați cu baza de cunoștințe a companiei
@@ -2240,7 +2182,6 @@
     ja: ドメインを検索して空き状況を確認
     ko: 도메인을 검색하고 사용 가능 여부를 확인합니다
     pl: Wyszukiwanie domen i sprawdzanie ich dostępności
-    pt: Pesquise domínios e verifique a disponibilidade
     pt-br: Pesquise domínios e verifique a disponibilidade
     pt-pt: Pesquisar domínios e verificar a disponibilidade
     ro: Căutați domenii și verificați disponibilitatea
@@ -2277,7 +2218,6 @@
     ja: 臨床試験ソフトウェアと実施施設ランキングのツール
     ko: 임상시험 소프트웨어 및 시험기관 순위 도구
     pl: Narzędzia do badań klinicznych i rankingu ośrodków
-    pt: Software para ensaios clínicos e ferramentas de classificação de centros
     pt-br: Software para ensaios clínicos e ferramentas de classificação de centros
     pt-pt: Software de ensaios clínicos e ferramentas de classificação de centros
     ro: Software pentru studii clinice și instrumente de clasare a centrelor
@@ -2314,7 +2254,6 @@
     ja: Intercom のデータにアクセスし、顧客理解を深める
     ko: 더 나은 고객 인사이트를 위해 Intercom 데이터에 접근합니다
     pl: Dostęp do danych Intercom dla lepszego poznania klientów
-    pt: Acesso aos dados do Intercom para entender melhor os clientes
     pt-br: Acesso aos dados do Intercom para entender melhor os clientes
     pt-pt: Acesso a dados do Intercom para conhecer melhor os clientes
     ro: Acces la datele Intercom pentru o mai bună înțelegere a clienților
@@ -2351,7 +2290,6 @@
     ja: Claude 内でフォームを作成し、回答を分析
     ko: Claude 안에서 양식을 만들고 제출 내용을 분석합니다
     pl: Tworzenie formularzy i analiza zgłoszeń w Claude
-    pt: Crie formulários e analise respostas dentro do Claude
     pt-br: Crie formulários e analise respostas dentro do Claude
     pt-pt: Criar formulários e analisar respostas dentro do Claude
     ro: Creați formulare și analizați răspunsurile în Claude
@@ -2388,7 +2326,6 @@
     ja: ツールボックスの PlayMCP サーバーを接続して利用
     ko: PlayMCP 서버를 도구함에 연결해 사용합니다
     pl: Łączenie z serwerami PlayMCP i korzystanie z nich w swoim zestawie narzędzi
-    pt: Conecte e use servidores PlayMCP na sua caixa de ferramentas
     pt-br: Conecte e use servidores PlayMCP na sua caixa de ferramentas
     pt-pt: Ligar e usar servidores PlayMCP na tua caixa de ferramentas
     ro: Conectați și folosiți servere PlayMCP din setul de instrumente
@@ -2425,7 +2362,6 @@
     ja: Klaviyo のリアルタイムデータを使ったレポート、戦略立案、制作
     ko: 실시간 Klaviyo 데이터로 보고, 전략 수립, 제작을 합니다
     pl: Raportuj, planuj strategię i twórz na danych Klaviyo w czasie rzeczywistym
-    pt: Gere relatórios, planeje estratégias e crie com dados do Klaviyo em tempo real
     pt-br: Gere relatórios, planeje estratégias e crie com dados do Klaviyo em tempo real
     pt-pt: Cria relatórios, estratégias e conteúdos com dados do Klaviyo em tempo real
     ro: Raportați, stabiliți strategii și creați cu date Klaviyo în timp real
@@ -2462,7 +2398,6 @@
     ja: 世界の航空会社のフライトを検索、比較、予約
     ko: 전 세계 항공사의 항공편을 검색, 비교, 예약합니다
     pl: Wyszukiwanie, porównywanie i rezerwacja lotów linii z całego świata
-    pt: Busque, compare e reserve voos de companhias aéreas do mundo todo
     pt-br: Busque, compare e reserve voos de companhias aéreas do mundo todo
     pt-pt: Pesquisar, comparar e reservar voos em companhias aéreas de todo o mundo
     ro: Căutați, comparați și rezervați zboruri la companii aeriene din toată lumea
@@ -2499,7 +2434,6 @@
     ja: 音楽チャートと自分向けのおすすめ楽曲を閲覧
     ko: 음악 차트와 개인 맞춤 음악 추천을 둘러봅니다
     pl: Przeglądanie list przebojów i spersonalizowanych propozycji muzycznych
-    pt: Navegue por paradas musicais e suas recomendações personalizadas
     pt-br: Navegue por paradas musicais e suas recomendações personalizadas
     pt-pt: Explorar tabelas musicais e sugestões de música personalizadas para ti
     ro: Răsfoiți topurile muzicale și recomandările personalizate
@@ -2536,7 +2470,6 @@
     ja: Mercury の財務状況を検索、分析して把握
     ko: Mercury의 재무 정보를 검색, 분석, 파악합니다
     pl: Wyszukiwanie, analiza i zrozumienie Twoich finansów w Mercury
-    pt: Pesquise, analise e entenda suas finanças no Mercury
     pt-br: Pesquise, analise e entenda suas finanças no Mercury
     pt-pt: Pesquisar, analisar e compreender as tuas finanças no Mercury
     ro: Căutați, analizați și înțelegeți finanțele din Mercury
@@ -2573,7 +2506,6 @@
     ja: monday.com でプロジェクト、ボード、ワークフローを管理
     ko: monday.com에서 프로젝트, 보드, 워크플로를 관리합니다
     pl: Zarządzanie projektami, tablicami i workflow w monday.com
-    pt: Gerencie projetos, quadros e fluxos de trabalho no monday.com
     pt-br: Gerencie projetos, quadros e fluxos de trabalho no monday.com
     pt-pt: Gerir projetos, quadros e fluxos de trabalho no monday.com
     ro: Gestionați proiecte, board-uri și fluxuri de lucru în monday.com
@@ -2610,7 +2542,6 @@
     ja: 自然言語でデータを分析
     ko: 자연어로 데이터를 분석합니다
     pl: Analizuj dane w języku naturalnym
-    pt: Analise seus dados com linguagem natural
     pt-br: Analise seus dados com linguagem natural
     pt-pt: Analisa os teus dados em linguagem natural
     ro: Analizați datele în limbaj natural
@@ -2647,7 +2578,6 @@
     ja: Notion ワークスペースを接続し、検索、更新、ツール横断のワークフローを実現
     ko: Notion 워크스페이스를 연결해 여러 도구에 걸쳐 검색, 업데이트하고 워크플로를 구동합니다
     pl: Połącz workspace Notion, aby wyszukiwać, aktualizować i napędzać workflow między narzędziami
-    pt: Conecte seu workspace do Notion para buscar, atualizar e impulsionar fluxos de trabalho entre ferramentas
     pt-br: Conecte seu workspace do Notion para buscar, atualizar e impulsionar fluxos de trabalho entre ferramentas
     pt-pt: Liga o teu workspace do Notion para pesquisar, atualizar e potenciar fluxos de trabalho entre ferramentas
     ro: Conectați spațiul de lucru Notion pentru a căuta, actualiza și alimenta fluxuri de lucru între instrumente
@@ -2684,7 +2614,6 @@
     ja: 生物学向けに構築された AI エージェントと対話
     ko: 생물학 전용으로 만든 AI 에이전트와 상호작용합니다
     pl: Interakcja z agentami AI stworzonymi dla biologii
-    pt: Interaja com agentes de IA criados para a biologia
     pt-br: Interaja com agentes de IA criados para a biologia
     pt-pt: Interagir com agentes de IA criados para a biologia
     ro: Interacționați cu agenți AI creați pentru biologie
@@ -2721,7 +2650,6 @@
     ja: PayPal の決済プラットフォームにアクセス
     ko: PayPal 결제 플랫폼에 접근합니다
     pl: Dostęp do platformy płatności PayPal
-    pt: Acesse a plataforma de pagamentos PayPal
     pt-br: Acesse a plataforma de pagamentos PayPal
     pt-pt: Aceder à plataforma de pagamentos PayPal
     ro: Acces la platforma de plăți PayPal
@@ -2758,7 +2686,6 @@
     ja: Ramp の財務データを検索、参照、分析
     ko: Ramp 재무 데이터를 검색하고, 접근하고, 분석합니다
     pl: Wyszukiwanie, przeglądanie i analiza danych finansowych z Ramp
-    pt: Busque, acesse e analise seus dados financeiros do Ramp
     pt-br: Busque, acesse e analise seus dados financeiros do Ramp
     pt-pt: Pesquisar, aceder e analisar os teus dados financeiros do Ramp
     ro: Căutați, accesați și analizați datele financiare din Ramp
@@ -2795,7 +2722,6 @@
     ja: ウェブ、モバイルアプリ、市場のリアルタイムデータ
     ko: 실시간 웹, 모바일 앱, 시장 데이터
     pl: Dane o stronach, aplikacjach mobilnych i rynku w czasie rzeczywistym
-    pt: Dados de web, apps móveis e mercado em tempo real
     pt-br: Dados de web, apps móveis e mercado em tempo real
     pt-pt: Dados de web, aplicações móveis e mercado em tempo real
     ro: Date în timp real despre web, aplicații mobile și piață
@@ -2832,7 +2758,6 @@
     ja: Slack でメッセージの送信、canvas の作成、データの取得
     ko: 메시지를 보내고, 캔버스를 만들고, Slack 데이터를 가져옵니다
     pl: Wysyłanie wiadomości, tworzenie canvas i pobieranie danych ze Slack
-    pt: Envie mensagens, crie canvases e obtenha dados do Slack
     pt-br: Envie mensagens, crie canvases e obtenha dados do Slack
     pt-pt: Enviar mensagens, criar canvas e obter dados do Slack
     ro: Trimiteți mesaje, creați canvas-uri și preluați date din Slack
@@ -2869,7 +2794,6 @@
     ja: 取引、加盟店、決済のデータを検索して管理
     ko: 거래, 가맹점, 결제 데이터를 검색하고 관리합니다
     pl: Wyszukiwanie i zarządzanie danymi o transakcjach, sprzedawcach i płatnościach
-    pt: Busque e gerencie dados de transações, comerciantes e pagamentos
     pt-br: Busque e gerencie dados de transações, comerciantes e pagamentos
     pt-pt: Pesquisar e gerir dados de transações, comerciantes e pagamentos
     ro: Căutați și gestionați date despre tranzacții, comercianți și plăți
@@ -2906,7 +2830,6 @@
     ja: 決済処理と金融インフラのツール
     ko: 결제 처리 및 금융 인프라 도구
     pl: Narzędzia do obsługi płatności i infrastruktury finansowej
-    pt: Ferramentas de processamento de pagamentos e infraestrutura financeira
     pt-br: Ferramentas de processamento de pagamentos e infraestrutura financeira
     pt-pt: Ferramentas de processamento de pagamentos e infraestrutura financeira
     ro: Instrumente de procesare a plăților și infrastructură financiară
@@ -2943,7 +2866,6 @@
     ja: 理想のホテルを最適な価格で検索
     ko: 최적의 가격으로 원하는 호텔을 찾습니다
     pl: Znajdź idealny hotel w najlepszej cenie
-    pt: Encontre o hotel ideal pelo melhor preço
     pt-br: Encontre o hotel ideal pelo melhor preço
     pt-pt: Encontra o teu hotel ideal ao melhor preço
     ro: Găsiți hotelul ideal la cel mai bun preț
@@ -2980,7 +2902,6 @@
     ja: スキル習得のための学習リソースを検索して探索
     ko: 역량 강화 학습 자료를 검색하고 탐색합니다
     pl: Wyszukiwanie i przeglądanie materiałów rozwijających umiejętności
-    pt: Busque e explore recursos de desenvolvimento de competências
     pt-br: Busque e explore recursos de desenvolvimento de competências
     pt-pt: Pesquisar e explorar recursos de desenvolvimento de competências
     ro: Căutați și explorați resurse de dezvoltare a competențelor
@@ -3017,7 +2938,6 @@
     ja: Webflow の CMS、ページ、アセット、サイトを管理
     ko: Webflow CMS, 페이지, 에셋, 사이트를 관리합니다
     pl: Zarządzanie CMS, stronami, zasobami i witrynami Webflow
-    pt: Gerencie o CMS, as páginas, os assets e os sites do Webflow
     pt-br: Gerencie o CMS, as páginas, os assets e os sites do Webflow
     pt-pt: Gerir o CMS, páginas, recursos e sites do Webflow
     ro: Gestionați CMS-ul, paginile, resursele și site-urile Webflow
@@ -3054,7 +2974,6 @@
     ja: Wix のサイトとアプリを管理・構築
     ko: Wix에서 사이트와 앱을 관리하고 구축합니다
     pl: Zarządzanie stronami i aplikacjami w Wix oraz ich tworzenie
-    pt: Gerencie e crie sites e apps no Wix
     pt-br: Gerencie e crie sites e apps no Wix
     pt-pt: Gerir e criar sites e aplicações no Wix
     ro: Gestionați și construiți site-uri și aplicații pe Wix
@@ -3091,7 +3010,6 @@
     ja: WordPress.com サイトを管理するための安全な AI アクセス
     ko: WordPress.com 사이트를 관리할 수 있는 안전한 AI 액세스
     pl: Bezpieczny dostęp AI do zarządzania Twoimi stronami WordPress.com
-    pt: Acesso seguro por IA para gerenciar seus sites no WordPress.com
     pt-br: Acesso seguro por IA para gerenciar seus sites no WordPress.com
     pt-pt: Acesso seguro com IA para gerir os teus sites WordPress.com
     ro: Acces securizat cu AI pentru gestionarea site-urilor WordPress.com
@@ -3128,7 +3046,6 @@
     ja: GTM インテリジェンスで連絡先とアカウントの情報を拡充
     ko: GTM 인텔리전스로 연락처와 거래처 정보를 보강합니다
     pl: Wzbogacanie kontaktów i kont o dane GTM
-    pt: Enriqueça contatos e contas com inteligência de GTM
     pt-br: Enriqueça contatos e contas com inteligência de GTM
     pt-pt: Enriquecer contactos e contas com inteligência GTM
     ro: Îmbogățiți contactele și conturile cu informații GTM
@@ -3165,7 +3082,6 @@
     ja: 画面を録画し、issue 用のコンテキストを自動収集
     ko: 화면을 녹화하고 이슈용 컨텍스트를 자동으로 수집합니다
     pl: Nagrywanie ekranu i automatyczne zbieranie kontekstu do zgłoszeń
-    pt: Grave a tela e colete contexto automático para issues
     pt-br: Grave a tela e colete contexto automático para issues
     pt-pt: Gravar o ecrã e recolher automaticamente contexto para issues
     ro: Înregistrați ecranul și colectați automat context pentru issue-uri
@@ -3202,7 +3118,6 @@
     ja: エラーをインテリジェントに検索、照会、デバッグ
     ko: 오류를 지능적으로 검색, 조회, 디버깅합니다
     pl: Inteligentne wyszukiwanie, odpytywanie i debugowanie błędów
-    pt: Busque, consulte e depure erros de forma inteligente
     pt-br: Busque, consulte e depure erros de forma inteligente
     pt-pt: Pesquisar, consultar e depurar erros de forma inteligente
     ro: Căutați, interogați și depanați erorile în mod inteligent
@@ -3239,7 +3154,6 @@
     ja: 数百のソースから業務データにアクセス
     ko: 수백 개 소스의 비즈니스 데이터에 접근합니다
     pl: Dostęp do danych biznesowych z setek źródeł
-    pt: Acesse dados de negócios de centenas de fontes
     pt-br: Acesse dados de negócios de centenas de fontes
     pt-pt: Aceder a dados empresariais de centenas de fontes
     ro: Accesați date de business din sute de surse
@@ -3276,7 +3190,6 @@
     ja: Dice で募集中の IT 求人を検索
     ko: Dice에서 채용 중인 기술직을 찾습니다
     pl: Znajdź aktualne oferty pracy w IT na Dice
-    pt: Encontre vagas de tecnologia ativas no Dice
     pt-br: Encontre vagas de tecnologia ativas no Dice
     pt-pt: Encontrar empregos ativos na área tecnológica no Dice
     ro: Găsiți joburi active în tehnologie pe Dice
@@ -3313,7 +3226,6 @@
     ja: オブザーバビリティデータと SLO を照会して探索
     ko: 관측성 데이터와 SLO를 조회하고 탐색합니다
     pl: Odpytywanie i eksploracja danych observability i SLO
-    pt: Consulte e explore dados de observabilidade e SLOs
     pt-br: Consulte e explore dados de observabilidade e SLOs
     pt-pt: Consultar e explorar dados de observabilidade e SLO
     ro: Interogați și explorați date de observabilitate și SLO-uri
@@ -3350,7 +3262,6 @@
     ja: コンテキストレイクを検索し、安全にアクションを実行
     ko: 컨텍스트 레이크를 검색하고 작업을 안전하게 실행합니다
     pl: Przeszukuj swoje jezioro kontekstu i bezpiecznie uruchamiaj akcje
-    pt: Pesquise seu context lake e execute ações com segurança
     pt-br: Pesquise seu context lake e execute ações com segurança
     pt-pt: Pesquisar o teu context lake e executar ações em segurança
     ro: Căutați în context lake și executați acțiuni în siguranță
@@ -3387,7 +3298,6 @@
     ja: Candid のデータで非営利団体と資金提供者を調査
     ko: Candid 데이터로 비영리단체와 자금 제공자를 조사합니다
     pl: Badanie organizacji non-profit i grantodawców na danych Candid
-    pt: Pesquise organizações sem fins lucrativos e financiadores com os dados da Candid
     pt-br: Pesquise organizações sem fins lucrativos e financiadores com os dados da Candid
     pt-pt: Investigar organizações sem fins lucrativos e financiadores com dados da Candid
     ro: Cercetați organizații nonprofit și finanțatori cu datele Candid
@@ -3424,7 +3334,6 @@
     ja: 創薬標的の探索と優先順位付けのプラットフォーム
     ko: 신약 표적 발굴 및 우선순위 지정 플랫폼
     pl: Platforma do odkrywania i priorytetyzacji celów dla leków
-    pt: Plataforma de descoberta e priorização de alvos de fármacos
     pt-br: Plataforma de descoberta e priorização de alvos de fármacos
     pt-pt: Plataforma de descoberta e priorização de alvos de fármacos
     ro: Platformă de descoperire și prioritizare a țintelor terapeutice
@@ -3461,7 +3370,6 @@
     ja: Synapse の科学データ向けの検索・メタデータツール
     ko: Synapse 과학 데이터를 위한 검색 및 메타데이터 도구
     pl: Narzędzia wyszukiwania i metadanych dla danych naukowych Synapse
-    pt: Ferramentas de busca e metadados para dados científicos do Synapse
     pt-br: Ferramentas de busca e metadados para dados científicos do Synapse
     pt-pt: Ferramentas de pesquisa e metadados para dados científicos do Synapse
     ro: Instrumente de căutare și metadate pentru datele științifice Synapse
@@ -3498,7 +3406,6 @@
     ja: Claude 内で Chronograph のデータを直接操作
     ko: Claude에서 바로 Chronograph 데이터를 다룹니다
     pl: Praca z danymi Chronograph bezpośrednio w Claude
-    pt: Interaja com seus dados do Chronograph diretamente no Claude
     pt-br: Interaja com seus dados do Chronograph diretamente no Claude
     pt-pt: Interage com os teus dados do Chronograph diretamente no Claude
     ro: Interacționați cu datele Chronograph direct în Claude
@@ -3536,7 +3443,6 @@
     ja: MiniMax が提供する画像理解と Web 検索の MCP。開発者向けの Web 検索と画像理解
     ko: MiniMax가 제공하는 이미지 이해 및 웹 검색 MCP — 개발자를 위한 웹 검색과 이미지 이해
     pl: MCP do rozumienia obrazów i wyszukiwania w sieci od MiniMax — wyszukiwanie i analiza obrazów dla deweloperów
-    pt: "MCP de compreensão de imagens e busca na web fornecido pela MiniMax: busca na web e compreensão de imagens para desenvolvedores"
     pt-br: "MCP de compreensão de imagens e busca na web fornecido pela MiniMax: busca na web e compreensão de imagens para desenvolvedores"
     pt-pt: MCP de compreensão de imagens e pesquisa web fornecido pela MiniMax — pesquisa web e compreensão de imagens para programadores
     ro: MCP pentru înțelegerea imaginilor și căutare web oferit de MiniMax — căutare web și înțelegerea imaginilor pentru dezvoltatori
@@ -3581,7 +3487,6 @@
     ja: z.ai が提供する視覚理解 MCP。画像解析と動画理解の機能
     ko: z.ai가 제공하는 비전 이해 MCP — 이미지 분석 및 영상 이해 기능
     pl: MCP do rozumienia obrazu od z.ai — analiza obrazów i rozumienie wideo
-    pt: "MCP de compreensão visual fornecido pela z.ai: recursos de análise de imagens e compreensão de vídeos"
     pt-br: "MCP de compreensão visual fornecido pela z.ai: recursos de análise de imagens e compreensão de vídeos"
     pt-pt: MCP de compreensão visual fornecido pela z.ai — capacidades de análise de imagens e compreensão de vídeo
     ro: MCP pentru înțelegere vizuală oferit de z.ai — capabilități de analiză a imaginilor și înțelegere video
@@ -3626,7 +3531,6 @@
     ja: z.ai が提供する Web 検索 MCP。ニュース、株価、天気などのリアルタイム Web 検索
     ko: z.ai가 제공하는 웹 검색 MCP — 뉴스, 주가, 날씨 등을 위한 실시간 웹 검색
     pl: MCP do wyszukiwania w sieci od z.ai — wiadomości, kursy akcji, pogoda i więcej w czasie rzeczywistym
-    pt: "MCP de busca na web fornecido pela z.ai: busca em tempo real de notícias, cotações de ações, clima e mais"
     pt-br: "MCP de busca na web fornecido pela z.ai: busca em tempo real de notícias, cotações de ações, clima e mais"
     pt-pt: MCP de pesquisa web fornecido pela z.ai — pesquisa web em tempo real de notícias, cotações de ações, meteorologia e muito mais
     ro: MCP de căutare web oferit de z.ai — căutare web în timp real pentru știri, cotații bursiere, vreme și altele
@@ -3667,7 +3571,6 @@
     ja: z.ai が提供する Web ページ読み取り MCP。Web ページの全内容と構造化データの抽出に使用します
     ko: z.ai가 제공하는 웹페이지 읽기 MCP — 웹페이지 전체 콘텐츠와 구조화된 데이터 추출에 사용
     pl: MCP do czytania stron od z.ai — wyodrębnia pełną treść stron i dane strukturalne
-    pt: "MCP de leitura de páginas web fornecido pela z.ai: usado para extrair o conteúdo completo de páginas e dados estruturados"
     pt-br: "MCP de leitura de páginas web fornecido pela z.ai: usado para extrair o conteúdo completo de páginas e dados estruturados"
     pt-pt: MCP de leitura de páginas web fornecido pela z.ai — usado para extrair o conteúdo completo de páginas web e dados estruturados
     ro: MCP de citire a paginilor web oferit de z.ai — folosit pentru extragerea conținutului complet și a datelor structurate din pagini web
@@ -3708,7 +3611,6 @@
     ja: z.ai が提供するオープンソースの MCP。GitHub リポジトリのコード、ドキュメント、コメントを検索
     ko: z.ai가 제공하는 오픈소스 MCP - GitHub 저장소에서 코드, 문서, 댓글 검색
     pl: "MCP open source od z.ai - przeszukiwanie repozytoriów GitHub: kod, dokumentacja i komentarze"
-    pt: "MCP open source fornecido pela z.ai: busque código, documentação e comentários em repositórios do GitHub"
     pt-br: "MCP open source fornecido pela z.ai: busque código, documentação e comentários em repositórios do GitHub"
     pt-pt: MCP open source fornecido pela z.ai - pesquisar código, documentação e comentários em repositórios GitHub
     ro: MCP open-source oferit de z.ai - căutare de cod, documentație și comentarii în depozite GitHub
